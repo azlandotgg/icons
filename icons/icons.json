@@ -1923,6 +1923,22 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "home",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["house", "start", "main", "dashboard", "homepage", "building", "residence", "back home"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "home-simple",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["house", "home", "start", "main", "dashboard", "homepage", "home-2"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "info",
     "category": "status",
     "categories": ["status"],
@@ -2144,6 +2160,22 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "layers",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["stack", "levels", "depth", "arrange", "overlay", "layer"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "layers-pair",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["layers", "stack", "two layers", "levels", "depth", "arrange", "overlay", "layer"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
     "name": "layout-dashboard",
     "category": "layout",
     "categories": ["layout"],
@@ -2238,6 +2270,14 @@
     "category": "development",
     "categories": ["development", "devices"],
     "keywords": ["server", "rack", "hosting", "backend", "infrastructure", "host", "data center", "cloud"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "square-dashed",
+    "category": "layout",
+    "categories": ["layout", "objects"],
+    "keywords": ["selection", "select", "marquee", "border none", "no border", "placeholder", "frame", "area"],
     "createdAt": "2026-11-25T10:35:02.496Z",
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
@@ -2743,6 +2783,22 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "separator-horizontal",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["divider", "separator", "horizontal rule", "hr", "line", "split", "section break"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "separator-vertical",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["divider", "separator", "vertical rule", "line", "split", "columns"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "layout-template",
     "category": "layout",
     "categories": ["layout"],
@@ -3062,6 +3118,22 @@
     "category": "actions",
     "categories": ["actions", "communication"],
     "keywords": ["share", "android", "send", "connect", "social", "network", "nodes"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "squares-overlap",
+    "category": "layout",
+    "categories": ["layout", "objects"],
+    "keywords": ["overlapping", "stack", "squares", "collection", "layers", "tiles", "duplicate"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "squares-overlap-plus",
+    "category": "layout",
+    "categories": ["layout", "actions"],
+    "keywords": ["add", "new", "collection", "plus", "tiles", "stack", "squares"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
