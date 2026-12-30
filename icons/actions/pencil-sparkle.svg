@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7.5 15Q6.94 15.56 6.25 15.75L3.375 16.625Q1.94 17.06 2.375 15.625L3.25 12.75Q3.44 12.06 4 11.5L12.25 3.25C13.625 1.875 14.75 2 15.875 3.125C17 4.25 17.125 5.375 15.75 6.75L14.75 7.75L11.25 4.25"/>
+  <path d="M14.5 10Q15.18 13.82 19 14.5Q15.18 15.18 14.5 19Q13.82 15.18 10 14.5Q13.82 13.82 14.5 10z" fill-rule="evenodd" stroke="none" fill="currentColor" style="fill: var(--azlan-icons-accent, currentColor)"/>
+</svg>

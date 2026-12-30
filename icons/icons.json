@@ -754,6 +754,35 @@
     "updatedAt": "2026-11-24T14:21:34.000Z"
   },
   {
+    "name": "pencil",
+    "category": "actions",
+    "categories": ["actions", "objects", "text"],
+    "keywords": ["edit", "write", "draw", "compose", "modify", "rename", "change", "pen"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "pencil-sparkle",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": [
+      "pencil sparkle",
+      "ai edit",
+      "rewrite",
+      "ai write",
+      "edit",
+      "write",
+      "draw",
+      "compose",
+      "ai",
+      "generate",
+      "smart",
+      "magic"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
     "name": "trash",
     "category": "actions",
     "categories": ["actions", "files", "objects"],
@@ -3116,6 +3145,34 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "pencil-square",
+    "category": "actions",
+    "categories": ["actions", "objects"],
+    "keywords": [
+      "compose",
+      "new note",
+      "write",
+      "edit",
+      "pencil",
+      "pen",
+      "square pen",
+      "new message",
+      "draft",
+      "create",
+      "note"
+    ],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "pencil-circle",
+    "category": "actions",
+    "categories": ["actions", "objects"],
+    "keywords": ["compose", "edit", "write", "pencil", "pen", "circle pen", "draft", "create", "note"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "heading-1",
     "category": "text",
     "categories": ["text"],
@@ -3180,6 +3237,14 @@
     "updatedAt": "2026-12-03T07:01:07.797Z"
   },
   {
+    "name": "highlighter",
+    "category": "actions",
+    "categories": ["actions", "text"],
+    "keywords": ["highlighter", "highlight", "marker", "mark", "annotate", "emphasis", "pen", "text"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "remove-formatting",
     "category": "text",
     "categories": ["text", "actions"],
@@ -3225,6 +3290,14 @@
     "category": "text",
     "categories": ["text"],
     "keywords": ["justify", "align justify", "justified", "text align", "alignment", "paragraph", "format"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "eraser",
+    "category": "actions",
+    "categories": ["actions", "text"],
+    "keywords": ["eraser", "erase", "rubber", "clear", "delete", "remove", "draw"],
     "createdAt": "2026-12-03T12:22:48.870Z",
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
@@ -3419,6 +3492,14 @@
     "category": "actions",
     "categories": ["actions", "media"],
     "keywords": ["scan", "zoom to fit", "fit to screen", "frame", "focus", "capture", "viewfinder", "corners"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "crop",
+    "category": "actions",
+    "categories": ["actions", "media"],
+    "keywords": ["crop", "trim", "cut", "resize", "image", "frame", "edit"],
     "createdAt": "2026-12-03T12:54:19.574Z",
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
@@ -3652,6 +3733,14 @@
     "category": "layout",
     "categories": ["layout", "actions"],
     "keywords": ["grid", "dots", "apps", "launcher", "menu", "waffle", "matrix"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "lasso",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["select", "selection", "freehand", "design", "rope", "loop", "tool"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },

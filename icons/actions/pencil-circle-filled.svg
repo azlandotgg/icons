@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17.73 9.45A7.75 7.75 0 1 1 10.55 2.27" fill="none"/>
+  <mask id="pencil-circle-filled-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20"><rect width="20" height="20" fill="#fff" stroke="none"/><path d="M13.05 2.87L17.13 6.95" fill="none" stroke="#000"/></mask><g mask="url(#pencil-circle-filled-cut)"><path d="M8.205 11.115L8.8 9.16Q8.929 8.691 9.31 8.31L14.92 2.7C15.855 1.765 16.62 1.85 17.385 2.615C18.15 3.38 18.235 4.145 17.3 5.08L11.69 10.69Q11.309 11.071 10.84 11.2L8.885 11.795Q7.909 12.091 8.205 11.115Z"/></g>
+</svg>
