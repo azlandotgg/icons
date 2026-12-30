@@ -1,0 +1,124 @@
+.customize-surface {
+  --field: #f1f1f1;
+}
+:root[data-theme="dark"] .customize-surface {
+  --paper: var(--panel);
+  --ink: #f5f5f5;
+  --muted: #b4b4b4;
+  --line: #343434;
+  --guide: #ccc;
+  --field: #282828;
+}
+.customize-controls {
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+.customize-controls [role="tablist"] {
+  margin-bottom: 20px;
+}
+.customize-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+.customize-filters > div {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+.customize-select,
+.customize-controls [data-slider-field],
+.customize-controls [data-color-trigger] {
+  width: 100%;
+  height: 40px;
+  border-radius: 8px;
+  background: light-dark(#fff, var(--field));
+  box-shadow: none;
+  transition: background-color 120ms;
+  font-size: 13px;
+}
+.customize-select {
+  appearance: none;
+  padding: 0 24px 0 10px;
+  text-overflow: ellipsis;
+}
+.customize-controls [data-color-trigger] {
+  gap: 8px;
+  padding: 0 10px;
+}
+.customize-controls [data-color-trigger] > span:first-child {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  border-color: light-dark(#00000030, #ffffff40);
+}
+.customize-controls [data-color-trigger] > span:last-child {
+  font: inherit;
+  color: var(--ink);
+}
+.customize-select:is(:hover, :focus),
+.customize-controls [data-color-trigger]:is(:hover, :focus, [data-popup-open]) {
+  outline: none;
+  background-color: #303030;
+}
+.customize-select:focus-visible:not(:hover),
+.customize-controls [data-color-trigger]:focus-visible:not(:hover) {
+  background-color: #393939;
+}
+@media (forced-colors: active) {
+  .customize-select:focus,
+  .customize-controls [data-slider-field]:focus-within,
+  .customize-controls [data-color-trigger]:focus {
+    outline: 1px solid Highlight;
+  }
+}
+@media (max-width: 639px) {
+  .customize-select,
+  .customize-controls [data-slider-field],
+  .customize-controls [data-color-trigger] {
+    height: 42px;
+  }
+}
+
+.customize-controls [data-slider-field] {
+  background: var(--field);
+  box-shadow: none;
+}
+.customize-controls [data-slider-field]:has(:focus-visible) {
+  outline: 1px solid var(--guide);
+  outline-offset: 2px;
+}
+.slider-fill {
+  background: light-dark(#e3e3e3, #444444);
+}
+.slider-fill::after {
+  content: "";
+  position: absolute;
+  left: max(4px, 100% - 8px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 20px;
+  border-radius: 4px;
+  background: currentColor;
+}
+.slider-fill[data-edge="true"]::after {
+  top: 4px;
+  height: 5px;
+  transform: none;
+}
+.slider-ticks {
+  height: 8px;
+  background: repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 24px) center / 100% 100%;
+}
+.slider-ticks,
+.slider-fill::after {
+  opacity: 0;
+  transition: opacity 120ms;
+}
+[data-slider-field]:is(:hover, :active, :has(:focus-visible), :has([data-dragging])) .slider-ticks {
+  opacity: 0.16;
+}
+[data-slider-field]:is(:hover, :active, :has(:focus-visible), :has([data-dragging])) .slider-fill::after {
+  opacity: 0.5;
+}
