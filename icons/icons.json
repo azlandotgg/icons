@@ -2152,6 +2152,14 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "compass",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["explore", "navigation", "direction", "discover", "north", "safari", "browse", "orientation"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "globe",
     "category": "objects",
     "categories": ["objects", "communication"],
@@ -2196,6 +2204,14 @@
     "category": "status",
     "categories": ["status"],
     "keywords": ["loading", "spinner", "progress", "wait", "busy", "pending", "ring"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "map-pin",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["location", "place", "marker", "address", "map", "gps", "pin", "destination"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
@@ -2931,6 +2947,14 @@
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
+    "name": "map",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["map", "navigation", "location", "directions", "travel", "route", "atlas", "folded map"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
     "name": "video-off",
     "category": "media",
     "categories": ["media", "communication", "devices", "status"],
@@ -2959,6 +2983,32 @@
       "international",
       "i18n",
       "localization"
+    ],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
+    "name": "navigation",
+    "category": "objects",
+    "categories": ["objects", "actions", "arrows"],
+    "keywords": ["navigation", "location", "direction", "gps", "compass", "arrow", "my location", "navigate"],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
+    "name": "navigation-up",
+    "category": "objects",
+    "categories": ["objects", "actions", "arrows"],
+    "keywords": [
+      "navigation up",
+      "navigation",
+      "location",
+      "direction",
+      "gps",
+      "compass",
+      "arrow",
+      "heading",
+      "navigate"
     ],
     "createdAt": "2026-12-01T13:28:08.461Z",
     "updatedAt": "2026-12-01T13:28:08.461Z"
@@ -3496,6 +3546,72 @@
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
   {
+    "name": "map-pin-plus",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": [
+      "map pin plus",
+      "add location",
+      "new place",
+      "drop pin",
+      "save place",
+      "location",
+      "place",
+      "map",
+      "pin",
+      "marker"
+    ],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "map-pin-minus",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["map pin minus", "remove location", "delete place", "location", "place", "map", "pin", "marker"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "map-pin-check",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": [
+      "map pin check",
+      "location confirmed",
+      "checked in",
+      "arrived",
+      "visited",
+      "verified place",
+      "location",
+      "place",
+      "map",
+      "pin",
+      "marker"
+    ],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "map-pin-x",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": [
+      "map pin x",
+      "clear location",
+      "location error",
+      "not found",
+      "clear pin",
+      "location",
+      "place",
+      "map",
+      "pin",
+      "marker"
+    ],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
     "name": "menu-short",
     "category": "layout",
     "categories": ["layout"],
@@ -3918,6 +4034,24 @@
     "category": "people",
     "categories": ["people", "objects"],
     "keywords": ["id card", "identity", "badge", "license", "profile", "contact", "member", "pass", "credentials"],
+    "createdAt": "2026-12-04T08:41:20.900Z",
+    "updatedAt": "2026-12-04T08:41:20.900Z"
+  },
+  {
+    "name": "building",
+    "category": "objects",
+    "categories": ["objects", "commerce"],
+    "keywords": [
+      "building",
+      "office",
+      "company",
+      "business",
+      "organization",
+      "workplace",
+      "city",
+      "apartment",
+      "enterprise"
+    ],
     "createdAt": "2026-12-04T08:41:20.900Z",
     "updatedAt": "2026-12-04T08:41:20.900Z"
   },
