@@ -1076,6 +1076,14 @@
     "updatedAt": "2026-11-24T19:24:49.000Z"
   },
   {
+    "name": "palette",
+    "category": "objects",
+    "categories": ["objects", "media"],
+    "keywords": ["color", "paint", "art", "design", "theme", "colors", "appearance"],
+    "createdAt": "2026-11-24T19:24:49.000Z",
+    "updatedAt": "2026-11-24T19:24:49.000Z"
+  },
+  {
     "name": "search-sparkle",
     "category": "actions",
     "categories": ["actions"],
@@ -3352,6 +3360,14 @@
     "updatedAt": "2026-12-01T17:24:28.795Z"
   },
   {
+    "name": "contrast",
+    "category": "objects",
+    "categories": ["objects", "actions", "media"],
+    "keywords": ["contrast", "theme", "system theme", "appearance", "dark mode", "light mode", "auto", "display"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
     "name": "terminal-square",
     "category": "development",
     "categories": ["development"],
@@ -3696,6 +3712,22 @@
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
   {
+    "name": "artist-brush",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["artist brush", "brush", "paintbrush", "paint", "art", "draw", "illustration", "fine brush"],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "paintbrush",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["brush", "paintbrush", "paint", "draw", "art", "design", "style", "format painter", "wide brush"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
     "name": "list-tree",
     "category": "text",
     "categories": ["text", "layout"],
@@ -3956,10 +3988,26 @@
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
   {
+    "name": "laser-pointer",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["laser", "laser pointer", "pointer", "present", "highlight", "presentation", "point out", "spotlight"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
     "name": "scan",
     "category": "actions",
     "categories": ["actions", "media"],
     "keywords": ["scan", "zoom to fit", "fit to screen", "frame", "focus", "capture", "viewfinder", "corners"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "paint-bucket",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["paint bucket", "fill", "bucket", "fill color", "paint", "color", "pour", "background"],
     "createdAt": "2026-12-03T12:54:19.574Z",
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },

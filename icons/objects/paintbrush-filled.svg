@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="paintbrush-filled-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20"><rect width="20" height="20" fill="#fff" stroke="none"/><path d="M3 7.75H17" fill="none" stroke="#000"/></mask><g mask="url(#paintbrush-filled-cut)"><path d="M4.75 5Q4.75 2.5 7.25 2.5H12.75Q15.25 2.5 15.25 5V9Q15.25 11.5 12.75 11.5H12V15.5C12 18.5 8 18.5 8 15.5V11.5H7.25Q4.75 11.5 4.75 9Z"/></g>
+</svg>
