@@ -2192,6 +2192,46 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "bold",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["bold", "strong", "text", "format", "font weight", "emphasis", "editor", "b"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "italic",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["italic", "slanted", "text", "format", "emphasis", "editor", "oblique", "i"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "underline",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["underline", "text", "format", "editor", "line", "emphasis", "u"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "strikethrough",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["strikethrough", "strike", "cross out", "text", "format", "editor", "delete", "line through"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "type",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["type", "text", "font", "typography", "letter", "heading", "title", "formatting"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
     "name": "option",
     "category": "development",
     "categories": ["development", "devices"],
@@ -2783,6 +2823,31 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "remove-formatting",
+    "category": "text",
+    "categories": ["text", "actions"],
+    "keywords": [
+      "clear formatting",
+      "remove formatting",
+      "plain text",
+      "reset style",
+      "type",
+      "text",
+      "format",
+      "eraser"
+    ],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "text-size",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["text size", "font size", "type", "typography", "scale", "larger", "smaller", "format"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "separator-horizontal",
     "category": "layout",
     "categories": ["layout"],
@@ -2807,10 +2872,54 @@
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
   {
+    "name": "baseline",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["text color", "font color", "baseline", "letter", "color", "type", "format"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
     "name": "code-square",
     "category": "development",
     "categories": ["development"],
     "keywords": ["code block", "code", "snippet", "embed", "markup", "html", "developer", "programming"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "text-cursor",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["text cursor", "i-beam", "caret", "text input", "type", "edit text", "insertion point"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "subscript",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["subscript", "sub", "below", "index", "text", "format", "math", "formula", "chemistry", "footnote"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "superscript",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": [
+      "superscript",
+      "super",
+      "exponent",
+      "power",
+      "above",
+      "text",
+      "format",
+      "math",
+      "formula",
+      "chemistry",
+      "footnote"
+    ],
     "createdAt": "2026-12-03T12:22:48.870Z",
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
