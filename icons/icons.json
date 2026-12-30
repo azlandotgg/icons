@@ -2087,6 +2087,68 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "shopping-cart",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["cart", "basket", "checkout", "buy", "purchase", "shop", "store", "trolley", "ecommerce"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "shopping-cart-minus",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "shopping cart minus",
+      "remove from cart",
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "remove",
+      "subtract",
+      "delete"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "shopping-cart-plus",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["shopping cart plus", "add to cart", "cart", "basket", "checkout", "buy", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "shopping-cart-x",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "shopping cart x",
+      "clear cart",
+      "empty cart",
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "remove",
+      "cancel",
+      "error",
+      "failed"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "shopping-bag",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["bag", "shop", "shopping", "purchase", "store", "buy", "tote", "retail"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
     "name": "credit-card",
     "category": "commerce",
     "categories": ["commerce"],
@@ -2219,10 +2281,58 @@
     "updatedAt": "2026-11-25T13:48:31.804Z"
   },
   {
+    "name": "receipt",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["receipt", "invoice", "bill", "order", "transaction", "payment", "purchase", "ticket"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "gift",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["present", "gift", "reward", "birthday", "surprise", "bonus", "giveaway", "package"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "tag",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["label", "price", "price tag", "category", "sale", "discount", "tagging", "sku"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "package",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["package", "box", "parcel", "shipping", "delivery", "order", "product"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "percent",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["percent", "percentage", "discount", "sale", "rate", "ratio", "offer", "tax"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
     "name": "banknote",
     "category": "commerce",
     "categories": ["commerce"],
     "keywords": ["banknote", "money", "cash", "bill", "payment", "currency", "pay", "price"],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
+    "name": "store",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["store", "shop", "storefront", "market", "retail", "business", "merchant", "buy"],
     "createdAt": "2026-12-01T13:28:08.461Z",
     "updatedAt": "2026-12-01T13:28:08.461Z"
   },
