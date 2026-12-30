@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "skills": {
+    "invisible-ink": {
+      "source": "azlandotgg/skills",
+      "sourceType": "github",
+      "skillPath": "skills/invisible-ink/SKILL.md",
+      "computedHash": "a5d518622c325486ad9584df25327dac5ea61743ff57e51a8bbcf6844dd6fe91"
+    }
+  }
+}
