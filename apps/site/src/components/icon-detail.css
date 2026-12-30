@@ -1,0 +1,30 @@
+.detail-preview {
+  background: #f2f2f2;
+  color: #191919;
+  min-height: clamp(160px, 32dvh, 280px);
+  flex-shrink: 0;
+}
+.detail-preview[data-background="dark"] {
+  background: #161616;
+  color: #fafafa;
+}
+.code-format [role="tablist"] {
+  box-shadow: none;
+  height: 36px;
+  background: transparent;
+}
+.code-format [role="tab"] {
+  min-width: 64px;
+}
+.code-format [role="tab"]::before {
+  content: "";
+  position: absolute;
+  inset: -2px 0;
+}
+
+.panel-tabs.icon-style-tabs [role="tablist"] {
+  background: #1e1e1e;
+}
+.panel-tabs.icon-style-tabs [data-tab-indicator] {
+  background: #343434;
+}
