@@ -256,6 +256,86 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "chevron-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["expand", "open", "dropdown", "more", "arrow down", "select", "accordion", "down"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-down-small",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["expand", "dropdown", "select", "small chevron", "indicator", "inline", "down"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["back", "previous", "return", "arrow left", "navigate", "go back", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-left-small",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["back", "previous", "small chevron", "indicator", "inline", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["next", "forward", "open", "arrow right", "go", "navigate", "disclosure", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-right-small",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["next", "disclosure", "small chevron", "indicator", "breadcrumb", "submenu", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-up",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["collapse", "close", "less", "arrow up", "accordion", "scroll to top", "up"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-up-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["select", "dropdown", "sort", "combobox", "picker", "expand collapse", "up down"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-up-down-small",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["select", "dropdown", "sort", "combobox", "small", "indicator", "up down"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevron-up-small",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["collapse", "small chevron", "indicator", "inline", "up", "less"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "chevrons-down",
     "category": "arrows",
     "categories": ["arrows"],
