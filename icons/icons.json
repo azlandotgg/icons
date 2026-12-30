@@ -1208,6 +1208,62 @@
     "updatedAt": "2026-11-25T05:33:30.000Z"
   },
   {
+    "name": "circle-alert",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["alert", "error", "warning", "attention", "exclamation", "problem", "alert circle"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "circle-help",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["help", "question", "support", "faq", "question mark", "unknown", "help circle"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "info",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["information", "about", "details", "help", "circle info", "tooltip", "i"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "loader",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["loading", "spinner", "progress", "wait", "busy", "pending", "processing", "circle"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "loader-track",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["loading", "spinner", "progress", "wait", "busy", "pending", "ring"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "triangle-alert",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["warning", "alert", "caution", "danger", "exclamation", "risk", "alert triangle"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "ban",
+    "category": "status",
+    "categories": ["status", "actions"],
+    "keywords": ["ban", "block", "forbidden", "prohibited", "not allowed", "cancel", "stop", "denied", "disabled"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
     "name": "users",
     "category": "people",
     "categories": ["people"],
@@ -1216,12 +1272,47 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "activity",
+    "category": "status",
+    "categories": ["status", "charts"],
+    "keywords": ["activity", "pulse", "heartbeat", "health", "monitor", "vitals", "stats", "performance"],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
     "name": "mouse-pointer",
     "category": "actions",
     "categories": ["actions"],
     "keywords": ["mouse pointer", "cursor", "pointer", "click", "select", "computer use", "arrow", "mouse"],
     "createdAt": "2026-12-01T17:24:28.795Z",
     "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "spinner",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": [
+      "progress indicator",
+      "activity",
+      "rays",
+      "loading",
+      "spinner",
+      "progress",
+      "wait",
+      "busy",
+      "pending",
+      "activity indicator"
+    ],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
+    "name": "rays",
+    "category": "status",
+    "categories": ["status"],
+    "keywords": ["rays", "loading", "spinner", "burst", "shine", "progress"],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
     "name": "hand",
