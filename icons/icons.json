@@ -1015,6 +1015,135 @@
     "updatedAt": "2026-11-24T19:37:26.000Z"
   },
   {
+    "name": "user",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": ["person", "account", "profile", "member", "people", "avatar", "me"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "user-crop-circle",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": [
+      "avatar",
+      "profile picture",
+      "account",
+      "photo",
+      "person",
+      "user",
+      "me",
+      "user circle",
+      "member",
+      "user-circle"
+    ],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "user-crop-square",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": ["avatar", "profile picture", "account", "photo", "person", "user", "contact", "user square"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "user-check",
+    "category": "people",
+    "categories": ["people", "actions", "status"],
+    "keywords": [
+      "user check",
+      "verified user",
+      "approved",
+      "person",
+      "account",
+      "profile",
+      "member",
+      "done",
+      "confirmed",
+      "complete",
+      "verified"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "user-minus",
+    "category": "people",
+    "categories": ["people", "actions"],
+    "keywords": [
+      "user minus",
+      "remove member",
+      "person",
+      "account",
+      "profile",
+      "member",
+      "remove",
+      "subtract",
+      "delete"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "user-plus",
+    "category": "people",
+    "categories": ["people", "actions"],
+    "keywords": ["user plus", "invite", "add member", "person", "account", "profile", "member", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "user-x",
+    "category": "people",
+    "categories": ["people", "actions", "status"],
+    "keywords": [
+      "user x",
+      "blocked",
+      "remove user",
+      "person",
+      "account",
+      "profile",
+      "member",
+      "remove",
+      "cancel",
+      "error",
+      "failed"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "user-settings",
+    "category": "people",
+    "categories": ["people", "actions"],
+    "keywords": [
+      "user settings",
+      "account settings",
+      "profile settings",
+      "manage account",
+      "settings",
+      "configure",
+      "preferences",
+      "person",
+      "account",
+      "profile",
+      "member"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "users",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": ["people", "group", "team", "members", "accounts", "contacts", "community", "friends"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "mouse-pointer",
     "category": "actions",
     "categories": ["actions"],
@@ -1039,6 +1168,14 @@
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
   {
+    "name": "id-card",
+    "category": "people",
+    "categories": ["people", "objects"],
+    "keywords": ["id card", "identity", "badge", "license", "profile", "contact", "member", "pass", "credentials"],
+    "createdAt": "2026-12-04T08:41:20.900Z",
+    "updatedAt": "2026-12-04T08:41:20.900Z"
+  },
+  {
     "name": "arrows-in",
     "category": "arrows",
     "categories": ["arrows", "layout"],
@@ -1051,6 +1188,22 @@
     "category": "actions",
     "categories": ["actions", "devices"],
     "keywords": ["esc", "keyboard", "exit", "cancel", "shortcut", "close", "key"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "female",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": ["gender", "woman", "girl", "venus", "sex", "feminine", "symbol"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "male",
+    "category": "people",
+    "categories": ["people"],
+    "keywords": ["gender", "man", "boy", "mars", "sex", "masculine", "symbol"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
