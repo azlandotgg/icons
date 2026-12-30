@@ -1376,6 +1376,46 @@
     "updatedAt": "2026-11-26T06:44:23.117Z"
   },
   {
+    "name": "battery",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["empty battery", "power", "charge", "energy", "battery level", "low power", "device"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "battery-full",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["full battery", "battery level", "power", "charge", "energy", "charged", "complete"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "battery-half",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["half battery", "battery level", "power", "charge", "energy", "fifty percent", "medium"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "battery-low",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["low battery", "battery level", "power", "charge", "energy", "running out", "warning"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "power",
+    "category": "devices",
+    "categories": ["devices", "actions"],
+    "keywords": ["power", "on off", "shutdown", "turn off", "standby", "switch", "restart", "energy"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
     "name": "archive",
     "category": "files",
     "categories": ["files", "actions"],
@@ -1454,6 +1494,24 @@
     "keywords": ["people", "group", "team", "members", "accounts", "contacts", "community", "friends"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "plug",
+    "category": "devices",
+    "categories": ["devices"],
+    "keywords": [
+      "plug",
+      "power plug",
+      "electric",
+      "connect",
+      "charger",
+      "power",
+      "socket",
+      "connection",
+      "integration"
+    ],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
     "name": "activity",
@@ -1593,6 +1651,22 @@
     "keywords": ["collapse", "compress", "inward", "center", "shrink", "minimize", "contract"],
     "createdAt": "2026-12-30T18:22:12.271Z",
     "updatedAt": "2026-12-30T18:22:12.271Z"
+  },
+  {
+    "name": "brightness-high",
+    "category": "devices",
+    "categories": ["devices", "actions"],
+    "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "high"],
+    "createdAt": "2026-12-30T18:27:42.402Z",
+    "updatedAt": "2026-12-30T18:27:42.402Z"
+  },
+  {
+    "name": "brightness-low",
+    "category": "devices",
+    "categories": ["devices", "actions"],
+    "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
     "name": "escape",
