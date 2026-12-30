@@ -1136,6 +1136,78 @@
     "updatedAt": "2026-11-26T06:44:23.117Z"
   },
   {
+    "name": "shield",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["security", "protection", "safe", "guard", "privacy", "defense", "secure"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-off",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["unprotected", "insecure", "security off", "unsafe", "disabled", "no protection", "shield"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-half-left",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["security", "partial", "half", "protection", "shield", "status", "level"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-half-right",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["security", "partial", "half", "protection", "shield", "status", "level"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-check",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["verified", "secure", "protected", "safe", "trusted", "approved", "shield"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-x",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["unverified", "insecure", "blocked", "threat", "failed", "shield", "unsafe"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-alert",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["warning", "threat", "risk", "security alert", "vulnerable", "shield", "danger"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-bolt",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["power", "energy", "protection", "boost", "fast", "shield", "security"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "shield-checkered",
+    "category": "status",
+    "categories": ["status", "objects"],
+    "keywords": ["security", "protection", "checkered", "shield", "guard", "defense", "status"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
     "name": "users",
     "category": "people",
     "categories": ["people"],
@@ -1220,6 +1292,14 @@
     "category": "actions",
     "categories": ["actions", "communication"],
     "keywords": ["share", "android", "send", "connect", "social", "network", "nodes"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "verified",
+    "category": "status",
+    "categories": ["status", "people"],
+    "keywords": ["verified check", "badge", "seal", "checkmark", "authentic", "official", "approved", "certified"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   }
