@@ -1208,6 +1208,22 @@
     "updatedAt": "2026-11-25T05:33:30.000Z"
   },
   {
+    "name": "folder",
+    "category": "files",
+    "categories": ["files", "development", "objects"],
+    "keywords": ["directory", "files", "organize", "storage", "collection", "project", "group"],
+    "createdAt": "2026-11-25T05:54:45.000Z",
+    "updatedAt": "2026-11-25T05:54:45.000Z"
+  },
+  {
+    "name": "folder-line",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["directory", "files", "organize", "storage", "collection", "project", "folder line"],
+    "createdAt": "2026-11-25T05:54:45.000Z",
+    "updatedAt": "2026-11-25T05:54:45.000Z"
+  },
+  {
     "name": "file",
     "category": "files",
     "categories": ["files", "objects"],
@@ -1278,6 +1294,83 @@
       "page",
       "paper",
       "blank"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "folder-open",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["open folder", "directory", "browse", "explore", "files", "project", "contents"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "folder-plus",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["folder plus", "folder", "directory", "files", "collection", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "folder-minus",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["folder minus", "folder", "directory", "files", "collection", "remove", "delete", "subtract"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "folder-check",
+    "category": "files",
+    "categories": ["files", "development", "status"],
+    "keywords": [
+      "folder check",
+      "folder",
+      "directory",
+      "files",
+      "collection",
+      "done",
+      "verified",
+      "synced",
+      "complete"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "folder-x",
+    "category": "files",
+    "categories": ["files", "development", "status"],
+    "keywords": ["folder x", "folder", "directory", "files", "collection", "remove", "error", "failed", "cancel"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "folder-sparkle",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["folder sparkle", "folder", "directory", "files", "collection", "ai", "generate", "smart", "magic"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "folder-settings",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": [
+      "folder settings",
+      "folder properties",
+      "permissions",
+      "settings",
+      "configure",
+      "preferences",
+      "directory",
+      "files",
+      "organize",
+      "storage"
     ],
     "createdAt": "2026-11-26T06:44:23.117Z",
     "updatedAt": "2026-11-26T06:44:23.117Z"
