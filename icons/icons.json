@@ -1,5 +1,101 @@
 [
   {
+    "name": "arrow-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["down", "decrease", "fall", "bottom", "descend", "south", "downward"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-down-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["diagonal", "southwest", "corner", "direction", "incoming", "down left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-down-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["diagonal", "southeast", "corner", "direction", "down right", "south east"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["back", "previous", "return", "go back", "direction", "west", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-left-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["horizontal", "resize", "width", "both ways", "exchange", "stretch", "double headed arrow"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["next", "forward", "go", "continue", "proceed", "direction", "east", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["up", "increase", "rise", "top", "ascend", "north", "upward"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["vertical", "resize", "height", "both ways", "sort", "stretch", "double headed arrow"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["diagonal", "northwest", "back up", "corner", "direction", "up left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["external", "open", "link out", "diagonal", "northeast", "growth", "go to"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrows-left-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["swap", "exchange", "transfer", "switch", "trade", "convert", "reverse", "swap horizontal"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrows-up-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["sort", "swap", "reorder", "exchange", "order", "vertical swap", "swap vertical"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "check",
     "category": "actions",
     "categories": ["actions", "status"],
@@ -499,6 +595,14 @@
     "keywords": ["scan", "zoom to fit", "fit to screen", "frame", "focus", "capture", "viewfinder", "corners"],
     "createdAt": "2026-12-03T12:54:19.574Z",
     "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "arrows-in",
+    "category": "arrows",
+    "categories": ["arrows", "layout"],
+    "keywords": ["collapse", "compress", "inward", "center", "shrink", "minimize", "contract"],
+    "createdAt": "2026-12-30T18:22:12.271Z",
+    "updatedAt": "2026-12-30T18:22:12.271Z"
   },
   {
     "name": "escape",
