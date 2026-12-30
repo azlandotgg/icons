@@ -1904,6 +1904,46 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "git-branch",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["git", "branch", "version control", "fork", "merge", "source control", "repository", "code"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "git-commit",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["commit", "git", "history", "version", "checkpoint", "version control", "save", "node"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "git-fork",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["fork", "git", "branch", "version control", "source control", "repository", "copy", "split"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "git-merge",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["merge", "git", "join", "combine", "version control", "source control", "branch", "integrate"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "git-pull-request",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["pull request", "pr", "git", "review", "merge request", "version control", "contribute", "branch"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
     "name": "option",
     "category": "development",
     "categories": ["development", "devices"],
@@ -2014,6 +2054,14 @@
     "category": "files",
     "categories": ["files", "development"],
     "keywords": ["file code", "source", "script", "code file", "program", "developer", "document", "snippet"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "git-compare",
+    "category": "development",
+    "categories": ["development"],
+    "keywords": ["git compare", "diff", "compare", "changes", "review", "version control", "branches"],
     "createdAt": "2026-12-01T17:24:28.795Z",
     "updatedAt": "2026-12-01T17:24:28.795Z"
   },
