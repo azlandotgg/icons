@@ -2128,6 +2128,80 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "calendar",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["date", "schedule", "event", "day", "month", "planner", "agenda", "appointment"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "calendar-check",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": [
+      "calendar check",
+      "attending",
+      "booked",
+      "date",
+      "schedule",
+      "event",
+      "day",
+      "done",
+      "confirmed",
+      "complete",
+      "verified"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "calendar-plus",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["calendar plus", "add event", "schedule", "date", "event", "day", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "calendar-x",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": [
+      "calendar x",
+      "cancelled",
+      "event cancelled",
+      "date",
+      "schedule",
+      "event",
+      "day",
+      "remove",
+      "cancel",
+      "error",
+      "failed"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "calendar-settings",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": [
+      "calendar settings",
+      "schedule settings",
+      "settings",
+      "configure",
+      "preferences",
+      "date",
+      "schedule",
+      "event",
+      "day"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
     "name": "circle-alert",
     "category": "status",
     "categories": ["status"],
@@ -2140,6 +2214,14 @@
     "category": "status",
     "categories": ["status"],
     "keywords": ["help", "question", "support", "faq", "question mark", "unknown", "help circle"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "clock",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["time", "hour", "watch", "schedule", "timer", "pending", "history", "recent"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
@@ -2182,6 +2264,22 @@
     "keywords": ["house", "home", "start", "main", "dashboard", "homepage", "home-2"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "hourglass-top",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["time", "wait", "timer", "pending", "sand", "loading", "countdown", "patience", "start"],
+    "createdAt": "2026-11-25T14:40:50.789Z",
+    "updatedAt": "2026-11-25T14:40:50.789Z"
+  },
+  {
+    "name": "hourglass-bottom",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["time", "wait", "timer", "pending", "sand", "loading", "countdown", "patience", "done", "end"],
+    "createdAt": "2026-11-25T14:40:50.789Z",
+    "updatedAt": "2026-11-25T14:40:50.789Z"
   },
   {
     "name": "info",
@@ -2947,6 +3045,14 @@
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
+    "name": "history",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["history", "recent", "past", "log", "time", "clock", "undo", "activity", "timeline", "revisions"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
     "name": "map",
     "category": "objects",
     "categories": ["objects"],
@@ -3030,6 +3136,14 @@
     "updatedAt": "2026-12-01T13:28:08.461Z"
   },
   {
+    "name": "timer",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["timer", "stopwatch", "countdown", "time", "duration", "speed", "stop watch", "limit"],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
     "name": "activity",
     "category": "status",
     "categories": ["status", "charts"],
@@ -3074,6 +3188,30 @@
     "category": "devices",
     "categories": ["devices", "development"],
     "keywords": ["cpu", "processor", "chip", "compute", "hardware", "model", "core", "microchip"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "gauge",
+    "category": "objects",
+    "categories": ["objects", "charts", "status"],
+    "keywords": ["gauge", "meter", "speed", "usage", "performance", "dashboard", "context", "limit", "high", "full"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "gauge-medium",
+    "category": "objects",
+    "categories": ["objects", "charts", "status"],
+    "keywords": ["gauge", "meter", "speed", "usage", "performance", "dashboard", "context", "limit", "medium", "half"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "gauge-low",
+    "category": "objects",
+    "categories": ["objects", "charts", "status"],
+    "keywords": ["gauge", "meter", "speed", "usage", "performance", "dashboard", "context", "limit", "low", "slow"],
     "createdAt": "2026-12-01T17:24:28.795Z",
     "updatedAt": "2026-12-01T17:24:28.795Z"
   },
