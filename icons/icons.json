@@ -762,6 +762,30 @@
     "updatedAt": "2026-11-24T14:21:34.000Z"
   },
   {
+    "name": "sparkle",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["ai", "magic", "star", "shine", "new", "smart", "generate", "twinkle"],
+    "createdAt": "2026-11-24T14:24:11.000Z",
+    "updatedAt": "2026-11-24T14:24:11.000Z"
+  },
+  {
+    "name": "sparkles-pair",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["ai", "magic", "stars", "shine", "smart", "generate", "assistant", "twinkle"],
+    "createdAt": "2026-11-24T14:24:11.000Z",
+    "updatedAt": "2026-11-24T14:24:11.000Z"
+  },
+  {
+    "name": "sparkles",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["ai", "magic", "stars", "shine", "smart", "generate", "effects", "twinkle"],
+    "createdAt": "2026-11-24T14:24:11.000Z",
+    "updatedAt": "2026-11-24T14:24:11.000Z"
+  },
+  {
     "name": "pencil",
     "category": "actions",
     "categories": ["actions", "objects", "text"],
@@ -3141,10 +3165,26 @@
     "updatedAt": "2026-11-25T13:48:31.804Z"
   },
   {
+    "name": "pin",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["pin", "pushpin", "thumbtack", "attach", "stick", "keep", "favorite", "fixed"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
     "name": "history",
     "category": "objects",
     "categories": ["objects", "status"],
     "keywords": ["history", "recent", "past", "log", "time", "clock", "undo", "activity", "timeline", "revisions"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "target",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["target", "goal", "aim", "focus", "bullseye", "objective", "mission", "accuracy"],
     "createdAt": "2026-11-25T20:15:14.997Z",
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
@@ -3692,6 +3732,30 @@
     "category": "layout",
     "categories": ["layout"],
     "keywords": ["divider", "separator", "vertical rule", "line", "split", "columns"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "pin-off",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["unpin", "pin off", "detach", "remove pin", "unstick", "unfavorite"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "pin-diagonal",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["pin", "pushpin", "tack", "attach", "stick", "fix", "keep on top", "favorite"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "pin-diagonal-off",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["unpin", "pin off", "pushpin off", "detach", "remove pin", "unstick", "unfavorite", "tack"],
     "createdAt": "2026-12-03T07:01:07.797Z",
     "updatedAt": "2026-12-03T07:01:07.797Z"
   },
