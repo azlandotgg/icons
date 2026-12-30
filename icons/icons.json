@@ -8,6 +8,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-down-circle",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["down", "download", "decrease", "circle", "fall", "bottom"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-down-left",
     "category": "arrows",
     "categories": ["arrows"],
@@ -32,6 +40,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-left-circle",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["back", "previous", "return", "circle", "left", "go back"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-left-right",
     "category": "arrows",
     "categories": ["arrows"],
@@ -48,10 +64,26 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-right-circle",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["next", "forward", "go", "circle", "continue", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-up",
     "category": "arrows",
     "categories": ["arrows"],
     "keywords": ["up", "increase", "rise", "top", "ascend", "north", "upward"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up-circle",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["up", "upload", "increase", "circle", "rise", "top"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
@@ -76,6 +108,22 @@
     "category": "arrows",
     "categories": ["arrows"],
     "keywords": ["external", "open", "link out", "diagonal", "northeast", "growth", "go to"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-uturn-down-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["u-turn", "return", "back", "reply", "bend", "turn back"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-uturn-down-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["u-turn", "forward", "bend", "turn", "redirect", "turn right"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
@@ -124,6 +172,38 @@
     "category": "status",
     "categories": ["status", "actions"],
     "keywords": ["checkbox", "checked", "done", "selected", "task", "todo", "tick", "square"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "corner-down-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["enter", "return", "newline", "submit", "keyboard", "bend"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "corner-down-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["indent", "reply", "subitem", "branch", "bend", "nested"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "corner-up-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["reply", "back", "return", "bend", "turn", "respond"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "corner-up-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["forward", "share", "redirect", "bend", "turn", "send on"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
