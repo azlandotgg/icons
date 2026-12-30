@@ -1299,6 +1299,46 @@
     "updatedAt": "2026-11-26T06:44:23.117Z"
   },
   {
+    "name": "bell",
+    "category": "communication",
+    "categories": ["communication", "objects", "status"],
+    "keywords": ["notification", "alert", "alarm", "reminder", "ring", "notify", "inbox"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "bell-off",
+    "category": "communication",
+    "categories": ["communication", "status"],
+    "keywords": ["notifications off", "mute", "silent", "do not disturb", "disable alerts", "quiet", "unsubscribe"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "mail",
+    "category": "communication",
+    "categories": ["communication", "objects"],
+    "keywords": ["email", "envelope", "message", "inbox", "letter", "send", "newsletter"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "mail-open",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["read", "opened", "email", "envelope", "message", "inbox", "letter"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "at-sign",
+    "category": "communication",
+    "categories": ["communication", "text"],
+    "keywords": ["at", "mention", "email", "handle", "username", "address"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
     "name": "message-circle",
     "category": "communication",
     "categories": ["communication"],
@@ -1340,6 +1380,14 @@
     ],
     "createdAt": "2026-11-26T06:32:27.342Z",
     "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "inbox",
+    "category": "communication",
+    "categories": ["communication", "files", "objects"],
+    "keywords": ["inbox", "tray", "mail", "incoming", "messages", "received", "email"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
   },
   {
     "name": "phone",
@@ -1513,6 +1561,14 @@
     "keywords": ["chat", "conversation", "messages", "discussion", "forum", "talk", "comments"],
     "createdAt": "2026-11-25T06:55:14.000Z",
     "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "send",
+    "category": "communication",
+    "categories": ["communication", "actions"],
+    "keywords": ["send", "paper plane", "message", "submit", "share", "deliver", "post", "dispatch"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
   },
   {
     "name": "thumbs-up",
@@ -1954,6 +2010,14 @@
     "updatedAt": "2026-12-02T12:24:18.794Z"
   },
   {
+    "name": "inbox-full",
+    "category": "communication",
+    "categories": ["communication", "files"],
+    "keywords": ["inbox full", "tray full", "new mail", "unread", "messages", "received", "incoming", "inbox"],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
     "name": "drive",
     "category": "devices",
     "categories": ["devices", "development", "files"],
@@ -2119,6 +2183,14 @@
     "category": "people",
     "categories": ["people"],
     "keywords": ["gender", "man", "boy", "mars", "sex", "masculine", "symbol"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "megaphone",
+    "category": "communication",
+    "categories": ["communication", "media"],
+    "keywords": ["announcement", "bullhorn", "broadcast", "advertise", "speaker", "news", "promotion"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
