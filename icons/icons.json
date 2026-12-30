@@ -94,5 +94,85 @@
     "keywords": ["close", "clear", "remove", "dismiss", "small x", "indicator", "tag", "chip"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "search",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["find", "magnifying glass", "look up", "query", "explore", "lookup", "seek"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "filter",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["sort", "refine", "narrow", "funnel", "options", "criteria", "lines"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "sliders",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["adjust", "controls", "settings", "preferences", "tune", "mixer", "equalizer"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "settings",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["gear", "cog", "preferences", "options", "configuration", "setup", "system"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "settings-nut",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["nut", "hexagon", "preferences", "options", "configuration", "bolt", "hardware", "settings-2"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "sliders-vertical",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["adjust", "controls", "mixer", "equalizer", "levels", "tune", "vertical"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "search-circle",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["search", "find", "magnifying glass", "circle", "search button", "lookup"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "eye",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["view", "show", "visible", "see", "watch", "preview", "look", "reveal"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "eye-off",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["hide", "hidden", "invisible", "unseen", "private", "conceal", "password"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "search-sparkle",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["search", "find", "ask", "ai", "magic", "generate", "search sparkle"],
+    "createdAt": "2026-11-24T19:37:26.000Z",
+    "updatedAt": "2026-11-24T19:37:26.000Z"
   }
 ]
