@@ -3173,6 +3173,22 @@
     "updatedAt": "2026-11-25T19:51:24.339Z"
   },
   {
+    "name": "lightbulb",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["lightbulb", "idea", "tip", "hint", "insight", "light", "bulb", "think"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
+    "name": "book-open",
+    "category": "objects",
+    "categories": ["objects", "files", "text"],
+    "keywords": ["book", "open book", "read", "docs", "documentation", "guide", "manual", "library", "learn"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
     "name": "history",
     "category": "objects",
     "categories": ["objects", "status"],
@@ -3736,6 +3752,14 @@
     "updatedAt": "2026-12-03T07:01:07.797Z"
   },
   {
+    "name": "sticky-note",
+    "category": "objects",
+    "categories": ["objects", "files", "text"],
+    "keywords": ["sticky note", "note", "post-it", "memo", "reminder", "sticker", "notes"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "pin-off",
     "category": "objects",
     "categories": ["objects", "actions"],
@@ -3856,6 +3880,14 @@
       "chemistry",
       "footnote"
     ],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "book",
+    "category": "objects",
+    "categories": ["objects", "files", "text"],
+    "keywords": ["book", "read", "library", "documentation", "guide", "manual", "notebook", "learn"],
     "createdAt": "2026-12-03T12:22:48.870Z",
     "updatedAt": "2026-12-03T12:22:48.870Z"
   },
@@ -4072,6 +4104,14 @@
     "category": "objects",
     "categories": ["objects", "actions"],
     "keywords": ["paint bucket", "fill", "bucket", "fill color", "paint", "color", "pour", "background"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "presentation",
+    "category": "objects",
+    "categories": ["objects", "charts", "media"],
+    "keywords": ["presentation", "present", "slides", "slideshow", "board", "whiteboard", "screen", "meeting", "pitch"],
     "createdAt": "2026-12-03T12:54:19.574Z",
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
@@ -4442,6 +4482,22 @@
     "updatedAt": "2026-12-30T18:22:12.271Z"
   },
   {
+    "name": "brain",
+    "category": "objects",
+    "categories": ["objects", "people"],
+    "keywords": ["mind", "intelligence", "thinking", "memory", "neurology", "head", "thought", "cognition"],
+    "createdAt": "2026-12-30T18:26:10.808Z",
+    "updatedAt": "2026-12-30T18:26:10.808Z"
+  },
+  {
+    "name": "brain-sparkle",
+    "category": "objects",
+    "categories": ["objects", "development"],
+    "keywords": ["ai", "mind", "brain", "smart", "artificial intelligence", "learning", "reasoning"],
+    "createdAt": "2026-12-30T18:26:10.808Z",
+    "updatedAt": "2026-12-30T18:26:10.808Z"
+  },
+  {
     "name": "brightness-high",
     "category": "devices",
     "categories": ["devices", "actions"],
@@ -4454,6 +4510,30 @@
     "category": "devices",
     "categories": ["devices", "actions"],
     "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "cards",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["deck", "stack", "playing cards", "flashcards", "collection", "overlap", "swipe"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "cards-plus",
+    "category": "objects",
+    "categories": ["objects", "layout", "actions"],
+    "keywords": ["cards", "deck", "add", "new", "plus", "stack", "flashcards", "collection"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "cards-text",
+    "category": "objects",
+    "categories": ["objects", "text", "layout"],
+    "keywords": ["cards", "text", "notes", "flashcards", "deck", "study", "index cards", "typography"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
@@ -4558,6 +4638,14 @@
     "category": "media",
     "categories": ["media", "devices"],
     "keywords": ["camera", "lens", "fov", "viewing angle", "focus", "perspective", "wide"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "graduation-cap",
+    "category": "objects",
+    "categories": ["objects", "people"],
+    "keywords": ["student", "hat", "mortarboard", "school", "education", "university", "graduate", "learn", "degree"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
