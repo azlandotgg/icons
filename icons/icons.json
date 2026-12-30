@@ -1299,6 +1299,49 @@
     "updatedAt": "2026-11-26T06:44:23.117Z"
   },
   {
+    "name": "message-circle",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["chat", "message", "comment", "conversation", "speech bubble", "reply", "talk"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "message-circle-more",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["typing", "chat", "message", "more", "ellipsis", "dots", "pending reply"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "message-circle-text",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["chat", "message", "text", "comment", "note", "conversation", "reply"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "message-circle-plus",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": [
+      "message circle plus",
+      "new message",
+      "new chat",
+      "chat",
+      "message",
+      "comment",
+      "conversation",
+      "add",
+      "new",
+      "create"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
     "name": "folder-open",
     "category": "files",
     "categories": ["files", "development"],
@@ -1374,6 +1417,80 @@
     ],
     "createdAt": "2026-11-26T06:44:23.117Z",
     "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "bubble",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["chat", "bubble", "comment", "conversation", "speech", "reply", "message"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "bubble-text",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["chat", "message", "text", "comment", "note", "conversation", "bubble text"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "bubble-more",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["typing", "chat", "message", "more", "ellipsis", "dots", "bubble more"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "message-circles",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["chat", "conversation", "messages", "discussion", "forum", "talk", "comments"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "thumbs-up",
+    "category": "communication",
+    "categories": ["communication", "actions", "people"],
+    "keywords": [
+      "thumbs up",
+      "like",
+      "approve",
+      "good",
+      "yes",
+      "agree",
+      "feedback",
+      "rate",
+      "vote",
+      "review",
+      "reaction",
+      "hand"
+    ],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "thumbs-down",
+    "category": "communication",
+    "categories": ["communication", "actions", "people"],
+    "keywords": [
+      "thumbs down",
+      "dislike",
+      "disapprove",
+      "bad",
+      "no",
+      "disagree",
+      "feedback",
+      "rate",
+      "vote",
+      "review",
+      "reaction",
+      "hand"
+    ],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
     "name": "battery",
@@ -1691,6 +1808,14 @@
     "keywords": ["activity", "pulse", "heartbeat", "health", "monitor", "vitals", "stats", "performance"],
     "createdAt": "2026-12-01T13:28:08.461Z",
     "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
+    "name": "bot-chat",
+    "category": "communication",
+    "categories": ["communication", "development"],
+    "keywords": ["bot", "robot", "chatbot", "ai", "assistant", "chat", "message", "conversation", "bubble", "support"],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
   },
   {
     "name": "cpu",
