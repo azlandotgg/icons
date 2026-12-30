@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Not wrapped in :where(), so these win over the base utilities by specificity rather than by stylesheet order. */
+@custom-variant night ([data-background="dark"] &);
+@custom-variant dark ([data-theme="dark"] &);
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-grid: var(--grid);
+  --color-grid-strong: var(--grid-strong);
+  --color-guide: var(--guide);
+  --font-mono: var(--font-paper-mono), ui-monospace, Menlo, monospace;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-popover: 0 4px 16px -4px rgb(0 0 0 / 0.14), 0 1px 2px rgb(0 0 0 / 0.06);
+  --font-hand: var(--font-reenie-beanie), cursive;
+}
+
+@utility button-outline {
+  @apply bg-[#1b1b1b] inset-ring inset-ring-[#ffffff0e];
+  &:is(:hover:not(:disabled), [data-popup-open]) {
+    background-color: #272727;
+  }
+}
+
+html {
+  scroll-padding-top: 4.5rem;
+}
+
+/* Clickable things never start a text selection on click or drag. In the base layer, so `select-text` can opt back in. */
+@layer base {
+  :is(
+    a,
+    button,
+    select,
+    summary,
+    label,
+    [role="button"],
+    [role="tab"],
+    [role="menuitem"],
+    [role="menuitemradio"],
+    [role="menuitemcheckbox"],
+    [role="option"],
+    [role="switch"],
+    [role="checkbox"],
+    [role="radio"],
+    [role="slider"]
+  ) {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+:root {
+  --ease-panel: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .popup-motion {
+    transform-origin: var(--transform-origin, center);
+    transition:
+      opacity 110ms ease-out,
+      scale 150ms var(--ease-panel);
+  }
+  .popup-motion:is([data-starting-style], [data-ending-style]) {
+    opacity: 0;
+    scale: 0.975;
+  }
+  .popup-motion[data-ending-style] {
+    transition-duration: 90ms;
+  }
+}
