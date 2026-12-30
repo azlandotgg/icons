@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "name": "check",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["done", "confirm", "ok", "yes", "complete", "tick", "approve", "success"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "check-small",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["done", "confirm", "tick", "selected", "small check", "indicator", "checked"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "minus",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["remove", "subtract", "decrease", "less", "delete", "dash", "line", "collapse"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "minus-circle",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["remove", "subtract", "decrease", "delete", "circle", "stop", "block", "less"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "minus-small",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["remove", "subtract", "decrease", "small minus", "indicator", "stepper", "less"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "minus-square",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["indeterminate", "checkbox", "partial", "remove", "collapse", "square", "subtract", "mixed"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "plus",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["add", "new", "create", "insert", "more", "increase", "cross", "math"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "plus-circle",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["add", "new", "create", "insert", "plus in circle", "round plus", "add button", "circle"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "plus-small",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["add", "new", "create", "insert", "more", "small plus", "indicator", "inline"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "plus-square",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["add", "new", "create", "insert", "plus in square", "add button", "box", "square"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "x",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["close", "cancel", "remove", "delete", "dismiss", "clear", "cross", "no"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "x-small",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["close", "clear", "remove", "dismiss", "small x", "indicator", "tag", "chip"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  }
+]
