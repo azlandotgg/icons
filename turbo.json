@@ -1,0 +1,24 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "//#generate": {
+      "inputs": ["icons/**", "scripts/**"],
+      "outputs": ["packages/*/src/icons/**"]
+    },
+    "build": {
+      "dependsOn": ["//#generate", "^build"],
+      "outputs": ["dist/**", "out/**", ".next/**", "!.next/cache/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["//#generate", "^build", "build"]
+    },
+    "test": {
+      "dependsOn": ["build"]
+    },
+    "dev": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true
+    }
+  }
+}

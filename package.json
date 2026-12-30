@@ -1,0 +1,37 @@
+{
+  "name": "azlan-icons",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "generate": "node scripts/generate.ts",
+    "icon:touch": "node scripts/touch-icon.ts",
+    "release:version": "node scripts/set-version.ts",
+    "release:notes": "node scripts/release-notes.ts",
+    "lint": "biome check && node scripts/lint-icons.ts && tsc -p scripts && turbo run typecheck",
+    "format": "biome check --write",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.7",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@types/node": "^26.6.6",
+    "canvaskit-wasm": "^0.42.0",
+    "husky": "^9.1.7",
+    "svgson": "^5.3.1",
+    "turbo": "^2.11.11",
+    "typescript": "^7.0.2"
+  },
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
+  }
+}
