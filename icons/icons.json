@@ -184,6 +184,46 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "caret-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["triangle down", "dropdown", "expand", "open", "select", "menu", "disclosure", "down"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "caret-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["triangle left", "collapse", "disclosure", "previous", "back", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "caret-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["triangle right", "expand", "disclosure", "next", "tree", "submenu", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "caret-up",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["triangle up", "collapse", "close", "sort ascending", "menu", "disclosure", "up"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "caret-up-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["sort", "select", "dropdown", "order", "up down", "triangles", "reorder"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "check",
     "category": "actions",
     "categories": ["actions", "status"],
@@ -212,6 +252,38 @@
     "category": "status",
     "categories": ["status", "actions"],
     "keywords": ["checkbox", "checked", "done", "selected", "task", "todo", "tick", "square"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevrons-down",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["expand all", "scroll down", "double chevron", "more", "down", "unfold"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevrons-left",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["first", "skip back", "rewind", "double chevron", "previous", "start", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevrons-right",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["last", "skip forward", "fast forward", "double chevron", "next", "end", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "chevrons-up",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["collapse all", "scroll up", "double chevron", "top", "up", "fold"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
