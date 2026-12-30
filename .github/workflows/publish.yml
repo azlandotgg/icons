@@ -1,0 +1,40 @@
+name: Publish
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/set-version.ts --check "${TAG#v}"
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+      - run: pnpm exec turbo run build --filter="./packages/*"
+
+      - name: Publish to npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          # A tag with a dash, like v0.1.0-rc.1, goes to `next` so it never becomes what people get by default.
+          case "$TAG" in *-*) npm_tag=next ;; *) npm_tag=latest ;; esac
+          pnpm --filter "./packages/*" publish --access public --no-git-checks --provenance --tag "$npm_tag"
