@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cone-filled-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20"><rect width="20" height="20" fill="#fff" stroke="none"/><path d="M1 15.35L3 14.25C6 12.6 14 12.6 17 14.25L19 15.35" fill="none" stroke="#000"/></mask><g mask="url(#cone-filled-cut)"><path d="M8.75 3.5Q10 1 11.25 3.5L16.75 13.5C18.25 16.25 14 17.5 10 17.5C6 17.5 1.75 16.25 3.25 13.5Z"/></g>
+</svg>

@@ -400,6 +400,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "cube",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["cube", "box", "shape", "3d", "block", "isometric"],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
     "name": "maximize",
     "category": "arrows",
     "categories": ["arrows", "actions", "layout"],
@@ -3045,6 +3053,86 @@
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
+    "name": "circle",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["circle", "round", "shape", "dot", "ring", "oval", "geometry", "record"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "square",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["square", "shape", "box", "rounded square", "tile", "stop", "geometry", "block"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "triangle",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["triangle", "shape", "delta", "pyramid", "geometry", "warning shape", "three sides"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "diamond",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["diamond", "rhombus", "shape", "geometry", "gem", "rotated square", "decision"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "pentagon",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["pentagon", "shape", "five sides", "geometry", "polygon", "badge"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "hexagon",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["hexagon", "shape", "six sides", "geometry", "polygon", "honeycomb", "cell"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "octagon",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["octagon", "shape", "eight sides", "geometry", "polygon", "stop sign"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "rectangle-horizontal",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["rectangle", "shape", "landscape", "wide", "geometry", "card", "banner"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "rectangle-vertical",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["rectangle", "shape", "portrait", "tall", "geometry", "card", "page"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "circle-dashed",
+    "category": "objects",
+    "categories": ["objects", "layout"],
+    "keywords": ["circle", "dashed", "dotted circle", "placeholder", "selection", "empty", "pending", "shape"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
     "name": "history",
     "category": "objects",
     "categories": ["objects", "status"],
@@ -3852,6 +3940,14 @@
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
   {
+    "name": "line",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["line", "line tool", "draw line", "straight line", "stroke", "segment", "connector"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
     "name": "frame",
     "category": "layout",
     "categories": ["layout"],
@@ -4254,6 +4350,14 @@
     "category": "media",
     "categories": ["media"],
     "keywords": ["cc", "closed captioning", "subtitles", "accessibility", "transcript", "captions", "video", "player"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "cone",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["geometry", "solid", "shape", "volume", "3d", "primitive"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
