@@ -1342,6 +1342,70 @@
     "updatedAt": "2026-11-26T06:32:27.342Z"
   },
   {
+    "name": "phone",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": ["phone", "call", "telephone", "handset", "contact", "dial", "ring"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-call",
+    "category": "communication",
+    "categories": ["communication", "devices", "people"],
+    "keywords": ["calling", "ringing", "call", "phone", "active call", "incoming", "ring"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-incoming",
+    "category": "communication",
+    "categories": ["communication", "arrows", "devices"],
+    "keywords": ["incoming call", "received call", "phone", "call", "answer", "inbound", "ring"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-outgoing",
+    "category": "communication",
+    "categories": ["communication", "arrows", "devices"],
+    "keywords": ["outgoing call", "dialed", "phone", "call", "outbound", "place call", "dial"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-pause",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": ["hold", "on hold", "pause call", "phone", "call", "wait", "paused"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-hang-up",
+    "category": "communication",
+    "categories": ["communication", "actions", "devices"],
+    "keywords": ["hang up", "end call", "decline", "reject", "phone", "call end", "disconnect"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "phone-x",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": ["missed call", "declined", "call failed", "phone", "blocked", "rejected", "no call"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
+    "name": "voicemail",
+    "category": "communication",
+    "categories": ["communication"],
+    "keywords": ["recording", "voice message", "tape", "audio", "message", "answering machine", "listen"],
+    "createdAt": "2026-11-25T06:55:14.000Z",
+    "updatedAt": "2026-11-25T06:55:14.000Z"
+  },
+  {
     "name": "folder-open",
     "category": "files",
     "categories": ["files", "development"],
@@ -1919,6 +1983,23 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "hotspot",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": [
+      "personal hotspot",
+      "hotspot",
+      "tethering",
+      "share connection",
+      "broadcast",
+      "wireless",
+      "signal",
+      "network"
+    ],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
     "name": "spinner",
     "category": "status",
     "categories": ["status"],
@@ -1998,6 +2079,22 @@
     "category": "devices",
     "categories": ["devices", "actions"],
     "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "dialpad-off",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": ["keypad", "phone", "hide", "dial", "call", "telephone", "disabled", "off"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "dialpad",
+    "category": "communication",
+    "categories": ["communication", "devices"],
+    "keywords": ["keypad", "phone", "dial", "call", "telephone", "number pad", "dtmf"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
