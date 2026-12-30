@@ -1,0 +1,56 @@
+{
+  "name": "@azlan-icons/vue",
+  "version": "0.0.0",
+  "description": "20px Vue icons, outline and filled. Tree-shakable, one file per icon.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azlandotgg/icons.git",
+    "directory": "packages/vue"
+  },
+  "homepage": "https://icons.azlanibrahim.com",
+  "bugs": {
+    "url": "https://github.com/azlandotgg/icons/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "keywords": [
+    "icons",
+    "vue",
+    "svg",
+    "icon-library"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/icons/*.d.ts",
+      "default": "./dist/icons/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.5",
+    "@types/node": "^26.6.6",
+    "publint": "^0.3.25",
+    "tsdown": "^0.23.7",
+    "typescript": "^7.0.2",
+    "vue": "^3.5.45"
+  }
+}
