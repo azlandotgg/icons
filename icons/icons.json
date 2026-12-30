@@ -1015,6 +1015,22 @@
     "updatedAt": "2026-11-24T19:03:27.000Z"
   },
   {
+    "name": "menu",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["hamburger", "navigation", "lines", "sidebar toggle", "list", "nav", "open menu"],
+    "createdAt": "2026-11-24T19:03:27.000Z",
+    "updatedAt": "2026-11-24T19:03:27.000Z"
+  },
+  {
+    "name": "menu-compact",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["menu", "two lines", "hamburger", "navigation", "equal", "compact menu", "menu-2"],
+    "createdAt": "2026-11-24T19:03:27.000Z",
+    "updatedAt": "2026-11-24T19:03:27.000Z"
+  },
+  {
     "name": "focus",
     "category": "actions",
     "categories": ["actions", "media"],
@@ -1806,6 +1822,81 @@
     ],
     "createdAt": "2026-11-25T07:56:48.326Z",
     "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "panel-bottom",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["bottom panel", "footer", "console", "terminal panel", "bottom bar", "layout", "drawer", "split view"],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
+  },
+  {
+    "name": "panel-left",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "sidebar",
+      "side panel",
+      "left panel",
+      "navigation",
+      "drawer",
+      "layout",
+      "split view",
+      "toggle sidebar"
+    ],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
+  },
+  {
+    "name": "panel-right",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["sidebar", "side panel", "right panel", "inspector", "details", "drawer", "layout", "split view"],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
+  },
+  {
+    "name": "panel-top",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["top panel", "header", "toolbar", "top bar", "layout", "banner", "split view"],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
+  },
+  {
+    "name": "sidebar-left",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "sidebar",
+      "side panel",
+      "left sidebar",
+      "navigation",
+      "toggle sidebar",
+      "show sidebar",
+      "layout",
+      "panel-left-2"
+    ],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
+  },
+  {
+    "name": "sidebar-right",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "sidebar",
+      "side panel",
+      "right sidebar",
+      "inspector",
+      "toggle sidebar",
+      "show sidebar",
+      "layout",
+      "panel-right-2"
+    ],
+    "createdAt": "2026-11-25T08:53:16.168Z",
+    "updatedAt": "2026-11-25T08:53:16.168Z"
   },
   {
     "name": "archive",
@@ -2674,6 +2765,32 @@
     "keywords": ["graph", "graph view", "network", "nodes", "connections", "links", "mind map", "relations"],
     "createdAt": "2026-12-03T12:22:48.870Z",
     "updatedAt": "2026-12-03T12:22:48.870Z"
+  },
+  {
+    "name": "menu-short",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["menu", "short line", "hamburger", "navigation", "sidebar", "drawer", "open menu", "nav", "text menu"],
+    "createdAt": "2026-12-03T12:26:08.552Z",
+    "updatedAt": "2026-12-03T12:26:08.552Z"
+  },
+  {
+    "name": "menu-compact-short",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "menu",
+      "two lines",
+      "short line",
+      "hamburger",
+      "navigation",
+      "sidebar",
+      "drawer",
+      "compact menu",
+      "open menu"
+    ],
+    "createdAt": "2026-12-03T12:27:01.755Z",
+    "updatedAt": "2026-12-03T12:27:01.755Z"
   },
   {
     "name": "hand",
