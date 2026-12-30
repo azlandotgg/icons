@@ -152,6 +152,70 @@
     "updatedAt": "2026-11-24T14:21:34.000Z"
   },
   {
+    "name": "trash",
+    "category": "actions",
+    "categories": ["actions", "files", "objects"],
+    "keywords": ["delete", "remove", "bin", "garbage", "discard", "rubbish", "waste", "clear"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "copy",
+    "category": "actions",
+    "categories": ["actions", "files", "text"],
+    "keywords": ["duplicate", "clone", "copy to clipboard", "paste", "two squares", "documents"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "copy-right",
+    "category": "actions",
+    "categories": ["actions", "files"],
+    "keywords": ["copy", "duplicate", "clone", "copy to clipboard", "two squares", "documents", "upper right"],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "clipboard",
+    "category": "actions",
+    "categories": ["actions", "files", "objects", "text"],
+    "keywords": ["paste", "clipboard", "board", "notes", "copy", "task list"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "scissors",
+    "category": "actions",
+    "categories": ["actions", "objects", "text"],
+    "keywords": ["cut", "trim", "clip", "snip", "shears", "crop"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "backspace",
+    "category": "actions",
+    "categories": ["actions", "text"],
+    "keywords": ["delete", "backspace", "erase", "remove", "clear", "keyboard", "delete left", "undo typing"],
+    "createdAt": "2026-11-24T14:55:00.000Z",
+    "updatedAt": "2026-11-24T14:55:00.000Z"
+  },
+  {
+    "name": "download",
+    "category": "actions",
+    "categories": ["actions", "arrows", "files"],
+    "keywords": ["save", "get", "import", "arrow down", "tray", "receive", "fetch"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
+    "name": "upload",
+    "category": "actions",
+    "categories": ["actions", "arrows", "files"],
+    "keywords": ["send", "import", "publish", "arrow up", "tray", "attach", "put"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
     "name": "share",
     "category": "actions",
     "categories": ["actions", "communication"],
@@ -201,6 +265,14 @@
     "keywords": ["link plus", "add link", "chain", "url", "hyperlink", "connect", "add", "new", "create"],
     "createdAt": "2026-11-26T06:32:27.342Z",
     "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "paperclip",
+    "category": "actions",
+    "categories": ["actions", "files", "objects", "text"],
+    "keywords": ["attach", "attachment", "clip", "file", "add file", "document"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
   },
   {
     "name": "eye",
