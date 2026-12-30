@@ -1376,6 +1376,14 @@
     "updatedAt": "2026-11-26T06:44:23.117Z"
   },
   {
+    "name": "archive",
+    "category": "files",
+    "categories": ["files", "actions"],
+    "keywords": ["archive", "box", "storage", "store", "inbox", "file away", "keep", "boxes"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "circle-alert",
     "category": "status",
     "categories": ["status"],
@@ -1412,6 +1420,14 @@
     "category": "status",
     "categories": ["status"],
     "keywords": ["loading", "spinner", "progress", "wait", "busy", "pending", "ring"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "save",
+    "category": "files",
+    "categories": ["files", "actions"],
+    "keywords": ["save", "floppy disk", "store", "disk", "keep", "save file", "storage", "persist"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
@@ -1462,6 +1478,54 @@
     "keywords": ["file code", "source", "script", "code file", "program", "developer", "document", "snippet"],
     "createdAt": "2026-12-01T17:24:28.795Z",
     "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "cloud-upload",
+    "category": "files",
+    "categories": ["files", "actions", "arrows"],
+    "keywords": ["cloud upload", "upload", "backup", "save to cloud", "push", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
+  },
+  {
+    "name": "cloud-download",
+    "category": "files",
+    "categories": ["files", "actions", "arrows"],
+    "keywords": ["cloud download", "download", "restore", "get from cloud", "pull", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
+  },
+  {
+    "name": "cloud-off",
+    "category": "files",
+    "categories": ["files", "status"],
+    "keywords": ["cloud off", "offline", "no connection", "disconnected", "sync off", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
+  },
+  {
+    "name": "cloud-check",
+    "category": "files",
+    "categories": ["files", "status"],
+    "keywords": ["cloud check", "synced", "saved", "backed up", "up to date", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
+  },
+  {
+    "name": "cloud-x",
+    "category": "files",
+    "categories": ["files", "status"],
+    "keywords": ["cloud x", "sync failed", "not synced", "error", "failed", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
+  },
+  {
+    "name": "cloud-settings",
+    "category": "files",
+    "categories": ["files", "development"],
+    "keywords": ["cloud settings", "cloud config", "sync settings", "preferences", "cloud", "cloud storage", "sync"],
+    "createdAt": "2026-12-02T12:24:18.794Z",
+    "updatedAt": "2026-12-02T12:24:18.794Z"
   },
   {
     "name": "page-text",
