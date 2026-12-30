@@ -1416,6 +1416,113 @@
     "updatedAt": "2026-11-25T07:56:48.326Z"
   },
   {
+    "name": "signal",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["cellular", "network", "reception", "bars", "mobile", "connection", "strength", "full signal"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "signal-low",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["weak signal", "cellular", "network", "reception", "bars", "connection", "poor"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "signal-medium",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["signal strength", "cellular", "network", "reception", "bars", "connection", "fair"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "signal-none",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["no signal", "unavailable", "no service", "empty signal", "searching", "reception", "bars"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "signal-off",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["no signal", "no service", "offline", "cellular off", "network off", "reception", "signal-slash"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "wifi",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["wireless", "internet", "network", "connection", "signal", "online", "hotspot", "full wifi"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "wifi-low",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": [
+      "wifi",
+      "weak signal",
+      "wireless",
+      "connection",
+      "network",
+      "internet",
+      "poor connection",
+      "low strength"
+    ],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "wifi-medium",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["wireless", "internet", "network", "connection", "signal", "fair signal", "wifi strength"],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "wifi-none",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": [
+      "no wifi signal",
+      "wifi",
+      "wireless",
+      "no connection",
+      "searching",
+      "unavailable",
+      "network",
+      "empty wifi"
+    ],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
+    "name": "wifi-off",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": [
+      "no wifi",
+      "offline",
+      "disconnected",
+      "no internet",
+      "wireless off",
+      "network off",
+      "wifi-slash",
+      "airplane mode"
+    ],
+    "createdAt": "2026-11-25T07:56:48.326Z",
+    "updatedAt": "2026-11-25T07:56:48.326Z"
+  },
+  {
     "name": "archive",
     "category": "files",
     "categories": ["files", "actions"],
@@ -1512,6 +1619,14 @@
     ],
     "createdAt": "2026-11-25T10:35:02.496Z",
     "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
+    "name": "bluetooth",
+    "category": "devices",
+    "categories": ["devices", "communication", "status"],
+    "keywords": ["bluetooth", "wireless", "connect", "pair", "signal", "device", "headphones", "connection"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
     "name": "activity",
@@ -1713,6 +1828,14 @@
     "category": "status",
     "categories": ["status", "people"],
     "keywords": ["verified check", "badge", "seal", "checkmark", "authentic", "official", "approved", "certified"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "wifi-alert",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["wifi", "wireless", "network", "alert", "warning", "connection", "error", "internet"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   }
