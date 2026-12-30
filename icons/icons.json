@@ -2087,6 +2087,146 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "credit-card",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["card", "payment", "pay", "billing", "debit", "checkout", "purchase", "bank card", "subscription"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "credit-card-plus",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["credit card plus", "add card", "new payment method", "card", "payment", "pay", "billing", "debit"],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "credit-card-minus",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "credit card minus",
+      "remove card",
+      "delete payment method",
+      "remove",
+      "subtract",
+      "card",
+      "payment",
+      "pay",
+      "billing"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "credit-card-eye",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "credit card eye",
+      "show card details",
+      "view card number",
+      "reveal",
+      "payment",
+      "billing",
+      "debit",
+      "visibility"
+    ],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "credit-card-eye-slash",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "credit card eye off",
+      "hide card details",
+      "hide card number",
+      "private",
+      "payment",
+      "billing",
+      "debit",
+      "visibility",
+      "credit-card-eye-off"
+    ],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "credit-card-check",
+    "category": "commerce",
+    "categories": ["commerce", "status"],
+    "keywords": [
+      "credit card check",
+      "paid",
+      "payment successful",
+      "approved",
+      "card",
+      "payment",
+      "pay",
+      "billing",
+      "debit"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "credit-card-x",
+    "category": "commerce",
+    "categories": ["commerce", "status"],
+    "keywords": [
+      "credit card x",
+      "declined",
+      "payment failed",
+      "remove card",
+      "card",
+      "payment",
+      "pay",
+      "billing",
+      "debit"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "credit-card-settings",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": [
+      "credit card settings",
+      "payment settings",
+      "manage cards",
+      "billing",
+      "settings",
+      "configure",
+      "preferences",
+      "card",
+      "payment",
+      "pay"
+    ],
+    "createdAt": "2026-11-26T06:44:23.117Z",
+    "updatedAt": "2026-11-26T06:44:23.117Z"
+  },
+  {
+    "name": "wallet",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["wallet", "payment", "money", "balance", "funds", "pay", "finance", "billfold"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "banknote",
+    "category": "commerce",
+    "categories": ["commerce"],
+    "keywords": ["banknote", "money", "cash", "bill", "payment", "currency", "pay", "price"],
+    "createdAt": "2026-12-01T13:28:08.461Z",
+    "updatedAt": "2026-12-01T13:28:08.461Z"
+  },
+  {
     "name": "activity",
     "category": "status",
     "categories": ["status", "charts"],
