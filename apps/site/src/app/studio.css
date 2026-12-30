@@ -1,0 +1,206 @@
+.flash-home {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - 3.5625rem);
+}
+.flash-hero {
+  width: min(90%, 1140px);
+  margin: auto;
+  padding: 36px 0 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(24px, 3.5dvh, 38px);
+  isolation: isolate;
+}
+.flash-mark {
+  --progress: 1;
+  --travel: -40px;
+  --lift: -145px;
+  --growth: 5.4;
+  position: relative;
+  isolation: isolate;
+  width: min(82vw, 60dvh, 550px);
+}
+.flash-mark > svg {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.flash-field {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  width: min(185%, 98vw);
+  top: 27%;
+  left: 50%;
+  translate: -50% -50%;
+  opacity: clamp(0, calc((var(--progress) - 0.8) * 5), 1);
+  mask-image: radial-gradient(ellipse 50% 47%, #000 12%, #000b 45%, transparent 100%);
+}
+.flash-field canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.5;
+}
+.flash-field::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse closest-side, #b3ff6724, transparent 72%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flash-field canvas {
+    animation: discharge 1s 0.76s ease-out;
+  }
+}
+@keyframes discharge {
+  0% {
+    scale: 0.78;
+    opacity: 0.5;
+  }
+  25% {
+    opacity: 0.86;
+  }
+  100% {
+    scale: 1;
+    opacity: 0.5;
+  }
+}
+.studio-bot {
+  fill: var(--logo-color);
+  transform: translate(calc(var(--travel) * var(--progress)), calc(var(--lift) * var(--progress)))
+    scale(calc(1 + (var(--growth) - 1) * var(--progress) * var(--progress)))
+    rotate(calc(-10deg * (1 - var(--progress))));
+}
+.studio-dot {
+  transform: scale(var(--progress));
+  opacity: var(--progress);
+}
+.studio-head[data-pressed] .studio-eyes rect {
+  y: -0.75px;
+  height: 1.5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .studio-eyes rect {
+    transition:
+      y 240ms cubic-bezier(0.22, 0.78, 0.24, 1.08),
+      height 240ms cubic-bezier(0.22, 0.78, 0.24, 1.08);
+  }
+  .studio-head[data-pressed] .studio-eyes rect {
+    transition:
+      y 130ms cubic-bezier(0.4, 0, 0.25, 1),
+      height 130ms cubic-bezier(0.4, 0, 0.25, 1);
+  }
+  .flash-mark {
+    --progress: 0;
+  }
+}
+.flash-hero p {
+  font-size: clamp(16px, 1.45vw, 20px);
+  line-height: 1.45;
+  color: #aaa;
+  letter-spacing: -0.026em;
+  text-wrap: balance;
+  max-width: 41ch;
+}
+.flash-hero p span {
+  color: #929292;
+  display: block;
+}
+.flash-hero .home-actions {
+  margin: 0;
+  gap: 12px;
+  font-size: 14px;
+}
+.flash-hero .home-actions > span {
+  display: none;
+}
+.flash-hero .home-actions a {
+  height: 44px;
+  padding: 0 18px;
+  gap: 7px;
+  border-radius: 99px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.flash-hero .home-actions a:first-child {
+  background: var(--ink);
+  color: var(--bg);
+}
+.flash-hero .home-actions a:first-child:hover {
+  opacity: 0.87;
+}
+.flash-home footer {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  border: none;
+  padding: 26px 24px;
+}
+@media (max-width: 860px) {
+  .flash-hero {
+    padding-block: 30px 52px;
+  }
+}
+@media (max-width: 700px) {
+  .flash-home footer nav a {
+    padding-block: 6px;
+  }
+  .flash-home footer {
+    padding-block: 20px;
+  }
+  .flash-hero .home-actions {
+    font-size: 13px;
+  }
+}
+@media (max-width: 640px) {
+  .flash-home {
+    overflow: clip;
+  }
+  .flash-mark {
+    width: min(70vw, 54dvh);
+    --growth: 7.5;
+    --lift: -167px;
+  }
+  .flash-field {
+    width: 100vw;
+    height: 76dvh;
+    top: 15%;
+    mask-image:
+      radial-gradient(ellipse 62% 43%, #000 12%, #000b 45%, transparent 100%),
+      linear-gradient(to bottom, #000 50%, transparent 78%);
+    mask-composite: intersect;
+  }
+  .flash-field canvas {
+    height: 100%;
+    object-fit: cover;
+  }
+  .flash-hero p {
+    max-width: none;
+    font-size: clamp(12px, 3.85vw, 16px);
+    line-height: 1.55;
+    letter-spacing: -0.035em;
+  }
+  .flash-hero p span {
+    display: inline;
+  }
+  .flash-hero .home-actions {
+    gap: 8px;
+  }
+  .flash-hero .home-actions a {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .flash-hero .home-actions a {
+    font-size: 12px;
+    gap: 5px;
+    padding-inline: 7px;
+  }
+}
