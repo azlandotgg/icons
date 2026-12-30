@@ -8,10 +8,26 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "check-circle",
+    "category": "status",
+    "categories": ["status", "actions"],
+    "keywords": ["done", "success", "verified", "complete", "approved", "tick", "circle", "valid"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "check-small",
     "category": "actions",
     "categories": ["actions", "status"],
     "keywords": ["done", "confirm", "tick", "selected", "small check", "indicator", "checked"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "check-square",
+    "category": "status",
+    "categories": ["status", "actions"],
+    "keywords": ["checkbox", "checked", "done", "selected", "task", "todo", "tick", "square"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
@@ -88,6 +104,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "x-circle",
+    "category": "status",
+    "categories": ["status", "actions"],
+    "keywords": ["error", "failed", "cancel", "close", "remove", "invalid", "cross", "circle"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "x-small",
     "category": "actions",
     "categories": ["actions", "status"],
@@ -96,10 +120,34 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "x-square",
+    "category": "status",
+    "categories": ["status", "actions"],
+    "keywords": ["close", "cancel", "remove", "failed", "cross", "square", "delete", "box"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "search",
     "category": "actions",
     "categories": ["actions"],
     "keywords": ["find", "magnifying glass", "look up", "query", "explore", "lookup", "seek"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "zoom-in",
+    "category": "actions",
+    "categories": ["actions", "media"],
+    "keywords": ["magnify", "enlarge", "bigger", "plus", "scale up", "zoom"],
+    "createdAt": "2026-11-24T14:21:34.000Z",
+    "updatedAt": "2026-11-24T14:21:34.000Z"
+  },
+  {
+    "name": "zoom-out",
+    "category": "actions",
+    "categories": ["actions", "media"],
+    "keywords": ["shrink", "smaller", "minus", "scale down", "reduce", "zoom"],
     "createdAt": "2026-11-24T14:21:34.000Z",
     "updatedAt": "2026-11-24T14:21:34.000Z"
   },
@@ -275,6 +323,22 @@
     "updatedAt": "2026-11-24T18:58:15.000Z"
   },
   {
+    "name": "log-in",
+    "category": "actions",
+    "categories": ["actions", "arrows"],
+    "keywords": ["sign in", "login", "enter", "access", "account", "door"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
+    "name": "log-out",
+    "category": "actions",
+    "categories": ["actions", "arrows"],
+    "keywords": ["sign out", "logout", "exit", "leave", "quit", "door"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
     "name": "eye",
     "category": "actions",
     "categories": ["actions"],
@@ -425,6 +489,14 @@
     "category": "actions",
     "categories": ["actions", "people"],
     "keywords": ["hand", "pan", "grab", "move canvas", "drag", "palm", "stop", "hand tool"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "scan",
+    "category": "actions",
+    "categories": ["actions", "media"],
+    "keywords": ["scan", "zoom to fit", "fit to screen", "frame", "focus", "capture", "viewfinder", "corners"],
     "createdAt": "2026-12-03T12:54:19.574Z",
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
