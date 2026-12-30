@@ -2136,6 +2136,14 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "cloud",
+    "category": "weather",
+    "categories": ["weather", "files"],
+    "keywords": ["sky", "cloudy", "overcast", "storage", "sync", "online", "upload", "backup"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "home",
     "category": "layout",
     "categories": ["layout"],
@@ -3647,6 +3655,107 @@
     ],
     "createdAt": "2026-12-03T13:12:19.619Z",
     "updatedAt": "2026-12-03T13:12:19.619Z"
+  },
+  {
+    "name": "cloud-rain",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["cloud rain", "rain", "rainy", "shower", "precipitation", "wet", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-snow",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["cloud snow", "snow", "snowy", "snowfall", "winter", "cold", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-lightning",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["cloud lightning", "lightning", "thunder", "thunderstorm", "storm", "bolt", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-sun",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "cloud sun",
+      "partly cloudy",
+      "partly sunny",
+      "sunny intervals",
+      "overcast",
+      "day",
+      "weather",
+      "forecast"
+    ],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-moon",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "cloud moon",
+      "partly cloudy night",
+      "night",
+      "cloudy night",
+      "evening",
+      "overcast",
+      "weather",
+      "forecast"
+    ],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "snowflake",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "snowflake",
+      "snow",
+      "winter",
+      "cold",
+      "freeze",
+      "frost",
+      "ice",
+      "air conditioning",
+      "weather",
+      "forecast"
+    ],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-drizzle",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["cloud drizzle", "drizzle", "light rain", "showers", "sprinkle", "mist", "wet", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "cloud-fog",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["cloud fog", "fog", "foggy", "mist", "haze", "smog", "low visibility", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "rainbow",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["rainbow", "weather", "after rain", "colors", "spectrum", "pride", "arc", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
   },
   {
     "name": "id-card",
