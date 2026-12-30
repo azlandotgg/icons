@@ -1645,10 +1645,66 @@
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
+    "name": "mic",
+    "category": "media",
+    "categories": ["media", "communication", "devices", "objects"],
+    "keywords": ["microphone", "audio", "record", "voice", "speak", "sound", "podcast"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "mic-off",
+    "category": "media",
+    "categories": ["media", "communication", "devices", "status"],
+    "keywords": ["microphone off", "mute", "muted", "silent", "no audio", "voice off", "mic-slash"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
     "name": "play",
     "category": "media",
     "categories": ["media", "actions"],
     "keywords": ["start", "video", "audio", "music", "resume", "player", "triangle"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "volume",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["sound", "speaker", "audio", "loud", "music", "volume up", "listen"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "volume-low",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["quiet", "low volume", "volume down", "sound", "speaker", "audio", "soft"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "volume-x",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["mute", "muted", "no sound", "silent", "sound off", "speaker", "audio"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "volume-off",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["mute", "muted", "sound off", "silent", "no audio", "speaker", "audio"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "volume-none",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["speaker", "volume zero", "lowest volume", "no volume", "sound", "audio", "quiet"],
     "createdAt": "2026-11-25T07:11:07.000Z",
     "updatedAt": "2026-11-25T07:11:07.000Z"
   },
@@ -2973,6 +3029,22 @@
     "category": "text",
     "categories": ["text"],
     "keywords": ["infinity", "infinite", "forever", "unlimited", "loop", "endless", "always", "math"],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
+    "name": "volume-plus",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["volume up", "louder", "increase volume", "turn up", "sound", "speaker", "audio", "volume"],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
+    "name": "volume-minus",
+    "category": "media",
+    "categories": ["media", "status"],
+    "keywords": ["volume down", "quieter", "decrease volume", "turn down", "sound", "speaker", "audio", "volume"],
     "createdAt": "2026-12-02T13:06:34.794Z",
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
