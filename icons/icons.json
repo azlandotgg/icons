@@ -1309,6 +1309,22 @@
     "updatedAt": "2026-11-25T05:33:30.000Z"
   },
   {
+    "name": "lock",
+    "category": "objects",
+    "categories": ["objects", "actions", "status"],
+    "keywords": ["locked", "secure", "private", "password", "closed", "padlock", "protected"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
+    "name": "lock-open",
+    "category": "objects",
+    "categories": ["objects", "actions", "status"],
+    "keywords": ["unlocked", "open", "unsecure", "padlock", "access", "unlock", "public"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
     "name": "shield-checkered",
     "category": "status",
     "categories": ["status", "objects"],
@@ -3165,6 +3181,38 @@
     "updatedAt": "2026-11-25T13:48:31.804Z"
   },
   {
+    "name": "briefcase",
+    "category": "objects",
+    "categories": ["objects", "commerce"],
+    "keywords": ["briefcase", "work", "job", "business", "portfolio", "office", "career", "bag"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "briefcase-medical",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["medical", "first aid", "doctor", "health", "kit", "emergency", "briefcase", "hospital"],
+    "createdAt": "2026-11-25T13:48:31.804Z",
+    "updatedAt": "2026-11-25T13:48:31.804Z"
+  },
+  {
+    "name": "briefcase-line",
+    "category": "objects",
+    "categories": ["objects", "commerce"],
+    "keywords": ["briefcase", "business", "work", "company", "corporate", "job", "office", "briefcase-business"],
+    "createdAt": "2026-11-25T13:52:09.271Z",
+    "updatedAt": "2026-11-25T13:52:09.271Z"
+  },
+  {
+    "name": "key",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["key", "password", "access", "unlock", "security", "login", "credentials", "auth"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
     "name": "pin",
     "category": "objects",
     "categories": ["objects", "actions"],
@@ -3189,10 +3237,34 @@
     "updatedAt": "2026-11-25T19:51:24.339Z"
   },
   {
+    "name": "lock-keyhole",
+    "category": "objects",
+    "categories": ["objects", "actions", "status"],
+    "keywords": ["keyhole", "locked", "secure", "private", "password", "closed", "padlock", "protected"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
+    "name": "lock-keyhole-open",
+    "category": "objects",
+    "categories": ["objects", "actions", "status"],
+    "keywords": ["keyhole", "unlocked", "open", "unsecure", "padlock", "access", "unlock", "public"],
+    "createdAt": "2026-11-25T19:51:24.339Z",
+    "updatedAt": "2026-11-25T19:51:24.339Z"
+  },
+  {
     "name": "history",
     "category": "objects",
     "categories": ["objects", "status"],
     "keywords": ["history", "recent", "past", "log", "time", "clock", "undo", "activity", "timeline", "revisions"],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "qr-code",
+    "category": "objects",
+    "categories": ["objects", "commerce"],
+    "keywords": ["qr code", "qr", "scan", "barcode", "code", "link", "share", "ticket"],
     "createdAt": "2026-11-25T20:15:14.997Z",
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
@@ -4510,6 +4582,22 @@
     "category": "devices",
     "categories": ["devices", "actions"],
     "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "broom-sparkle",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["sweep", "magic", "cleanup", "clean", "tidy", "clear", "ai"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "broom",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["sweep", "clear", "clean", "tidy", "cleanup", "brush", "remove"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
