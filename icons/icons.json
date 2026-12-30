@@ -1645,6 +1645,70 @@
     "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
+    "name": "play",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["start", "video", "audio", "music", "resume", "player", "triangle"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "pause",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["hold", "wait", "break", "media", "player", "video", "audio"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "stop",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["end", "halt", "square", "media", "player", "video", "record stop"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "skip-forward",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["next", "skip", "forward", "next track", "fast forward", "advance", "media"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "skip-back",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["previous", "back", "skip back", "previous track", "rewind", "media"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "fast-forward",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["forward", "seek", "skip ahead", "faster", "next", "media", "double arrow"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "rewind",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["back", "seek", "skip back", "rewind", "previous", "media", "double arrow"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "play-pause",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["play", "pause", "toggle", "media", "playback", "resume", "control"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
     "name": "battery",
     "category": "devices",
     "categories": ["devices", "status"],
@@ -3372,6 +3436,14 @@
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
+    "name": "eject",
+    "category": "media",
+    "categories": ["media", "devices"],
+    "keywords": ["remove", "unmount", "disc", "player", "usb", "drive", "release"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
     "name": "escape",
     "category": "actions",
     "categories": ["actions", "devices"],
@@ -3424,6 +3496,22 @@
     "category": "text",
     "categories": ["text"],
     "keywords": ["greek", "special characters", "symbol", "ohm", "alphabet", "letter", "math"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "pause-circle",
+    "category": "media",
+    "categories": ["media"],
+    "keywords": ["pause", "stop", "break", "player", "hold", "playback", "circle"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "play-circle",
+    "category": "media",
+    "categories": ["media"],
+    "keywords": ["start", "watch", "video", "player", "listen", "playback", "circle"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
