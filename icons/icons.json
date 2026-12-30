@@ -4056,6 +4056,14 @@
     "updatedAt": "2026-12-04T08:41:20.900Z"
   },
   {
+    "name": "plane",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["plane", "airplane", "flight", "travel", "airport", "trip", "aircraft", "fly", "vacation", "airline"],
+    "createdAt": "2026-12-04T14:56:16.142Z",
+    "updatedAt": "2026-12-04T14:56:16.142Z"
+  },
+  {
     "name": "tv",
     "category": "devices",
     "categories": ["devices", "media"],
@@ -4312,6 +4320,32 @@
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
+    "name": "plane-landing",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["airplane", "flight", "airport", "travel", "aircraft", "runway", "arrival", "land", "arrivals"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "plane-takeoff",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": [
+      "airplane",
+      "flight",
+      "airport",
+      "travel",
+      "aircraft",
+      "runway",
+      "departure",
+      "take off",
+      "departures"
+    ],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
     "name": "planet",
     "category": "objects",
     "categories": ["objects", "weather"],
@@ -4340,6 +4374,30 @@
     "category": "actions",
     "categories": ["actions", "objects"],
     "keywords": ["3d", "rotate", "orbit", "rotation", "axis", "sphere", "trackball"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "route-arrow",
+    "category": "objects",
+    "categories": ["objects", "arrows"],
+    "keywords": ["path", "journey", "directions", "navigate", "travel", "waypoint", "right"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "route-sparkle",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["path", "journey", "smart route", "travel planner", "ai", "generate", "directions"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "route",
+    "category": "objects",
+    "categories": ["objects", "charts"],
+    "keywords": ["path", "journey", "directions", "map", "navigation", "itinerary", "travel"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
