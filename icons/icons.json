@@ -2184,10 +2184,56 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "moon",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "night",
+      "nighttime",
+      "dark mode",
+      "sleep",
+      "bedtime",
+      "evening",
+      "crescent",
+      "lunar",
+      "dark",
+      "weather"
+    ],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "save",
     "category": "files",
     "categories": ["files", "actions"],
     "keywords": ["save", "floppy disk", "store", "disk", "keep", "save file", "storage", "persist"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "sun",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "day",
+      "daylight",
+      "sunny",
+      "bright",
+      "brightness",
+      "light mode",
+      "morning",
+      "summer",
+      "sunshine",
+      "weather"
+    ],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
+    "name": "sun-dim",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["brightness", "low brightness", "dim", "light", "display", "sun", "day"],
     "createdAt": "2026-11-25T09:15:52.367Z",
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
@@ -3134,6 +3180,14 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "water-drop",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["water drop", "drop", "droplet", "water", "liquid", "rain", "humidity", "ink", "oil", "hydrate"],
+    "createdAt": "2026-12-02T13:06:34.794Z",
+    "updatedAt": "2026-12-02T13:06:34.794Z"
+  },
+  {
     "name": "infinity",
     "category": "text",
     "categories": ["text"],
@@ -3715,6 +3769,14 @@
     "updatedAt": "2026-12-04T08:15:50.701Z"
   },
   {
+    "name": "wind",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["wind", "windy", "breeze", "air", "gust", "blow", "air flow", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
     "name": "snowflake",
     "category": "weather",
     "categories": ["weather"],
@@ -3727,6 +3789,68 @@
       "frost",
       "ice",
       "air conditioning",
+      "weather",
+      "forecast"
+    ],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "thermometer",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "thermometer",
+      "temperature",
+      "heat",
+      "hot",
+      "cold",
+      "degrees",
+      "climate",
+      "fever",
+      "weather",
+      "forecast"
+    ],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "umbrella",
+    "category": "weather",
+    "categories": ["weather", "objects"],
+    "keywords": ["umbrella", "rain", "protection", "insurance", "cover", "shelter", "parasol", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "sunrise",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["sunrise", "dawn", "morning", "sun up", "daybreak", "early", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "sunset",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": ["sunset", "dusk", "evening", "sun down", "twilight", "nightfall", "weather", "forecast"],
+    "createdAt": "2026-12-04T08:15:50.701Z",
+    "updatedAt": "2026-12-04T08:15:50.701Z"
+  },
+  {
+    "name": "moon-stars",
+    "category": "weather",
+    "categories": ["weather"],
+    "keywords": [
+      "moon stars",
+      "night",
+      "clear night",
+      "sleep",
+      "bedtime",
+      "dark mode",
+      "evening",
+      "stars",
       "weather",
       "forecast"
     ],
@@ -4098,6 +4222,14 @@
     "category": "media",
     "categories": ["media", "devices"],
     "keywords": ["sound", "audio", "voice", "record", "levels", "signal", "wave", "waveform"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "waves",
+    "category": "weather",
+    "categories": ["weather", "objects"],
+    "keywords": ["water", "sea", "ocean", "ripple", "stream", "surf", "tide", "liquid"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
