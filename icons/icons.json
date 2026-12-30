@@ -1725,6 +1725,22 @@
     "updatedAt": "2026-11-25T07:11:07.000Z"
   },
   {
+    "name": "headphones",
+    "category": "media",
+    "categories": ["media", "devices", "objects"],
+    "keywords": ["headphones", "audio", "listen", "music", "podcast", "sound", "headset"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "music",
+    "category": "media",
+    "categories": ["media"],
+    "keywords": ["music", "note", "song", "audio", "melody", "track", "playlist"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
     "name": "skip-forward",
     "category": "media",
     "categories": ["media", "actions"],
@@ -1761,6 +1777,30 @@
     "category": "media",
     "categories": ["media", "actions"],
     "keywords": ["play", "pause", "toggle", "media", "playback", "resume", "control"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "shuffle",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["random", "mix", "shuffle", "playlist", "music", "order", "media"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "repeat",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["loop", "repeat", "again", "playlist", "cycle", "music", "media"],
+    "createdAt": "2026-11-25T07:11:07.000Z",
+    "updatedAt": "2026-11-25T07:11:07.000Z"
+  },
+  {
+    "name": "repeat-one",
+    "category": "media",
+    "categories": ["media", "actions"],
+    "keywords": ["repeat once", "loop one", "single", "song", "repeat", "music", "media"],
     "createdAt": "2026-11-25T07:11:07.000Z",
     "updatedAt": "2026-11-25T07:11:07.000Z"
   },
@@ -3516,6 +3556,14 @@
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
+    "name": "equalizer",
+    "category": "media",
+    "categories": ["media", "devices"],
+    "keywords": ["sound", "audio", "voice", "record", "levels", "signal", "eq", "device eq"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
     "name": "escape",
     "category": "actions",
     "categories": ["actions", "devices"],
@@ -3624,6 +3672,30 @@
     "category": "status",
     "categories": ["status", "people"],
     "keywords": ["verified check", "badge", "seal", "checkmark", "authentic", "official", "approved", "certified"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "waveform-low",
+    "category": "media",
+    "categories": ["media", "devices"],
+    "keywords": ["sound", "audio", "voice", "record", "levels", "signal", "wave", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "waveform-medium",
+    "category": "media",
+    "categories": ["media", "devices"],
+    "keywords": ["sound", "audio", "voice", "record", "levels", "signal", "wave", "medium"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "waveform",
+    "category": "media",
+    "categories": ["media", "devices"],
+    "keywords": ["sound", "audio", "voice", "record", "levels", "signal", "wave", "waveform"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
