@@ -3331,6 +3331,74 @@
     "updatedAt": "2026-12-03T12:27:01.755Z"
   },
   {
+    "name": "align-left",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["align left", "align start", "align", "arrange", "layout", "objects", "shapes", "position"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "align-right",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["align right", "align end", "align", "arrange", "layout", "objects", "shapes", "position"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "align-top",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["align top", "align", "arrange", "layout", "objects", "shapes", "position"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "align-bottom",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": ["align bottom", "align", "arrange", "layout", "objects", "shapes", "position"],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "align-center",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "align center",
+      "align horizontal center",
+      "center",
+      "align",
+      "arrange",
+      "layout",
+      "objects",
+      "shapes",
+      "position"
+    ],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
+    "name": "align-middle",
+    "category": "layout",
+    "categories": ["layout"],
+    "keywords": [
+      "align middle",
+      "align vertical center",
+      "center",
+      "align",
+      "arrange",
+      "layout",
+      "objects",
+      "shapes",
+      "position"
+    ],
+    "createdAt": "2026-12-03T12:54:19.574Z",
+    "updatedAt": "2026-12-03T12:54:19.574Z"
+  },
+  {
     "name": "hand",
     "category": "actions",
     "categories": ["actions", "people"],
@@ -3612,6 +3680,14 @@
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
+    "name": "move-3d",
+    "category": "actions",
+    "categories": ["actions", "arrows"],
+    "keywords": ["3d", "move", "position", "translate", "transform", "axis", "xyz"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
     "name": "omega",
     "category": "text",
     "categories": ["text"],
@@ -3640,6 +3716,22 @@
     "category": "arrows",
     "categories": ["arrows", "actions"],
     "keywords": ["regenerate", "refresh", "retry", "ai", "rewrite", "sync", "sparkle"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "rotate-3d",
+    "category": "actions",
+    "categories": ["actions", "objects"],
+    "keywords": ["3d", "rotate", "orbit", "rotation", "axis", "sphere", "trackball"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "scale-3d",
+    "category": "actions",
+    "categories": ["actions", "layout"],
+    "keywords": ["3d", "scale", "resize", "transform", "axis", "xyz", "dimensions"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
