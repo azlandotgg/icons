@@ -152,6 +152,57 @@
     "updatedAt": "2026-11-24T14:21:34.000Z"
   },
   {
+    "name": "share",
+    "category": "actions",
+    "categories": ["actions", "communication"],
+    "keywords": ["send", "export", "forward", "share sheet", "arrow out", "box", "distribute"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
+    "name": "external-link",
+    "category": "actions",
+    "categories": ["actions", "arrows"],
+    "keywords": ["open in new", "new tab", "link out", "external", "launch", "go to", "arrow-up-right"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
+    "name": "link",
+    "category": "actions",
+    "categories": ["actions", "communication", "text"],
+    "keywords": ["chain", "url", "hyperlink", "connect", "attach", "web address", "permalink"],
+    "createdAt": "2026-11-24T18:58:15.000Z",
+    "updatedAt": "2026-11-24T18:58:15.000Z"
+  },
+  {
+    "name": "link-minus",
+    "category": "actions",
+    "categories": ["actions", "communication", "text"],
+    "keywords": [
+      "link minus",
+      "unlink",
+      "remove link",
+      "chain",
+      "url",
+      "hyperlink",
+      "connect",
+      "remove",
+      "subtract",
+      "delete"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "link-plus",
+    "category": "actions",
+    "categories": ["actions", "communication", "text"],
+    "keywords": ["link plus", "add link", "chain", "url", "hyperlink", "connect", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
     "name": "eye",
     "category": "actions",
     "categories": ["actions"],
@@ -166,6 +217,72 @@
     "keywords": ["hide", "hidden", "invisible", "unseen", "private", "conceal", "password"],
     "createdAt": "2026-11-24T19:01:53.000Z",
     "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "heart",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["like", "love", "favorite", "save", "health", "wishlist"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "star",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["favorite", "rating", "bookmark", "important", "featured", "review"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "star-half",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": ["rating", "half star", "half", "review", "score", "partial rating"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "bookmark",
+    "category": "actions",
+    "categories": ["actions", "objects"],
+    "keywords": ["save", "saved", "read later", "favorite", "mark", "ribbon"],
+    "createdAt": "2026-11-24T19:01:53.000Z",
+    "updatedAt": "2026-11-24T19:01:53.000Z"
+  },
+  {
+    "name": "bookmark-check",
+    "category": "actions",
+    "categories": ["actions", "status"],
+    "keywords": [
+      "bookmark check",
+      "saved",
+      "save",
+      "read later",
+      "favorite",
+      "done",
+      "confirmed",
+      "complete",
+      "verified"
+    ],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "bookmark-minus",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["bookmark minus", "unsave", "save", "saved", "read later", "favorite", "remove", "subtract", "delete"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
+  },
+  {
+    "name": "bookmark-plus",
+    "category": "actions",
+    "categories": ["actions"],
+    "keywords": ["bookmark plus", "save", "saved", "read later", "favorite", "add", "new", "create"],
+    "createdAt": "2026-11-26T06:32:27.342Z",
+    "updatedAt": "2026-11-26T06:32:27.342Z"
   },
   {
     "name": "ellipsis",
@@ -244,6 +361,14 @@
     "category": "actions",
     "categories": ["actions", "devices"],
     "keywords": ["esc", "keyboard", "exit", "cancel", "shortcut", "close", "key"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "share-nodes",
+    "category": "actions",
+    "categories": ["actions", "communication"],
+    "keywords": ["share", "android", "send", "connect", "social", "network", "nodes"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   }
