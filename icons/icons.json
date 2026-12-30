@@ -32,6 +32,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-down-to-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["download", "save", "bottom", "end", "to bottom", "get"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-left",
     "category": "arrows",
     "categories": ["arrows"],
@@ -56,6 +64,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-left-to-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["to start", "first", "jump left", "collapse left", "start", "left"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-right",
     "category": "arrows",
     "categories": ["arrows"],
@@ -68,6 +84,14 @@
     "category": "arrows",
     "categories": ["arrows"],
     "keywords": ["next", "forward", "go", "circle", "continue", "right"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-right-to-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["to end", "last", "jump right", "collapse right", "end", "right"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
@@ -96,6 +120,14 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "arrow-up-from-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["upload", "share", "send", "export", "publish", "raise"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "arrow-up-left",
     "category": "arrows",
     "categories": ["arrows"],
@@ -108,6 +140,14 @@
     "category": "arrows",
     "categories": ["arrows"],
     "keywords": ["external", "open", "link out", "diagonal", "northeast", "growth", "go to"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-up-to-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["to top", "scroll to top", "start", "beginning", "top", "jump up"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
@@ -302,6 +342,30 @@
     "keywords": ["close", "cancel", "remove", "failed", "cross", "square", "delete", "box"],
     "createdAt": "2026-11-24T13:47:41.000Z",
     "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "arrow-down-from-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["pull down", "drop", "from top", "expand down", "lower", "down"],
+    "createdAt": "2026-11-24T13:54:53.000Z",
+    "updatedAt": "2026-11-24T13:54:53.000Z"
+  },
+  {
+    "name": "arrow-right-from-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["export", "send out", "from start", "expand right", "move out", "right"],
+    "createdAt": "2026-11-24T13:54:53.000Z",
+    "updatedAt": "2026-11-24T13:54:53.000Z"
+  },
+  {
+    "name": "arrow-left-from-line",
+    "category": "arrows",
+    "categories": ["arrows"],
+    "keywords": ["import", "back out", "from end", "expand left", "move out", "left"],
+    "createdAt": "2026-11-24T13:54:53.000Z",
+    "updatedAt": "2026-11-24T13:54:53.000Z"
   },
   {
     "name": "search",
