@@ -552,6 +552,22 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "trending-down",
+    "category": "charts",
+    "categories": ["charts", "arrows"],
+    "keywords": ["decline", "decrease", "chart", "fall", "stocks", "analytics", "down", "loss"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "trending-up",
+    "category": "charts",
+    "categories": ["charts", "arrows"],
+    "keywords": ["growth", "increase", "chart", "rise", "stocks", "analytics", "up", "gain"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "undo",
     "category": "arrows",
     "categories": ["arrows", "actions"],
@@ -2596,6 +2612,119 @@
     "updatedAt": "2026-12-03T12:54:19.574Z"
   },
   {
+    "name": "chart-line",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": [
+      "chart line",
+      "line chart",
+      "line graph",
+      "trend",
+      "performance",
+      "metrics",
+      "chart",
+      "graph",
+      "analytics",
+      "statistics",
+      "data",
+      "report",
+      "dashboard"
+    ],
+    "createdAt": "2026-12-03T13:09:51.576Z",
+    "updatedAt": "2026-12-03T13:09:51.576Z"
+  },
+  {
+    "name": "chart-area",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": [
+      "chart area",
+      "area chart",
+      "stacked area",
+      "filled graph",
+      "volume",
+      "trend",
+      "chart",
+      "graph",
+      "analytics",
+      "statistics",
+      "data",
+      "report",
+      "dashboard"
+    ],
+    "createdAt": "2026-12-03T13:09:51.576Z",
+    "updatedAt": "2026-12-03T13:09:51.576Z"
+  },
+  {
+    "name": "chart-pie",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": [
+      "chart pie",
+      "pie chart",
+      "share",
+      "proportion",
+      "percentage",
+      "segment",
+      "breakdown",
+      "chart",
+      "graph",
+      "analytics",
+      "statistics",
+      "data",
+      "report",
+      "dashboard"
+    ],
+    "createdAt": "2026-12-03T13:09:51.576Z",
+    "updatedAt": "2026-12-03T13:09:51.576Z"
+  },
+  {
+    "name": "chart-line-up",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": [
+      "chart line up",
+      "uptrend",
+      "growth",
+      "increase",
+      "rising",
+      "profit",
+      "gain",
+      "chart",
+      "graph",
+      "analytics",
+      "statistics",
+      "data",
+      "report",
+      "dashboard"
+    ],
+    "createdAt": "2026-12-03T13:12:19.619Z",
+    "updatedAt": "2026-12-03T13:12:19.619Z"
+  },
+  {
+    "name": "chart-line-down",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": [
+      "chart line down",
+      "downtrend",
+      "decline",
+      "decrease",
+      "falling",
+      "loss",
+      "drop",
+      "chart",
+      "graph",
+      "analytics",
+      "statistics",
+      "data",
+      "report",
+      "dashboard"
+    ],
+    "createdAt": "2026-12-03T13:12:19.619Z",
+    "updatedAt": "2026-12-03T13:12:19.619Z"
+  },
+  {
     "name": "id-card",
     "category": "people",
     "categories": ["people", "objects"],
@@ -2632,6 +2761,30 @@
     "category": "devices",
     "categories": ["devices", "actions"],
     "keywords": ["light", "display", "screen", "keyboard", "backlight", "brightness", "low"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "connector-arrow-up-right",
+    "category": "charts",
+    "categories": ["charts", "arrows"],
+    "keywords": ["connection", "link", "diagonal", "node", "flow", "diagram", "outgoing"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "connector-arrow",
+    "category": "charts",
+    "categories": ["charts", "arrows"],
+    "keywords": ["connection", "link", "curve", "node", "flow", "diagram", "right"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "connector",
+    "category": "charts",
+    "categories": ["charts", "development"],
+    "keywords": ["connection", "link", "curve", "nodes", "flow", "diagram", "relationship"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
