@@ -400,6 +400,62 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "maximize",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": ["expand", "fullscreen", "enlarge", "grow", "open", "resize", "bigger"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "maximize-chevrons",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": [
+      "expand",
+      "fullscreen",
+      "enlarge",
+      "grow",
+      "open",
+      "resize",
+      "bigger",
+      "chevrons",
+      "corners",
+      "diagonal",
+      "maximize"
+    ],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "minimize",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": ["collapse", "shrink", "exit fullscreen", "reduce", "smaller", "resize", "close"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "minimize-chevrons",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": [
+      "collapse",
+      "shrink",
+      "exit fullscreen",
+      "reduce",
+      "smaller",
+      "resize",
+      "close",
+      "chevrons",
+      "corners",
+      "diagonal",
+      "minimize"
+    ],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
     "name": "minus",
     "category": "actions",
     "categories": ["actions"],
@@ -464,6 +520,46 @@
     "updatedAt": "2026-11-24T13:47:41.000Z"
   },
   {
+    "name": "redo",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["forward", "repeat", "history", "next step", "edit", "arrow-uturn-up-right", "u-turn"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "refresh",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["reload", "sync", "update", "renew", "repeat", "retry", "refresh-cw", "loop"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "rotate-ccw",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["rotate", "counterclockwise", "anticlockwise", "turn", "orientation", "rotate left", "undo"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "rotate-cw",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["rotate", "clockwise", "turn", "spin", "orientation", "rotate right", "redo"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
+    "name": "undo",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["back", "revert", "history", "previous step", "edit", "arrow-uturn-up-left", "u-turn"],
+    "createdAt": "2026-11-24T13:47:41.000Z",
+    "updatedAt": "2026-11-24T13:47:41.000Z"
+  },
+  {
     "name": "x",
     "category": "actions",
     "categories": ["actions", "status"],
@@ -518,6 +614,56 @@
     "keywords": ["import", "back out", "from end", "expand left", "move out", "left"],
     "createdAt": "2026-11-24T13:54:53.000Z",
     "updatedAt": "2026-11-24T13:54:53.000Z"
+  },
+  {
+    "name": "move",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": ["drag", "reposition", "pan", "four way", "arrows", "relocate", "position"],
+    "createdAt": "2026-11-24T13:54:53.000Z",
+    "updatedAt": "2026-11-24T13:54:53.000Z"
+  },
+  {
+    "name": "sort-descending",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": [
+      "sort descending",
+      "descending",
+      "z to a",
+      "high to low",
+      "largest first",
+      "sort",
+      "order",
+      "arrange",
+      "filter",
+      "rank",
+      "sort by",
+      "list"
+    ],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
+  },
+  {
+    "name": "sort-ascending",
+    "category": "arrows",
+    "categories": ["arrows", "actions", "layout"],
+    "keywords": [
+      "sort ascending",
+      "ascending",
+      "a to z",
+      "low to high",
+      "smallest first",
+      "sort",
+      "order",
+      "arrange",
+      "filter",
+      "rank",
+      "sort by",
+      "list"
+    ],
+    "createdAt": "2026-11-25T20:15:14.997Z",
+    "updatedAt": "2026-11-25T20:15:14.997Z"
   },
   {
     "name": "search",
@@ -905,6 +1051,14 @@
     "category": "actions",
     "categories": ["actions", "devices"],
     "keywords": ["esc", "keyboard", "exit", "cancel", "shortcut", "close", "key"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "refresh-sparkle",
+    "category": "arrows",
+    "categories": ["arrows", "actions"],
+    "keywords": ["regenerate", "refresh", "retry", "ai", "rewrite", "sync", "sparkle"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
