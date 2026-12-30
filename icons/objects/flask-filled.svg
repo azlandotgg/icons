@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="flask-filled-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20"><rect width="20" height="20" fill="#fff" stroke="none"/><path d="M3 12H17" fill="none" stroke="#000"/></mask><g mask="url(#flask-filled-cut)"><path d="M7.5 2.75V7Q7.5 8 6.75 9L3.5 14C2.25 16 3.25 17.25 5.5 17.25H14.5C16.75 17.25 17.75 16 16.5 14L13.25 9Q12.5 8 12.5 7V2.75Z"/></g><path d="M6.5 2.75H13.5" fill="none"/>
+</svg>

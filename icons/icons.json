@@ -1261,6 +1261,14 @@
     "updatedAt": "2026-11-25T05:33:30.000Z"
   },
   {
+    "name": "bolt",
+    "category": "objects",
+    "categories": ["objects", "weather"],
+    "keywords": ["lightning", "flash", "power", "energy", "electric", "fast", "charge"],
+    "createdAt": "2026-11-25T05:33:30.000Z",
+    "updatedAt": "2026-11-25T05:33:30.000Z"
+  },
+  {
     "name": "shield-checkered",
     "category": "status",
     "categories": ["status", "objects"],
@@ -2144,6 +2152,14 @@
     "updatedAt": "2026-11-25T09:15:52.367Z"
   },
   {
+    "name": "globe",
+    "category": "objects",
+    "categories": ["objects", "communication"],
+    "keywords": ["world", "internet", "web", "language", "earth", "international", "website", "public"],
+    "createdAt": "2026-11-25T09:15:52.367Z",
+    "updatedAt": "2026-11-25T09:15:52.367Z"
+  },
+  {
     "name": "home",
     "category": "layout",
     "categories": ["layout"],
@@ -3008,6 +3024,14 @@
     "category": "devices",
     "categories": ["devices", "development"],
     "keywords": ["cpu", "processor", "chip", "compute", "hardware", "model", "core", "microchip"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
+    "name": "flask",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["flask", "test", "tests", "lab", "experiment", "beta", "chemistry", "science"],
     "createdAt": "2026-12-01T17:24:28.795Z",
     "updatedAt": "2026-12-01T17:24:28.795Z"
   },
@@ -3882,6 +3906,14 @@
     "updatedAt": "2026-12-04T08:15:50.701Z"
   },
   {
+    "name": "flame",
+    "category": "objects",
+    "categories": ["objects", "weather"],
+    "keywords": ["flame", "fire", "hot", "trending", "popular", "burn", "heat", "streak", "lit"],
+    "createdAt": "2026-12-04T08:41:20.900Z",
+    "updatedAt": "2026-12-04T08:41:20.900Z"
+  },
+  {
     "name": "id-card",
     "category": "people",
     "categories": ["people", "objects"],
@@ -3898,10 +3930,26 @@
     "updatedAt": "2026-12-04T14:56:16.142Z"
   },
   {
+    "name": "anchor",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["anchor", "marine", "ship", "boat", "harbor", "sea", "nautical", "sailor", "stable", "dock"],
+    "createdAt": "2026-12-04T14:56:16.142Z",
+    "updatedAt": "2026-12-04T14:56:16.142Z"
+  },
+  {
     "name": "arrows-in",
     "category": "arrows",
     "categories": ["arrows", "layout"],
     "keywords": ["collapse", "compress", "inward", "center", "shrink", "minimize", "contract"],
+    "createdAt": "2026-12-30T18:22:12.271Z",
+    "updatedAt": "2026-12-30T18:22:12.271Z"
+  },
+  {
+    "name": "atom",
+    "category": "objects",
+    "categories": ["objects", "development"],
+    "keywords": ["science", "physics", "orbit", "atomic", "particle", "chemistry", "electron"],
     "createdAt": "2026-12-30T18:22:12.271Z",
     "updatedAt": "2026-12-30T18:22:12.271Z"
   },
@@ -4034,6 +4082,22 @@
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
   {
+    "name": "leaf",
+    "category": "objects",
+    "categories": ["objects", "weather"],
+    "keywords": ["nature", "green", "plant", "eco", "growth", "organic", "environment"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "lighthouse",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["beacon", "light", "coast", "sea", "navigation", "marine", "tower"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
     "name": "male",
     "category": "people",
     "categories": ["people"],
@@ -4110,6 +4174,14 @@
     "category": "media",
     "categories": ["media", "layout", "devices"],
     "keywords": ["pip", "picture in picture", "video", "player", "overlay", "floating", "window", "top right"],
+    "createdAt": "2026-12-30T23:19:18.622Z",
+    "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "planet",
+    "category": "objects",
+    "categories": ["objects", "weather"],
+    "keywords": ["saturn", "space", "orbit", "astronomy", "ring", "solar system", "universe"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
   },
