@@ -2192,6 +2192,14 @@
     "updatedAt": "2026-11-25T10:35:02.496Z"
   },
   {
+    "name": "list",
+    "category": "text",
+    "categories": ["text", "layout"],
+    "keywords": ["bullets", "unordered list", "items", "points", "todo", "lines"],
+    "createdAt": "2026-11-25T10:35:02.496Z",
+    "updatedAt": "2026-11-25T10:35:02.496Z"
+  },
+  {
     "name": "bold",
     "category": "text",
     "categories": ["text"],
@@ -2644,6 +2652,14 @@
     "updatedAt": "2026-12-01T17:24:28.795Z"
   },
   {
+    "name": "list-checks",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["list checks", "tasks", "todo", "checklist", "done", "plan", "progress", "to-do list"],
+    "createdAt": "2026-12-01T17:24:28.795Z",
+    "updatedAt": "2026-12-01T17:24:28.795Z"
+  },
+  {
     "name": "file-code",
     "category": "files",
     "categories": ["files", "development"],
@@ -2823,6 +2839,70 @@
     "updatedAt": "2026-12-02T13:06:34.794Z"
   },
   {
+    "name": "heading-1",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["heading 1", "h1", "heading", "title", "header", "text", "format", "typography", "markdown"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "heading-2",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["heading 2", "h2", "heading", "title", "header", "text", "format", "typography", "markdown"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "heading-3",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["heading 3", "h3", "heading", "title", "header", "text", "format", "typography", "markdown"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "heading-4",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["heading 4", "h4", "heading", "title", "header", "text", "format", "typography", "markdown"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "list-ordered",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["numbered list", "ordered list", "list", "numbers", "steps", "sequence", "ol"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "checklist",
+    "category": "text",
+    "categories": ["text"],
+    "keywords": ["checklist", "tasks", "todo", "to-do list", "unchecked", "open circles", "list", "pending"],
+    "createdAt": "2026-12-28T18:23:29.461Z",
+    "updatedAt": "2026-12-28T18:23:29.461Z"
+  },
+  {
+    "name": "indent",
+    "category": "text",
+    "categories": ["text", "actions"],
+    "keywords": ["indent", "indent increase", "tab", "nest", "move right", "list", "format"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "outdent",
+    "category": "text",
+    "categories": ["text", "actions"],
+    "keywords": ["outdent", "indent decrease", "unindent", "unnest", "move left", "list", "format"],
+    "createdAt": "2026-12-03T07:01:07.797Z",
+    "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
     "name": "remove-formatting",
     "category": "text",
     "categories": ["text", "actions"],
@@ -2862,6 +2942,14 @@
     "keywords": ["divider", "separator", "vertical rule", "line", "split", "columns"],
     "createdAt": "2026-12-03T07:01:07.797Z",
     "updatedAt": "2026-12-03T07:01:07.797Z"
+  },
+  {
+    "name": "list-tree",
+    "category": "text",
+    "categories": ["text", "layout"],
+    "keywords": ["outline", "tree", "nested list", "hierarchy", "indent", "structure", "blocks", "list"],
+    "createdAt": "2026-12-03T12:22:48.870Z",
+    "updatedAt": "2026-12-03T12:22:48.870Z"
   },
   {
     "name": "layout-template",
