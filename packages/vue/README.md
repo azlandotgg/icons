@@ -1,8 +1,8 @@
 # @azlan-icons/vue
 
-20px Vue icons, outline and filled. Tree-shakable, one file per icon, typed.
+Typed, tree-shakable SVG components for Vue 3 (3.5 or later). [Browse the collection](https://icons.azlanibrahim.com/icons).
 
-Needs Vue 3.5 or later. Part of [azlan-icons](../../README.md); the React version is [`@azlan-icons/react`](../react/README.md). Browse the icons at [icons.azlanibrahim.com](https://icons.azlanibrahim.com).
+## Install
 
 ```sh
 pnpm add @azlan-icons/vue
@@ -18,7 +18,7 @@ defineProps<{ unread: boolean }>();
 </script>
 
 <template>
-  <BellIconFilled v-if="unread" class="size-5 text-blue-600" />
+  <BellIconFilled v-if="unread" color="#2457f5" />
   <BellIcon v-else />
 </template>
 ```
@@ -32,26 +32,28 @@ Names are kebab-case in the library and PascalCase in code, with `Icon` on the e
 | Library name         | Outline                | Filled                  |
 | -------------------- | ---------------------- | ----------------------- |
 | `bell`               | `BellIcon`             | `BellIconFilled`        |
-| `circle-check`       | `CircleCheckIcon`      | `CircleCheckIconFilled` |
+| `check-circle`       | `CheckCircleIcon`      | `CheckCircleIconFilled` |
 | `chevron-down-small` | `ChevronDownSmallIcon` | none                    |
 
-Every icon has an outline. A filled version exists where there is something to fill. Line-only icons like arrows and chevrons, batteries and the search glass are outline only.
+Use the base component for the regular style. Only selected icons have a filled export. For example, `FolderPlusIcon` includes a solid badge and comes in one style.
 
 ## Props
 
 In templates, write props in kebab-case.
 
-| Prop                    | Default        |                                                                |
+| Prop                    | Default        | Behavior                                                       |
 | ----------------------- | -------------- | -------------------------------------------------------------- |
-| `size`                  | `20`           | Width and height. CSS sizes (e.g. `size-6`) win over it.       |
-| `stroke-width`          | `1.5`          | Outline icons only; filled icons keep their drawn weight.      |
-| `absolute-stroke-width` | `false`        | Keep the outline stroke in screen pixels at any size.          |
-| `color`                 | `currentColor` |                                                                |
-| `accent-color`          | `currentColor` | Color of modifiers and battery levels.                         |
-| `dim-opacity`           | `0.35`         | Opacity of level parts that are off, like weak Wi-Fi.          |
+| `size`                  | `20`           | Width and height. CSS can override either dimension.           |
+| `stroke-width`          | `1.5`          | Adjusts outline strokes. Filled icons keep their drawn weight. |
+| `absolute-stroke-width` | `false`        | Keep stroke width in pixels when scaling via a numeric `size`. |
+| `color`                 | `currentColor` | Inherits the surrounding text color.                           |
+| `accent-color`          | `currentColor` | Color of supported details such as modifier badges.            |
+| `dim-opacity`           | `0.35`         | Opacity of inactive Wi-Fi, signal and battery areas.           |
 | `title`                 |                | Accessible name, added as a `<title>`. `aria-label` works too. |
 
 Any other SVG attribute or event falls through to the `<svg>`.
+
+## Accessibility
 
 Icons are hidden from assistive technology by default. Give one an accessible name with `aria-label`, `aria-labelledby` or `title`, and it is exposed as an image. For an icon-only button, name the button and leave the icon hidden:
 
@@ -63,14 +65,20 @@ Icons are hidden from assistive technology by default. Give one an accessible na
 
 ## Colors
 
-Modifier discs, like the one on `folder-plus`, take their own color with `accent-color`, and so do a few parts that read better in color: a battery's level and the solid side of a border icon. Statuses like check and x keep the icon color. Level icons like Wi-Fi and signal dim their off parts, and `dim-opacity` sets how much.
+The plus badge on `FolderPlusIcon` can use an accent color. On `WifiLowIcon` and `BatteryHalfIcon`, the inactive parts use a lower opacity while the active parts keep the icon color.
 
 ```vue
-<FolderPlusIcon accent-color="#2457f5" />
-<WifiLowIcon :dim-opacity="0.2" />
+<script setup>
+import { FolderPlusIcon, WifiLowIcon } from '@azlan-icons/vue';
+</script>
+
+<template>
+  <FolderPlusIcon accent-color="#2457f5" />
+  <WifiLowIcon :dim-opacity="0.2" />
+</template>
 ```
 
-To set them for every icon, use the CSS variables:
+Set CSS variables on a parent to customize all icons inside it. Explicit props override inherited CSS variables.
 
 ```css
 :root {
@@ -78,8 +86,6 @@ To set them for every icon, use the CSS variables:
   --azlan-icons-dim-opacity: 0.25;
 }
 ```
-
-Both follow the icon color and a 0.35 dim until you set them.
 
 ## Defaults
 
@@ -110,7 +116,7 @@ import { AzlanIconProvider, BellIcon } from '@azlan-icons/vue';
 </script>
 
 <template>
-  <AzlanIconProvider :size="16" accent-color="#2457f5">
+  <AzlanIconProvider :size="16">
     <BellIcon /> <!-- 16px -->
     <BellIcon :size="24" /> <!-- an icon's own prop wins -->
   </AzlanIconProvider>
@@ -140,4 +146,11 @@ defineProps<{ icon: AzlanIcon; label: string }>();
 
 ## Bundle size
 
-The package is `sideEffects: false` with one file per icon, so a bundler keeps only what you import. Every icon is also its own module, such as `@azlan-icons/vue/icons/bell` and `@azlan-icons/vue/icons/bell-filled`. Don't `import * as Icons` to look icons up by name, since that pulls in all of them. Map the names you need to the icons you import instead.
+Use named imports so your bundler can tree-shake unused icons. You can also import individual modules directly.
+
+```ts
+import { BellIcon } from '@azlan-icons/vue/icons/bell';
+import { BellIconFilled } from '@azlan-icons/vue/icons/bell-filled';
+```
+
+For dynamic selection, build a lookup table from the icons you use. Indexing a namespace import by an arbitrary string can bring the entire collection into your bundle.

@@ -1,127 +1,84 @@
-# azlan-icons
+# azlan/icons
 
-Over 250 icons on a 20 × 20 grid, for React and Vue. Outline and filled, tree-shakable, typed.
+Free, open-source icons for interfaces. Each icon starts on a 20 × 20 grid with rounded strokes. Selected icons also have a filled version.
 
-[Browse the icons](https://icons.azlanibrahim.com/icons) · [React](packages/react/README.md) · [Vue](packages/vue/README.md)
+[Browse icons](https://icons.azlanibrahim.com/icons) · [SVG files](icons/) · [React guide](packages/react/README.md) · [Vue guide](packages/vue/README.md)
 
-[![azlan-icons Figma file cover](.github/assets/cover.png)](#)
+[![azlan/icons — a lime bot key surrounded by dark icon keys](.github/assets/cover.png)](https://icons.azlanibrahim.com/icons)
 
-**[Get the Figma file →](#)**
+## Use an SVG
 
----
+Copy a file from [icons/](icons/) or paste its SVG markup directly into your page. Inline SVGs inherit the surrounding text color through `currentColor`.
 
-```tsx
-import { BellIcon, FolderPlusIconFilled } from '@azlan-icons/react';
+For example, [bell.svg](icons/communication/bell.svg) and [bell-filled.svg](icons/communication/bell-filled.svg) share the same canvas, so you can switch styles without resizing the icon.
 
-<BellIcon />
-<FolderPlusIconFilled accentColor="#2457f5" />
-```
+## React and Vue
 
-## Install
+The install commands require a published npm release. Before the first release, you can use the SVG files directly.
 
-| Package              | Requires         | Guide                                   |
-| -------------------- | ---------------- | --------------------------------------- |
-| `@azlan-icons/react` | React 18 or 19   | [React guide](packages/react/README.md) |
-| `@azlan-icons/vue`   | Vue 3.5 or later | [Vue guide](packages/vue/README.md)     |
+| Framework            | Install                       | Documentation                           |
+| -------------------- | ----------------------------- | --------------------------------------- |
+| React 18 or 19       | `pnpm add @azlan-icons/react` | [React guide](packages/react/README.md) |
+| Vue 3 (3.5 or later) | `pnpm add @azlan-icons/vue`   | [Vue guide](packages/vue/README.md)     |
 
-```sh
-pnpm add @azlan-icons/react   # React
-pnpm add @azlan-icons/vue     # Vue
-```
+Use the catalog name in PascalCase and append `Icon`. For example, `check-circle` becomes `CheckCircleIcon`. When a filled version exists, append `Filled`.
 
-## Quick start
+### React
 
 ```tsx
-// React
 import { BellIcon, BellIconFilled } from '@azlan-icons/react';
 
-<BellIcon />
-<BellIconFilled className="size-6 text-blue-600" />
-<BellIcon size={24} strokeWidth={2} title="Notifications" />
-```
-
-```vue
-<!-- Vue -->
-<script setup>
-import { BellIcon, BellIconFilled } from '@azlan-icons/vue';
-</script>
-
-<template>
-  <BellIcon />
-  <BellIconFilled class="size-6 text-blue-600" />
-  <BellIcon :size="24" :stroke-width="2" title="Notifications" />
-</template>
-```
-
-Names are kebab-case in the library and PascalCase in code: `circle-check` is `CircleCheckIcon`, and its filled version is `CircleCheckIconFilled`.
-
-## Colors
-
-Modifier discs, like the one on `folder-plus`, can take their own color, and so can a few parts that read better in color: a battery's level and the solid side of a border icon. Statuses like check and x keep the icon color.
-
-```tsx
-<FolderPlusIcon accentColor="#2457f5" />
-<FolderPlusIconFilled accentColor="#2457f5" />
-```
-
-```css
-:root {
-  --azlan-icons-accent: #2457f5;
-  --azlan-icons-dim-opacity: 0.25; /* off parts of Wi-Fi and signal */
+export function Notifications({ unread }: { unread: boolean }) {
+  return (
+    <button type="button" aria-label={unread ? 'Unread notifications' : 'Notifications'}>
+      {unread ? <BellIconFilled /> : <BellIcon />}
+    </button>
+  );
 }
 ```
 
-Props, defaults and the rest are in the [React](packages/react/README.md) and [Vue](packages/vue/README.md) guides.
+### Vue
 
-## How the icons are drawn
+```vue
+<script setup lang="ts">
+import { BellIcon, BellIconFilled } from '@azlan-icons/vue';
 
-|          |                                          |
-| -------- | ---------------------------------------- |
-| Canvas   | 20 × 20, 1 pixel of padding              |
-| Stroke   | 1.5, round caps and joins                |
-| Corners  | 2.75, 1.75 and 0.75, and no sharp points |
-| Variants | Outline for all, filled where it applies |
-| Mark gap | 1.25 around any modifier                 |
+defineProps<{ unread: boolean }>();
+</script>
 
-## Raw SVGs
+<template>
+  <button type="button" :aria-label="unread ? 'Unread notifications' : 'Notifications'">
+    <BellIconFilled v-if="unread" />
+    <BellIcon v-else />
+  </button>
+</template>
+```
 
-The source SVGs are in [`icons/`](icons/), as `<name>.svg` and, where there is one, `<name>-filled.svg`. Keywords and categories are in [`icons/icons.json`](icons/icons.json).
+## Customize
+
+Icons default to 20px and inherit the text color. Use `size` to resize them and `strokeWidth` (`stroke-width` in Vue) to adjust outline strokes. Filled icons keep their drawn weight.
+
+Two CSS variables work across inline SVGs and both packages. Set them on any parent to style a group of icons.
+
+```css
+.toolbar {
+  --azlan-icons-accent: #2457f5;
+  --azlan-icons-dim-opacity: 0.25;
+}
+```
+
+The accent colors details such as the plus badge on [folder-plus](icons/files/folder-plus.svg). Dim opacity controls inactive areas such as the empty portion of [battery-half](icons/devices/battery-half.svg) and the outer arcs of [wifi-low](icons/devices/wifi-low.svg).
 
 ## Icon requests
 
-Missing an icon? [Request an icon](https://github.com/azlandotgg/icons/issues/new?template=icon-request.md) and tell me where you'd use it.
+Missing an icon? [Request one on GitHub](https://github.com/azlandotgg/icons/issues/new?template=icon-request.md) and include a brief example of where you'd use it. Requests that fit a range of projects take priority.
 
-I'm designing and maintaining the collection myself for now, so I'm not accepting pull requests. I review requests based on how useful the icon would be across different projects.
+The project isn’t accepting pull requests at the moment.
 
-I plan to publish an agent skill so you can create matching icons for your own projects.
+## Support
 
-## Development
+If you use azlan/icons in your work, [sponsor the project on GitHub](https://github.com/sponsors/azlandotgg) to help fund new icons and ongoing maintenance.
 
-```
-icons/
-  <category>/<name>.svg           source SVGs, the only source of truth
-  <category>/<name>-filled.svg
-  icons.json                      keywords and category per icon
-scripts/
-  generate.ts                     icons/ → each target's src/icons (gitignored)
-  lint-icons.ts                   format checks for icons/
-  lib/                            reading, checks and framework-agnostic parsing
-  targets/react.ts                React output (add a file here per framework)
-  targets/vue.ts                  Vue output
-packages/
-  react/                          React components
-  vue/                            Vue components
-apps/
-  site/                           docs website
-```
+## License
 
-Requires Node 22.18 or later and pnpm.
-
-```sh
-pnpm install
-pnpm generate   # regenerate packages from icons/
-pnpm lint       # Biome, icon lint, typecheck
-pnpm format     # Biome format + safe fixes
-pnpm build
-pnpm test
-```
+[MIT](LICENSE) © Azlan Ibrahim

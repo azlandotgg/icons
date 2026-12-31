@@ -1,8 +1,8 @@
 # @azlan-icons/react
 
-20px React icons, outline and filled. Tree-shakable, one file per icon, typed.
+Typed, tree-shakable SVG components for React 18 or 19. [Browse the collection](https://icons.azlanibrahim.com/icons).
 
-Needs React 18 or 19.
+## Install
 
 ```sh
 pnpm add @azlan-icons/react
@@ -14,7 +14,7 @@ pnpm add @azlan-icons/react
 import { BellIcon, BellIconFilled } from '@azlan-icons/react';
 
 export function Notifications({ unread }: { unread: boolean }) {
-  return unread ? <BellIconFilled className="size-5 text-blue-600" /> : <BellIcon />;
+  return unread ? <BellIconFilled color="#2457f5" /> : <BellIcon />;
 }
 ```
 
@@ -27,24 +27,26 @@ Names are kebab-case in the library and PascalCase in code, with `Icon` on the e
 | Library name         | Outline                | Filled                  |
 | -------------------- | ---------------------- | ----------------------- |
 | `bell`               | `BellIcon`             | `BellIconFilled`        |
-| `circle-check`       | `CircleCheckIcon`      | `CircleCheckIconFilled` |
+| `check-circle`       | `CheckCircleIcon`      | `CheckCircleIconFilled` |
 | `chevron-down-small` | `ChevronDownSmallIcon` | none                    |
 
-Every icon has an outline. A filled version exists where there is something to fill. Line-only icons like arrows and chevrons, batteries and the search glass are outline only.
+Use the base component for the regular style. Only selected icons have a filled export. For example, `FolderPlusIcon` includes a solid badge and comes in one style.
 
 ## Props
 
-| Prop                  | Default        |                                                                |
+| Prop                  | Default        | Behavior                                                       |
 | --------------------- | -------------- | -------------------------------------------------------------- |
-| `size`                | `20`           | Width and height. CSS sizes (e.g. `size-6`) win over it.       |
-| `strokeWidth`         | `1.5`          | Outline icons only; filled icons keep their drawn weight.      |
-| `absoluteStrokeWidth` | `false`        | Keep the outline stroke in screen pixels at any size.          |
-| `color`               | `currentColor` |                                                                |
-| `accentColor`         | `currentColor` | Color of modifiers and battery levels.                         |
-| `dimOpacity`          | `0.35`         | Opacity of level parts that are off, like weak Wi-Fi.          |
+| `size`                | `20`           | Width and height. CSS can override either dimension.           |
+| `strokeWidth`         | `1.5`          | Adjusts outline strokes. Filled icons keep their drawn weight. |
+| `absoluteStrokeWidth` | `false`        | Keep stroke width in pixels when scaling via a numeric `size`. |
+| `color`               | `currentColor` | Inherits the surrounding text color.                           |
+| `accentColor`         | `currentColor` | Color of supported details such as modifier badges.            |
+| `dimOpacity`          | `0.35`         | Opacity of inactive Wi-Fi, signal and battery areas.           |
 | `title`               |                | Accessible name, added as a `<title>`. `aria-label` works too. |
 
 Any other SVG attribute, and `ref`, is passed to the `<svg>`.
+
+## Accessibility
 
 Icons are hidden from assistive technology by default. Give one an accessible name with `aria-label`, `aria-labelledby` or `title`, and it is exposed as an image. For an icon-only button, name the button and leave the icon hidden:
 
@@ -60,14 +62,22 @@ export function NotificationsButton() {
 
 ## Colors
 
-Modifier discs, like the one on `folder-plus`, take their own color with `accentColor`, and so do a few parts that read better in color: a battery's level and the solid side of a border icon. Statuses like check and x keep the icon color. Level icons like Wi-Fi and signal dim their off parts, and `dimOpacity` sets how much.
+The plus badge on `FolderPlusIcon` can use an accent color. On `WifiLowIcon` and `BatteryHalfIcon`, the inactive parts use a lower opacity while the active parts keep the icon color.
 
 ```tsx
-<FolderPlusIcon accentColor="#2457f5" />
-<WifiLowIcon dimOpacity={0.2} />
+import { FolderPlusIcon, WifiLowIcon } from '@azlan-icons/react';
+
+export function Examples() {
+  return (
+    <>
+      <FolderPlusIcon accentColor="#2457f5" />
+      <WifiLowIcon dimOpacity={0.2} />
+    </>
+  );
+}
 ```
 
-To set them for every icon, use the CSS variables:
+Set CSS variables on a parent to customize all icons inside it. Explicit props override inherited CSS variables.
 
 ```css
 :root {
@@ -75,8 +85,6 @@ To set them for every icon, use the CSS variables:
   --azlan-icons-dim-opacity: 0.25;
 }
 ```
-
-Both follow the icon color and a 0.35 dim until you set them.
 
 ## Defaults
 
@@ -87,7 +95,7 @@ import { AzlanIconProvider, BellIcon } from '@azlan-icons/react';
 
 export function Toolbar() {
   return (
-    <AzlanIconProvider size={24} strokeWidth={1.75} accentColor="#2457f5">
+    <AzlanIconProvider size={24} strokeWidth={1.75}>
       <BellIcon /> {/* 24px, stroke 1.75 */}
       <BellIcon size={16} /> {/* an icon's own prop wins */}
     </AzlanIconProvider>
@@ -103,7 +111,7 @@ Every icon is an `AzlanIcon`, so you can accept one as a prop:
 
 ```tsx
 import type { AzlanIcon } from '@azlan-icons/react';
-import { BellIcon, SearchIcon } from '@azlan-icons/react';
+import { SearchIcon } from '@azlan-icons/react';
 
 function MenuItem({ icon: Icon, label }: { icon: AzlanIcon; label: string }) {
   return (
@@ -115,7 +123,6 @@ function MenuItem({ icon: Icon, label }: { icon: AzlanIcon; label: string }) {
 }
 
 <MenuItem icon={SearchIcon} label="Search" />
-<MenuItem icon={BellIcon} label="Alerts" />
 ```
 
 ## Next.js
@@ -124,4 +131,11 @@ The package is marked `'use client'`, so icons and `AzlanIconProvider` work in S
 
 ## Bundle size
 
-The package is `sideEffects: false` with one file per icon, so a bundler keeps only what you import. Every icon is also its own module, such as `@azlan-icons/react/icons/bell` and `@azlan-icons/react/icons/bell-filled`. Don't `import * as Icons` to look icons up by name, since that pulls in all of them. Map the names you need to the icons you import instead.
+Use named imports so your bundler can tree-shake unused icons. You can also import individual modules directly.
+
+```ts
+import { BellIcon } from '@azlan-icons/react/icons/bell';
+import { BellIconFilled } from '@azlan-icons/react/icons/bell-filled';
+```
+
+For dynamic selection, build a lookup table from the icons you use. Indexing a namespace import by an arbitrary string can bring the entire collection into your bundle.
