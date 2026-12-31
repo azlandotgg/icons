@@ -5,7 +5,12 @@ import { SITE_URL } from '@/lib/site';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ['/', '/icons', ...meta.map(({ name }) => `/icons/${name}`)].map((path) => ({
-    url: `${SITE_URL}${path === '/' ? '' : path}`,
-  }));
+  return [
+    { url: `${SITE_URL}/` },
+    { url: `${SITE_URL}/icons` },
+    ...meta.map(({ name, updatedAt }) => ({
+      url: `${SITE_URL}/icons/${name}`,
+      lastModified: updatedAt,
+    })),
+  ];
 }

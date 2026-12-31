@@ -26,18 +26,25 @@ export function pageMetadata({
     images: [iconName ? shareImage(`icon-${iconName}`, `${iconName} by ${SITE_NAME}`) : cover],
   };
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: path },
     openGraph: {
       type: 'website',
       siteName: SITE_NAME,
       locale: 'en_US',
-      title: `${title} - ${SITE_NAME}`,
+      title,
       description,
       url: path,
       ...image,
     },
-    twitter: { card: 'summary_large_image', creator: X_HANDLE, site: X_HANDLE, ...image },
+    twitter: {
+      title,
+      description,
+      card: 'summary_large_image',
+      creator: X_HANDLE,
+      site: X_HANDLE,
+      ...image,
+    },
   };
 }

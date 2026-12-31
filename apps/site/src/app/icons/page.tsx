@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import { IconGrid } from '@/components/icon-grid';
 import { sources } from '@/lib/icons/catalog';
 import { ICON_TOTAL } from '@/lib/icons/icon-total';
-import { pageMetadata } from '@/lib/site';
+import { pageMetadata, SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = pageMetadata({
-  title: `Search ${ICON_TOTAL} icons`,
-  description: `Browse and search all ${ICON_TOTAL} azlan/icons. Copy the SVG or the React and Vue code, and set size, stroke and accent color.`,
+  title: `Browse and customize free SVG icons - ${SITE_NAME}`,
+  description: `Search ${ICON_TOTAL} icons by name or category. Adjust size, stroke and color, then copy the SVG or component code, or download a PNG.`,
   path: '/icons',
 });
 

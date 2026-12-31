@@ -4,7 +4,7 @@ import { IconPageDetail } from '@/components/icon-detail';
 import { RelatedIcon } from '@/components/related-icon';
 import { sources } from '@/lib/icons/catalog';
 import { componentName, iconsOf } from '@/lib/icons/components';
-import { pageMetadata } from '@/lib/site';
+import { pageMetadata, SITE_NAME, SITE_URL } from '@/lib/site';
 
 type Props = { params: Promise<{ name: string }> };
 export const dynamicParams = false;
@@ -14,14 +14,37 @@ export function generateStaticParams() {
 function lookup(name: string) {
   return meta.find((entry) => entry.name === name) ?? notFound();
 }
+const labels: Record<string, string> = {
+  wifi: 'Wi-Fi',
+  qr: 'QR',
+  cpu: 'CPU',
+  tv: 'TV',
+  '3d': '3D',
+  '4k': '4K',
+  hd: 'HD',
+  sd: 'SD',
+  id: 'ID',
+};
+
+function iconLabel(name: string) {
+  const words = name
+    .split('-')
+    .map((word) => labels[word] ?? word)
+    .join(' ');
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
 export async function generateMetadata({ params }: Props) {
-  const { name, category } = lookup((await params).name);
-  const title = name.replaceAll('-', ' ');
-  const styles = sources[`${name}-filled`] && sources[`${name}-outline`] ? 'regular and filled styles' : 'a 20px grid';
+  const { name } = lookup((await params).name);
+  const label = iconLabel(name);
+  const action =
+    sources[`${name}-filled`] && sources[`${name}-outline`]
+      ? 'Choose regular or filled.'
+      : 'Customize the size and color.';
   return pageMetadata({
     iconName: name,
-    title: `${title.charAt(0).toUpperCase() + title.slice(1)} icon – SVG, PNG, React & Vue`,
-    description: `Customize the ${title} icon from the ${category} collection. Download SVG or PNG, or copy the React or Vue component. Open source, with ${styles}.`,
+    title: label,
+    description: `Download the free ${label} icon as SVG or PNG. ${action} Use ${componentName(name)} in React or Vue.`,
     path: `/icons/${name}`,
   });
 }
@@ -44,6 +67,15 @@ function related(entry: (typeof meta)[number]) {
 export default async function IconPage({ params }: Props) {
   const entry = lookup((await params).name);
   const { name } = entry;
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE_NAME, item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'All icons', item: `${SITE_URL}/icons` },
+      { '@type': 'ListItem', position: 3, name: `${iconLabel(name)} icon` },
+    ],
+  };
   const subset: Record<string, string> = {};
   for (const key of [`${name}-outline`, `${name}-filled`]) {
     const source = sources[key];
@@ -51,6 +83,7 @@ export default async function IconPage({ params }: Props) {
   }
   return (
     <main className="mx-auto w-full max-w-5xl px-4 pt-6 pb-12 sm:px-6 sm:pt-9 sm:pb-16">
+      <script type="application/ld+json">{JSON.stringify(breadcrumbs).replace(/</g, '\\u003c')}</script>
       <div className="flex items-center gap-2.5 text-[13px] text-muted">
         <a href="/icons" className="hover:text-ink">
           All icons

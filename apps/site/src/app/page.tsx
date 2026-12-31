@@ -3,12 +3,13 @@ import { IconKeys } from '@/components/home/icon-keys';
 import { StudioMark } from '@/components/home/studio-mark';
 import '@/components/home/studio.css';
 import { ICON_TOTAL } from '@/lib/icons/icon-total';
-import { REPO_URL, SITE_NAME, SITE_URL } from '@/lib/site';
+import { pageMetadata, REPO_URL, SITE_NAME, SITE_URL } from '@/lib/site';
 
-export const metadata = {
-  title: 'Open-source SVG icons for React and Vue',
-  description: `Browse ${ICON_TOTAL} free, open-source UI icons drawn on a 20px grid. Copy regular and filled SVGs or import individual React and Vue components. MIT licensed.`,
-};
+export const metadata = pageMetadata({
+  path: '/',
+  title: `${SITE_NAME} – High-quality open-source icons for React and Vue`,
+  description: `Explore ${ICON_TOTAL} open-source icons on a 20px grid. Customize colors and strokes, download SVGs or PNGs, or use the React and Vue components. MIT licensed.`,
+});
 
 const STRUCTURED_DATA = {
   '@context': 'https://schema.org',
