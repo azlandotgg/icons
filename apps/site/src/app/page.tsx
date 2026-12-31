@@ -58,9 +58,7 @@ export default function Home() {
         <IconKeys />
         <div className="hero-copy">
           <StudioMark />
-          <p>
-            {displayCount} high-quality icons, <span>free and open source.</span>
-          </p>
+          <p>{displayCount} high-quality icons, free and open source.</p>
           <HomeActions />
         </div>
       </section>

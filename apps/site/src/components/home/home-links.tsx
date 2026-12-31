@@ -42,7 +42,7 @@ export function HomeFooter() {
         </a>
       </p>
 
-      <nav aria-label="Project" className="flex items-center gap-5 sm:gap-6">
+      <nav aria-label="Project" className="hidden items-center gap-6 sm:flex">
         {LINKS.map(([label, href]) => (
           <a key={label} href={href} className="transition hover:text-ink focus-visible:outline-guide">
             {label}
