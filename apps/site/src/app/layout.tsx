@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/favicon.ico?v=lime', sizes: '16x16 32x32 48x48' },
-      { url: '/icon.svg?v=lime', type: 'image/svg+xml', sizes: 'any' },
+      { url: '/icon.svg?v=lime2', type: 'image/svg+xml', sizes: 'any' },
     ],
     apple: '/apple-touch-icon.png?v=lime',
   },
