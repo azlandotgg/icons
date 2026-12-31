@@ -1,4 +1,5 @@
 import {
+  type ComponentObjectPropsOptions,
   type ComputedRef,
   computed,
   type DefineSetupFnComponent,
@@ -10,21 +11,31 @@ import {
   provide,
 } from 'vue';
 
-/** Defaults every icon below the provider falls back to. An icon's own prop always wins. */
+/** Shared appearance defaults. Explicit icon props take precedence. */
 export interface AzlanIconDefaults {
-  /** @default 20 */
+  /** Width and height unless overridden by CSS. @default 20 */
   size?: number | string;
-  /** Outline icons only; filled icons keep their drawn 1.5. @default 1.5 */
+  /** Outline stroke width. Filled icons keep their drawn weight. @default 1.5 */
   strokeWidth?: number | string;
-  /** Outline icons only. @default false */
+  /** Keep outline strokes at a fixed pixel width as the icon scales. @default false */
   absoluteStrokeWidth?: boolean;
-  /** Icon color. Defaults to the inherited text color (`currentColor`). */
+  /** Icon color. @default currentColor */
   color?: string;
-  /** Color of modifiers. Sets `--azlan-icons-accent`; defaults to the icon color. */
+  /** Modifier color. Inherits the icon color by default. */
   accentColor?: string;
-  /** Opacity of the parts of a level icon that are off, like weak Wi-Fi arcs. Sets `--azlan-icons-dim-opacity`. @default 0.35 */
+  /** Opacity of inactive segments, such as weak Wi-Fi arcs. @default 0.35 */
   dimOpacity?: number | string;
 }
+
+// An absent Boolean normally becomes false in Vue, which would override inherited defaults.
+export const defaultProps: ComponentObjectPropsOptions<AzlanIconDefaults> = {
+  size: { type: [Number, String] as PropType<number | string>, default: undefined },
+  strokeWidth: { type: [Number, String] as PropType<number | string>, default: undefined },
+  absoluteStrokeWidth: { type: Boolean, default: undefined },
+  color: { type: String, default: undefined },
+  accentColor: { type: String, default: undefined },
+  dimOpacity: { type: [Number, String] as PropType<number | string>, default: undefined },
+};
 
 /** @internal Read by every icon. A computed ref, so icons update when the defaults change. */
 export const ICON_DEFAULTS: InjectionKey<ComputedRef<AzlanIconDefaults>> = Symbol('azlan-icons-defaults');
@@ -34,30 +45,19 @@ const definedOnly = (defaults: AzlanIconDefaults): AzlanIconDefaults =>
 
 export type AzlanIconProviderProps = AzlanIconDefaults;
 
-/**
- * Sets default props for every icon in its slot, so they don't have to be repeated.
- * Providers nest: an inner one overrides only the values it sets.
- */
+/** Nested providers override only the values they specify. */
 export const AzlanIconProvider: DefineSetupFnComponent<AzlanIconProviderProps> = defineComponent(
   (props: AzlanIconProviderProps, { slots }) => {
     const parent = inject(ICON_DEFAULTS, null);
     provide(
       ICON_DEFAULTS,
-      computed(() => ({ ...parent?.value, ...definedOnly({ ...props }) })),
+      computed(() => ({ ...parent?.value, ...definedOnly(props) })),
     );
     return () => slots.default?.();
   },
   {
     name: 'AzlanIconProvider',
-    props: {
-      // Every default is `undefined`, so an unset prop never overrides an outer provider.
-      size: { type: [Number, String] as PropType<number | string>, default: undefined },
-      strokeWidth: { type: [Number, String] as PropType<number | string>, default: undefined },
-      absoluteStrokeWidth: { type: Boolean, default: undefined },
-      color: { type: String, default: undefined },
-      accentColor: { type: String, default: undefined },
-      dimOpacity: { type: [Number, String] as PropType<number | string>, default: undefined },
-    },
+    props: defaultProps,
   },
 );
 
@@ -70,7 +70,7 @@ export function createAzlanIcons(defaults: AzlanIconDefaults): Plugin {
     install(app) {
       app.provide(
         ICON_DEFAULTS,
-        computed(() => definedOnly({ ...defaults })),
+        computed(() => definedOnly(defaults)),
       );
     },
   };

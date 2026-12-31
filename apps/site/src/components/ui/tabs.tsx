@@ -21,15 +21,14 @@ interface TabsProps<T extends string> {
 export function Tabs<T extends string>({ items, value, onValueChange, className = '', ...props }: TabsProps<T>) {
   const list = useRef<HTMLDivElement>(null);
   const [resizing, setResizing] = useState(false);
-  // A selection restored on load should appear in place, not slide there; animate only after the first frame.
+  // Avoid animating the initial selection restored from storage.
   const [settled, setSettled] = useState(false);
   useEffect(() => {
     const frame = requestAnimationFrame(() => setSettled(true));
     return () => cancelAnimationFrame(frame);
   }, []);
 
-  // The indicator animates between tabs, but when the tabs themselves change width (window resize) it must
-  // follow instantly, so the transition is paused while the list is being resized.
+  // Keep the indicator aligned while the list resizes.
   useEffect(() => {
     const element = list.current;
     if (!element) return;

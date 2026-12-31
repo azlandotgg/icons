@@ -8,19 +8,19 @@ import {
   useMemo,
 } from 'react';
 
-/** Defaults every icon below the provider falls back to. An icon's own prop always wins. */
+/** Shared appearance defaults. Explicit icon props take precedence. */
 export interface AzlanIconDefaults {
-  /** @default 20 */
+  /** Width and height unless overridden by CSS. @default 20 */
   size?: number | string;
-  /** Outline icons only; filled icons keep their drawn 1.5. @default 1.5 */
+  /** Outline stroke width. Filled icons keep their drawn weight. @default 1.5 */
   strokeWidth?: number | string;
-  /** Outline icons only. @default false */
+  /** Keep outline strokes at a fixed pixel width as the icon scales. @default false */
   absoluteStrokeWidth?: boolean;
-  /** Icon color. Defaults to the inherited text color (`currentColor`). */
+  /** Icon color. @default currentColor */
   color?: string;
-  /** Color of modifiers. Sets `--azlan-icons-accent`; defaults to the icon color. */
+  /** Modifier color. Inherits the icon color by default. */
   accentColor?: string;
-  /** Opacity of the parts of a level icon that are off, like weak Wi-Fi arcs. Sets `--azlan-icons-dim-opacity`. @default 0.35 */
+  /** Opacity of inactive segments, such as weak Wi-Fi arcs. @default 0.35 */
   dimOpacity?: number | string;
 }
 
@@ -31,10 +31,7 @@ export interface AzlanIconProviderProps extends AzlanIconDefaults {
   children?: ReactNode;
 }
 
-/**
- * Sets default props for every icon below it, so they don't have to be repeated.
- * Providers nest: an inner one overrides only the values it sets.
- */
+/** Nested providers override only the values they specify. */
 export function AzlanIconProvider({
   children,
   size,

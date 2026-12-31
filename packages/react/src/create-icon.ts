@@ -9,28 +9,18 @@ import {
   useContext,
   useId,
 } from 'react';
-import { IconDefaultsContext } from './provider';
+import { type AzlanIconDefaults, IconDefaultsContext } from './provider';
 
-export type IconNode = readonly [
+type IconNode = readonly [
   tag: string,
   props: Readonly<Record<string, string | CSSProperties>>,
   children?: readonly IconNode[],
 ];
 
-export interface AzlanIconProps extends ComponentPropsWithoutRef<'svg'> {
-  /** Width and height. CSS width/height (e.g. Tailwind `size-6`) wins over this. @default 20 */
-  size?: number | string;
-  /** Outline icons only; filled icons keep their drawn 1.5. @default 1.5 */
-  strokeWidth?: number | string;
-  /** Keep the outline stroke width in screen pixels, whatever the size. @default false */
-  absoluteStrokeWidth?: boolean;
-  /** Icon color. Defaults to the inherited text color (`currentColor`). */
-  color?: string;
-  /** Color of modifiers. Sets `--azlan-icons-accent`; defaults to the icon color. */
-  accentColor?: string;
-  /** Opacity of the parts of a level icon that are off, like weak Wi-Fi arcs. Sets `--azlan-icons-dim-opacity`. @default 0.35 */
-  dimOpacity?: number | string;
-  /** Accessible name. Without a title (or aria-label) the icon is hidden from assistive tech. */
+export interface AzlanIconProps
+  extends AzlanIconDefaults,
+    Omit<ComponentPropsWithoutRef<'svg'>, keyof AzlanIconDefaults> {
+  /** Accessible name. Unlabelled icons are hidden from assistive technology. */
   title?: string;
 }
 
@@ -101,10 +91,9 @@ export function createIcon(
     },
     ref,
   ) {
-    // An icon's own prop wins, then the nearest provider, then the library default.
     const defaults = useContext(IconDefaultsContext);
-    const size = sizeProp ?? defaults.size ?? 20;
-    const strokeWidth = strokeWidthProp ?? defaults.strokeWidth ?? 1.5;
+    const size = sizeProp ?? defaults.size ?? VIEWBOX_SIZE;
+    const strokeWidth = strokeWidthProp ?? defaults.strokeWidth ?? DRAWN_STROKE;
     const absoluteStrokeWidth = absoluteProp ?? defaults.absoluteStrokeWidth ?? false;
     const color = colorProp ?? defaults.color;
     const accentColor = accentProp ?? defaults.accentColor;
@@ -112,7 +101,6 @@ export function createIcon(
     const maskId = `azlan-icons-${useId().replace(/[^\w-]/g, '')}`;
 
     const px = Number(size);
-    // Filled icons are solid shapes: like Heroicons and Tabler, they keep their drawn weight whatever the stroke props say.
     const solid = fill === 'currentColor';
     const scale = !solid && absoluteStrokeWidth && px > 0 ? VIEWBOX_SIZE / px : 1;
     const stroke = solid ? DRAWN_STROKE : Number(strokeWidth) * scale;
@@ -123,7 +111,6 @@ export function createIcon(
       {
         ref,
         xmlns: 'http://www.w3.org/2000/svg',
-        // Attributes, not inline style, so CSS width/height (e.g. Tailwind size-6) wins.
         width: size,
         height: size,
         viewBox: `0 0 ${VIEWBOX_SIZE} ${VIEWBOX_SIZE}`,
@@ -134,7 +121,6 @@ export function createIcon(
         strokeLinejoin: 'round',
         role: labelled ? 'img' : undefined,
         'aria-hidden': labelled ? undefined : true,
-        // Via CSS color so strokes, fills and the accent fallback all follow it; the two variables only when set.
         style: varStyle(color, accentColor, dimOpacity, style),
         ...rest,
       },

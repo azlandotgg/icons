@@ -1,9 +1,9 @@
 'use client';
 
 import { Menu } from '@base-ui/react/menu';
-import { useActionStatus } from '@/lib/use-action-status';
+import { useActionStatus } from '@/hooks/use-action-status';
 
-export type ActionItem = { label: string; onSelect: () => unknown } | { label: string; items: ActionItem[] };
+type ActionItem = { label: string; onSelect: () => unknown } | { label: string; items: ActionItem[] };
 
 interface ActionMenuProps {
   label: string;

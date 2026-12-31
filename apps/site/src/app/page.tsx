@@ -1,7 +1,7 @@
-import { HomeActions, HomeFooter } from '@/components/home-links';
-import { StudioMark } from '@/components/studio-mark';
-import './studio.css';
-import { ICON_TOTAL } from '@/lib/icon-total';
+import { HomeActions, HomeFooter } from '@/components/home/home-links';
+import { StudioMark } from '@/components/home/studio-mark';
+import '@/components/home/studio.css';
+import { ICON_TOTAL } from '@/lib/icons/icon-total';
 import { REPO_URL, SITE_NAME, SITE_URL } from '@/lib/site';
 
 export const metadata = {
@@ -60,7 +60,7 @@ export default function Home() {
         </p>
         <HomeActions />
       </section>
-      <HomeFooter hideGithub />
+      <HomeFooter />
     </main>
   );
 }

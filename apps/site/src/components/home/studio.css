@@ -114,12 +114,8 @@
   display: block;
 }
 .flash-hero .home-actions {
-  margin: 0;
   gap: 12px;
   font-size: 14px;
-}
-.flash-hero .home-actions > span {
-  display: none;
 }
 .flash-hero .home-actions a {
   height: 44px;
@@ -140,7 +136,6 @@
   width: 100%;
   max-width: 80rem;
   margin-inline: auto;
-  border: none;
   padding: 26px 24px;
 }
 @media (max-width: 860px) {

@@ -1,28 +1,21 @@
 'use client';
 
 import type { AzlanIcon } from '@azlan-icons/react';
-import * as Icons from '@azlan-icons/react';
 import { SearchIcon, XSmallIcon } from '@azlan-icons/react';
 import { Input } from '@base-ui/react/input';
 import { Tooltip } from '@base-ui/react/tooltip';
 import { useWindowVirtualizer } from '@tanstack/react-virtual';
 import { type CSSProperties, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { DEFAULTS, useSettings } from '@/lib/settings';
+import { DEFAULTS, useSettings } from '@/hooks/use-settings';
+import { componentName, iconsOf } from '@/lib/icons/components';
+import { type IconEntry, iconUrl, type Variant } from '@/lib/icons/icon';
 import { AppearanceControls, Control, CustomizePanel } from './customize-panel';
-import { IconDetail, type IconEntry, iconUrl, type Variant } from './icon-detail';
+import { IconDetail } from './icon-detail';
 import { Tabs } from './ui/tabs';
-
-const components = Icons as unknown as Record<string, AzlanIcon | undefined>;
-const toPascalCase = (name: string) => name.replace(/(^|-)([a-z0-9])/g, (_, __, c: string) => c.toUpperCase());
 
 type Sort = 'name' | 'newest';
 
 type GridCell = { entry: IconEntry; variant: Variant; Icon: AzlanIcon };
-
-function iconsOf(entry: IconEntry) {
-  const base = `${toPascalCase(entry.name)}Icon`;
-  return { outline: components[base], filled: components[`${base}Filled`] };
-}
 
 export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: Record<string, string> }) {
   const [query, setQuery] = useState('');
@@ -61,7 +54,6 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
         (!q || [e.name, ...groups, ...e.keywords].some((term) => term.includes(q)))
       );
     });
-    // Updating an icon never moves it: "newest" orders by when it was created, with name as the tie-breaker.
     return matches.sort(
       (a, b) =>
         (sort === 'newest' ? Date.parse(b.createdAt) - Date.parse(a.createdAt) : 0) || a.name.localeCompare(b.name),
@@ -182,6 +174,11 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
         className="group flex min-w-0 flex-col items-center justify-center gap-3 rounded-[11px] bg-ink/4 text-(--icon-default) outline-none hover:bg-ink/9 focus-visible:ring-2 focus-visible:ring-guide focus-visible:ring-inset active:bg-ink/12 dark:bg-ink/6 dark:hover:bg-ink/12"
       >
         <Icon size={size} strokeWidth={strokeWidth} color={color ?? undefined} />
+        {showNames && (
+          <span className="w-full px-1 text-center text-xs leading-4 text-muted truncate group-hover:text-ink">
+            {entry.name}
+          </span>
+        )}
       </Tooltip.Trigger>
     );
   };
@@ -202,7 +199,6 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
             placeholder={searchPlaceholder}
             aria-label="Search icons"
             // iOS zooms into any field under 16px. The field is 16px and scaled to the 14px used by the buttons, so it stays put.
-            // Room for the clear button only when there is something to clear, so the placeholder gets the full width.
             className={`h-[114.2857%] w-[114.2857%] shrink-0 origin-left scale-[0.875] bg-transparent ${query ? 'pr-16' : 'pr-2'} pl-12 text-base text-ink outline-none placeholder:text-muted/60 [&::-webkit-search-cancel-button]:appearance-none`}
           />
           {query && (
@@ -213,7 +209,6 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
                 setQuery('');
                 searchRef.current?.focus();
               }}
-              // The visible square is 36px; the pseudo-element extends the touch target to 48px.
               className="absolute top-1/2 right-1 flex size-9 -translate-y-1/2 items-center justify-center rounded-lg text-muted outline-none before:absolute before:-inset-1.5 before:content-[''] hover:bg-ink/6 hover:text-ink focus-visible:ring-2 focus-visible:ring-guide"
             >
               <XSmallIcon aria-hidden />
@@ -251,11 +246,6 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
                 <svg
                   viewBox="0 0 20 20"
                   width="16"
-        {showNames && (
-          <span className="w-full px-1 text-center text-xs leading-4 text-muted truncate group-hover:text-ink">
-            {entry.name}
-          </span>
-        )}
                   height="16"
                   fill="none"
                   stroke="currentColor"
@@ -384,7 +374,7 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
         onVariantChange={(variant) => selected && showDetail(selected, variant)}
         outline={detail?.outline}
         filled={detail?.filled}
-        componentName={selected ? `${toPascalCase(selected.name)}Icon` : ''}
+        componentName={selected ? componentName(selected.name) : ''}
         sources={sources}
         size={size}
         strokeWidth={strokeWidth}

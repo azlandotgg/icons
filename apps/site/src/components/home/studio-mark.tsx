@@ -1,8 +1,8 @@
 'use client';
 import { animate } from 'motion/react';
 import { useEffect, useRef } from 'react';
+import { wordmarkPaths } from '@/components/brand/studio-lettering';
 import { FlashField } from './flash-field';
-import { wordmarkPaths } from './studio-lettering';
 
 function isInteractive(event: MouseEvent) {
   return event

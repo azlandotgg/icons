@@ -1,8 +1,8 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
+import { GithubMark } from '@/components/brand/github-mark';
 import { REPO_URL } from '@/lib/site';
-import { GithubMark } from './brand-icons';
 import { InstallPopover } from './install-popover';
 import { Wordmark } from './wordmark';
 

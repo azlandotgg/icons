@@ -4,7 +4,7 @@ export type Mode = 'both' | 'outline' | 'filled';
 export type Format = 'react' | 'vue';
 export type Background = 'light' | 'dark';
 
-export interface Settings {
+interface Settings {
   mode: Mode;
   showNames: boolean;
   showTooltips: boolean;
@@ -65,7 +65,6 @@ const inRange = (value: unknown, min: number, max: number, fallback: number): nu
 const hexOrNull = (value: unknown): string | null =>
   typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value) ? value : null;
 
-/** Anything missing or invalid falls back to the default, so a stale or edited value can't break the page. */
 function parse(raw: string | null): Settings {
   if (!raw) return DEFAULTS;
   try {
@@ -86,10 +85,7 @@ function parse(raw: string | null): Settings {
   }
 }
 
-/**
- * Settings that survive a reload. The server and the first client render always see the defaults, so hydration
- * never mismatches; the saved values are applied right after, by the store itself, with no effect or flag.
- */
+// Hydrate with the server defaults before reading saved preferences.
 export function useSettings(): [Settings, (patch: Partial<Settings>) => void] {
   const raw = useSyncExternalStore(subscribe, read, () => null);
   const settings = useMemo(() => parse(raw), [raw]);

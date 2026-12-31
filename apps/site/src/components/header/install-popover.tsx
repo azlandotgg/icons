@@ -3,10 +3,10 @@
 import { CheckIcon, CopyIcon, TerminalIcon } from '@azlan-icons/react';
 import { Popover } from '@base-ui/react/popover';
 import { useState } from 'react';
+import { Button } from '@/components/ui/button';
+import { Tabs } from '@/components/ui/tabs';
+import { useActionStatus } from '@/hooks/use-action-status';
 import { copyText } from '@/lib/clipboard';
-import { useActionStatus } from '@/lib/use-action-status';
-import { Button } from './ui/button';
-import { Tabs } from './ui/tabs';
 
 const MANAGERS = {
   pnpm: 'pnpm add',
@@ -53,7 +53,7 @@ export function InstallPopover() {
 
   return (
     <Popover.Root>
-      <Popover.Trigger render={<Button size="sm" className="max-sm:hidden" />} aria-label="Install packages">
+      <Popover.Trigger render={<Button className="max-sm:hidden" />} aria-label="Install packages">
         <TerminalIcon size={17} aria-hidden />
         Install
       </Popover.Trigger>

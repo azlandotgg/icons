@@ -3,7 +3,7 @@
 // Render trusted local SVGs without loading the entire React icon package.
 import type { AzlanIcon, AzlanIconProps } from '@azlan-icons/react';
 import { useId } from 'react';
-import { expandPaths } from '@/lib/svg';
+import { expandPaths } from '@/lib/icons/svg';
 
 export function svgIcon(source: string): AzlanIcon {
   return ((props: AzlanIconProps) => <SvgIcon source={source} {...props} />) as AzlanIcon;

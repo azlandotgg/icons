@@ -1,4 +1,4 @@
-import { expandPolygon } from '../../../../scripts/lib/expand';
+import { expandPolygon } from '../../../../../scripts/lib/expand';
 
 /** Match the component's variable-weight fills in standalone SVGs. */
 export function expandPaths(svg: string, strokeWidth: number): string {
@@ -51,11 +51,7 @@ export interface SvgSettings {
 
 const ACCENT_STYLE = / style="(stroke|fill): var\(--azlan-icons-accent, currentColor\)"/;
 
-/**
- * Standalone SVG has no use for the library's accent variable. An accent part already follows the icon color
- * through the root stroke and fill, so with no accent chosen the variable is simply dropped; an explicit
- * stroke or fill is only written when an accent color is set.
- */
+// Without an explicit accent, let the root color cascade.
 function resolveAccent(svg: string, accent: string | null): string {
   return svg.replace(/<[^>]*--azlan-icons-accent[^>]*>/g, (tag) => {
     const match = tag.match(ACCENT_STYLE);
@@ -69,10 +65,7 @@ function resolveAccent(svg: string, accent: string | null): string {
   });
 }
 
-/**
- * Applies the user's sidebar settings to an icon's source SVG, so the code they copy matches what they see.
- * The mask cut stays strokeWidth + 2, the same rule the components follow. No CSS variables are left in the output.
- */
+// Keep mask clearance in sync with the component stroke.
 export function customizeSvg(svg: string, { size, strokeWidth, color, accent, dim }: SvgSettings): string {
   let out = svg;
   if (size !== 20) out = out.replace('width="20" height="20" viewBox', `width="${size}" height="${size}" viewBox`);
@@ -90,10 +83,7 @@ export function customizeSvg(svg: string, { size, strokeWidth, color, accent, di
   return out;
 }
 
-/**
- * Gives the mask a fresh id each time the SVG is copied or downloaded, so pasting the same icon twice into one page
- * never leaves two elements with the same id (the second icon would use the first one's mask).
- */
+// Pasted icons must not share mask IDs.
 export const withUniqueMaskId = (svg: string): string => {
   const suffix = Math.random().toString(36).slice(2, 7);
   return svg.replace(/(id="|url\(#)([a-z0-9-]+-cut)\b/g, `$1$2-${suffix}`);

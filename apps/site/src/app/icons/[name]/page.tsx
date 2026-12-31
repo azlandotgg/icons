@@ -1,10 +1,9 @@
-import type { AzlanIcon } from '@azlan-icons/react';
-import * as Icons from '@azlan-icons/react';
 import meta from '@icons/icons.json';
 import { notFound } from 'next/navigation';
 import { IconPageDetail } from '@/components/icon-detail';
 import { RelatedIcon } from '@/components/related-icon';
-import { sources } from '@/lib/catalog';
+import { sources } from '@/lib/icons/catalog';
+import { componentName, iconsOf } from '@/lib/icons/components';
 import { pageMetadata } from '@/lib/site';
 
 type Props = { params: Promise<{ name: string }> };
@@ -27,8 +26,6 @@ export async function generateMetadata({ params }: Props) {
   });
 }
 
-const componentName = (name: string) =>
-  `${name.replace(/(^|-)([a-z0-9])/g, (_, __, c: string) => c.toUpperCase())}Icon`;
 function related(entry: (typeof meta)[number]) {
   const family = entry.name.split('-')[0];
   const terms = new Set(entry.keywords);
@@ -68,8 +65,8 @@ export default async function IconPage({ params }: Props) {
         <h2 className="mb-3.5 text-[15px] font-medium tracking-tight">Related icons</h2>
         <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-6 sm:gap-3">
           {related(entry).map(({ name }) => {
-            const icons = Icons as unknown as Record<string, AzlanIcon>;
-            const Icon = icons[componentName(name)] ?? icons[`${componentName(name)}Filled`];
+            const { outline, filled } = iconsOf({ name });
+            const Icon = outline ?? filled;
             return (
               <RelatedIcon key={name} name={name}>
                 {Icon && <Icon size={24} aria-hidden />}

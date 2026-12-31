@@ -4,12 +4,12 @@ import { SlidersIcon, XIcon } from '@azlan-icons/react';
 import { Drawer } from '@base-ui/react/drawer';
 import { Switch } from '@base-ui/react/switch';
 import type { ReactNode } from 'react';
-import { DEFAULTS, DIM_RANGE, useSettings } from '@/lib/settings';
+import { useMobile } from '@/hooks/use-mobile';
+import { DEFAULTS, DIM_RANGE, useSettings } from '@/hooks/use-settings';
 import { Button } from './ui/button';
 import { ColorPicker } from './ui/color-picker';
 import { HelpTip } from './ui/help-tip';
 import { Slider } from './ui/slider';
-import { useMobile } from './ui/use-mobile';
 import './customize-panel.css';
 import './ui/panel-drawer.css';
 

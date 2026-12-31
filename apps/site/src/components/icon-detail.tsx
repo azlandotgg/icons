@@ -2,37 +2,31 @@
 
 import type { AzlanIcon } from '@azlan-icons/react';
 import { MaximizeIcon, MoonIcon, SunIcon, XIcon } from '@azlan-icons/react';
-import { useMobile } from './ui/use-mobile';
+import { useMobile } from '@/hooks/use-mobile';
 import './ui/panel-drawer.css';
 import './icon-detail.css';
 import { Dialog } from '@base-ui/react/dialog';
 import { Drawer } from '@base-ui/react/drawer';
 import Link from 'next/link';
 import { type CSSProperties, type KeyboardEvent, useEffect, useMemo, useState } from 'react';
+import { type Background, DEFAULTS, type Format, useSettings } from '@/hooks/use-settings';
 import { copyPng, copyText } from '@/lib/clipboard';
 import { downloadPng, downloadSvg } from '@/lib/download';
-import { type Background, DEFAULTS, type Format, useSettings } from '@/lib/settings';
-import { customizeSvg, prettySvg, type SvgSettings, toJsx, usesAccent, usesDim, withUniqueMaskId } from '@/lib/svg';
+import { type IconEntry, iconUrl, type Variant } from '@/lib/icons/icon';
+import {
+  customizeSvg,
+  prettySvg,
+  type SvgSettings,
+  toJsx,
+  usesAccent,
+  usesDim,
+  withUniqueMaskId,
+} from '@/lib/icons/svg';
 import { AppearanceControls, CustomizePanel } from './customize-panel';
 import { svgIcon } from './svg-icon';
 import { ActionMenu } from './ui/action-menu';
 import { type CodeTab, CodeTabs } from './ui/code-tabs';
 import { type TabItem, Tabs } from './ui/tabs';
-
-export interface IconEntry {
-  name: string;
-  category: string;
-  categories?: string[];
-  keywords: string[];
-  createdAt: string;
-  updatedAt: string;
-}
-
-export type Variant = 'outline' | 'filled';
-
-export function iconUrl(name: string, variant: Variant) {
-  return `/icons/${name}${variant === 'filled' ? '?style=filled' : ''}`;
-}
 
 interface IconDetailProps {
   fullPage?: boolean;
@@ -78,7 +72,6 @@ function reactSnippet(name: string, settings: SvgSettings, hasAccent: boolean, h
     size !== 20 && `size={${size}}`,
     strokeWidth !== 1.5 && `strokeWidth={${strokeWidth}}`,
     color && `color="${color}"`,
-    // Accent only matters on icons with a modifier, dim only on level icons.
     accent && hasAccent && `accentColor="${accent}"`,
     dim !== 0.35 && hasDim && `dimOpacity={${dim}}`,
   ]
@@ -141,7 +134,6 @@ export function IconDetail({
   const svg = exportSvg(settings);
   // In the grid, Copy SVG always gives the icon at its drawn size, whatever the size slider says.
   const svgAtDrawnSize = exportSvg({ ...settings, size: 20 });
-  // Filled icons ignore the stroke props, so their snippet leaves them out.
   const snippetSettings = { ...settings, color, strokeWidth: shown === 'filled' ? 1.5 : strokeWidth };
   const hasDim = usesDim(source);
   const hasAccent = usesAccent(source);

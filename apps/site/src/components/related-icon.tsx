@@ -2,7 +2,7 @@
 
 import { Tooltip } from '@base-ui/react/tooltip';
 import type { ReactNode } from 'react';
-import { useSettings } from '@/lib/settings';
+import { useSettings } from '@/hooks/use-settings';
 
 export function RelatedIcon({ name, children }: { name: string; children: ReactNode }) {
   const [{ showNames, showTooltips }] = useSettings();

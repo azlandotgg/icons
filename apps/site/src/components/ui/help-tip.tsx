@@ -3,11 +3,7 @@
 import { CircleHelpIconFilled } from '@azlan-icons/react';
 import { Popover } from '@base-ui/react/popover';
 
-/**
- * A small help icon after a label that opens a one-line explanation. Works on tap as well as click. It is faded with
- * opacity, not a see-through color: a filled icon is a fill plus a stroke on the same edge, and a see-through color
- * would show where the two overlap as a darker ring.
- */
+// Fade the entire glyph so overlapping strokes do not darken.
 export function HelpTip({ label, children }: { label: string; children: string }) {
   return (
     <Popover.Root>

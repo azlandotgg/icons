@@ -1,6 +1,6 @@
 import { toCamelCase } from '../lib/icons.ts';
-import type { Attrs, IconNode, ParsedIcon } from '../lib/parse.ts';
-import { fileName, iconModule, indexFile, type Target } from '../lib/target.ts';
+import type { Attrs, IconNode } from '../lib/parse.ts';
+import { createTarget } from '../lib/target.ts';
 
 function toProps(attrs: Attrs): Record<string, unknown> {
   const props: Record<string, unknown> = {};
@@ -28,15 +28,4 @@ function toNodes(nodes: IconNode[]): unknown[] {
   );
 }
 
-function iconFile(icon: ParsedIcon): string {
-  return iconModule(icon, toNodes(icon.nodes));
-}
-
-export const react: Target = {
-  name: 'react',
-  outDir: 'packages/react/src/icons',
-  files: (icons) => ({
-    ...Object.fromEntries(icons.map((icon) => [`${fileName(icon)}.ts`, iconFile(icon)])),
-    'index.ts': indexFile(icons),
-  }),
-};
+export const react = createTarget('react', toNodes);

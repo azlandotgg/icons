@@ -1,4 +1,4 @@
-// Lettering on a 100-unit baseline, with the library's bot as the dot over the i.
+// The hero animates the dot separately from the lettering.
 const a =
   'M3 52C4 36 16 28 36 28C56 28 66 37 66 55V100H47V90C43 98 34 102 23 102C9 102 0 94 0 81C0 67 10 61 28 59L47 57V54C47 46 43 42 35 42C27 42 23 46 21 52ZM47 69L33 71C24 72 19 75 19 81C19 86 23 89 30 89C40 89 47 83 47 74Z';
 const n = 'M0 30H19V41C23 32 32 28 42 28C57 28 66 38 66 55V100H47V60C47 50 42 44 34 44C25 44 19 51 19 61V100H0Z';

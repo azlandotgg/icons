@@ -1,9 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
-/**
- * Runs an action and reports how it went for a moment: `''` on success, a message on failure, `null` otherwise.
- * Errors with a short message are ours and say what to do; browser errors are too long for a button.
- */
+// null means idle, an empty string means success, and errors carry a short label.
 export function useActionStatus(failLabel = 'Failed') {
   const [status, setStatus] = useState<string | null>(null);
 

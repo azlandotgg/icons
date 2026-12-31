@@ -16,7 +16,6 @@
   --font-mono: var(--font-paper-mono), ui-monospace, Menlo, monospace;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --shadow-popover: 0 4px 16px -4px rgb(0 0 0 / 0.14), 0 1px 2px rgb(0 0 0 / 0.06);
-  --font-hand: var(--font-reenie-beanie), cursive;
 }
 
 @utility button-outline {

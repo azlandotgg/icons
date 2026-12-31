@@ -2,8 +2,8 @@ import { CaretRightIcon } from '@azlan-icons/react';
 import meta from '@icons/icons.json';
 import type { Metadata } from 'next';
 import { IconGrid } from '@/components/icon-grid';
-import { sources } from '@/lib/catalog';
-import { ICON_TOTAL } from '@/lib/icon-total';
+import { sources } from '@/lib/icons/catalog';
+import { ICON_TOTAL } from '@/lib/icons/icon-total';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = pageMetadata({
