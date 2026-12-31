@@ -60,7 +60,7 @@ function keyboard() {
     .sort((a, b) => a.top - b.top)
     .map(({ name, left, top }) => {
       const bot = name === 'bot';
-      const glyph = vector(bot ? 'bot-filled' : `${name}-outline`, bot ? ink : paper)
+      const glyph = vector(bot ? 'bot-filled' : `${name}-outline`, bot ? ink : '#aaaaaa')
         .replace(/<svg [^>]*>/, (tag) => tag.replace('<svg ', '<g ').replace(/ (width|height|viewBox)="[^"]+"/g, ''))
         .replace('</svg>', '</g>');
       const outline = 'width="184" height="184" x="-92" y="-92" rx="46"';
@@ -71,6 +71,7 @@ function keyboard() {
           `<g transform="translate(0 ${24 - 2 * i}) ${plane}"><rect ${outline} fill="url(#${bot ? 'green' : 'edge'})"/></g>`,
       ).join('');
       return `<g transform="translate(${left} ${top})">
+      <ellipse cy="${bot ? 41 : 28}" rx="${bot ? 157 : 138}" ry="${bot ? 129 : 113}" fill="url(#shadow)"/>
       ${sides}
       <g transform="translate(0 ${-lift}) ${plane}">
       <rect ${outline} fill="url(#${bot ? 'acid' : 'face'})" stroke="url(#${bot ? 'highlight' : 'rim'})" stroke-width="2"/>
@@ -80,18 +81,25 @@ function keyboard() {
   return image(
     `<svg xmlns="http://www.w3.org/2000/svg" width="700" height="630" viewBox="0 0 700 630">
     <defs>
-      <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#636363"/><stop offset="1" stop-color="#343434"/></linearGradient>
-      <linearGradient id="highlight" x2="0" y2="1"><stop stop-color="#ecffcb"/><stop offset="1" stop-color="#beed73"/></linearGradient>
-      <radialGradient id="fade" cx=".52" cy=".5" r=".51">
-        <stop offset=".33" stop-color="white"/><stop offset=".56" stop-color="#ccc"/>
-        <stop offset=".82" stop-color="#383838"/><stop offset="1" stop-color="black"/>
+      <radialGradient id="shadow">
+        <stop offset=".48" stop-opacity=".85"/><stop offset=".76" stop-opacity=".45"/><stop offset="1" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="rim" x2=".35" y2="1">
+        <stop stop-color="white" stop-opacity=".19"/><stop offset=".55" stop-color="white" stop-opacity=".08"/>
+        <stop offset="1" stop-color="white" stop-opacity=".035"/>
+      </linearGradient>
+      <linearGradient id="highlight"><stop stop-color="white" stop-opacity=".33"/></linearGradient>
+      <radialGradient id="fade" cx=".52" cy=".5" r=".5">
+        <stop offset=".21" stop-color="white"/><stop offset=".35" stop-color="#eee"/>
+        <stop offset=".54" stop-color="#999"/><stop offset=".69" stop-color="#444"/>
+        <stop offset=".84" stop-color="#111"/><stop offset="1" stop-color="black"/>
       </radialGradient>
       <mask id="vignette"><rect width="700" height="630" fill="url(#fade)"/></mask>
-      <linearGradient id="face"  x2=".35" y2="1"><stop stop-color="#383838"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient>
+      <linearGradient id="face"  x2=".35" y2="1"><stop stop-color="#303030"/><stop offset="1" stop-color="#171717"/></linearGradient>
       <linearGradient id="acid" x2=".35" y2="1"><stop stop-color="#ddffab"/><stop offset="1" stop-color="${lime}"/></linearGradient>
-      <linearGradient id="edge"><stop stop-color="#272727"/><stop offset=".36" stop-color="#141414"/><stop offset="1" stop-color="#343434"/></linearGradient>
+      <linearGradient id="edge"><stop stop-color="#212121"/><stop offset=".36" stop-color="#141414"/><stop offset="1" stop-color="#222222"/></linearGradient>
       <linearGradient id="green"><stop stop-color="#93b95c"/><stop offset=".36" stop-color="#759445"/><stop offset="1" stop-color="#a8da60"/></linearGradient>
-    </defs><g mask="url(#vignette)"><g transform="translate(365 314) scale(1.04)">${keys}</g></g></svg>`,
+    </defs><g mask="url(#vignette)"><g transform="translate(365 314) scale(.91)">${keys}</g></g></svg>`,
     700,
     630,
   );
