@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: Props) {
   const title = name.replaceAll('-', ' ');
   const styles = sources[`${name}-filled`] && sources[`${name}-outline`] ? 'regular and filled styles' : 'a 20px grid';
   return pageMetadata({
+    iconName: name,
     title: `${title.charAt(0).toUpperCase() + title.slice(1)} icon – SVG, PNG, React & Vue`,
     description: `Customize the ${title} icon from the ${category} collection. Download SVG or PNG, or copy the React or Vue component. Open source, with ${styles}.`,
     path: `/icons/${name}`,

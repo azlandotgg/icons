@@ -5,7 +5,7 @@ import { SiteHeader } from '@/components/site-header';
 import { DrawerPage } from '@/components/ui/drawer-page';
 import { ICON_TOTAL } from '@/lib/icon-total';
 import { LIBRARY_VERSION } from '@/lib/library-version';
-import { SITE_NAME, SITE_URL, X_HANDLE } from '@/lib/site';
+import { cover, SITE_NAME, SITE_URL, X_HANDLE } from '@/lib/site';
 import './globals.css';
 import './theme.css';
 
@@ -20,14 +20,16 @@ const hand = Reenie_Beanie({ subsets: ['latin'], weight: '400', variable: '--fon
 // No pinch or focus zoom: the text fields are smaller than the 16px iOS needs to leave the page alone.
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, maximumScale: 1, userScalable: false };
 
+const images = [cover];
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} - 20px icons for React and Vue`, template: `%s - ${SITE_NAME}` },
   // The count is read from the icon files at build time, so it never goes stale.
   description: `${ICON_TOTAL} open-source icons drawn on a 20px grid, regular and filled, for React, Vue and SVG. MIT licensed, with a Figma file for designers.`,
   alternates: { canonical: '/' },
-  openGraph: { type: 'website', siteName: SITE_NAME, locale: 'en_US', url: '/' },
-  twitter: { card: 'summary_large_image', creator: X_HANDLE, site: X_HANDLE },
+  openGraph: { images, type: 'website', siteName: SITE_NAME, locale: 'en_US', url: '/' },
+  twitter: { images, card: 'summary_large_image', creator: X_HANDLE, site: X_HANDLE },
   // Written out here, not left to file naming in app/, so the tags are always in the head. The .ico is for browsers
   // that ignore SVG icons, and it is marked 32x32 so Chrome still picks the SVG.
   icons: {
