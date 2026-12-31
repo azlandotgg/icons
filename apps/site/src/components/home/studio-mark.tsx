@@ -1,8 +1,6 @@
 'use client';
-import { animate } from 'motion/react';
 import { useEffect, useRef } from 'react';
 import { wordmarkPaths } from '@/components/brand/studio-lettering';
-import { FlashField } from './flash-field';
 
 function isInteractive(event: MouseEvent) {
   return event
@@ -16,7 +14,6 @@ function isInteractive(event: MouseEvent) {
     );
 }
 export function StudioMark() {
-  const mark = useRef<HTMLHeadingElement>(null);
   const bot = useRef<SVGGElement>(null);
   const head = useRef<SVGGElement>(null);
 
@@ -24,24 +21,6 @@ export function StudioMark() {
     const anchor = bot.current;
     const face = head.current;
     if (!anchor || !face) return;
-    const origin = mark.current;
-    if (!origin) return;
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-    let settled = reduced.matches;
-    const entrance = settled
-      ? null
-      : animate(0, 1, {
-          type: 'spring',
-          stiffness: 82,
-          damping: 14.5,
-          delay: 0.48,
-          onUpdate(value) {
-            origin.style.setProperty('--progress', String(value));
-          },
-          onComplete() {
-            settled = true;
-          },
-        });
     const enabled = window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
     // Cache the resting position. Pointer events only update the target.
     let center: DOMMatrix | null = null;
@@ -82,7 +61,7 @@ export function StudioMark() {
     };
     const reset = () => aim(0, 0);
     function follow(event: PointerEvent) {
-      if (!enabled.matches || event.pointerType !== 'mouse' || !anchor || !settled) return;
+      if (!enabled.matches || event.pointerType !== 'mouse' || !anchor) return;
       center ??= anchor.getScreenCTM();
       if (!center) return;
       const dx = event.clientX - center.e;
@@ -123,7 +102,6 @@ export function StudioMark() {
       window.removeEventListener('scroll', invalidate);
       window.removeEventListener('resize', invalidate);
       cancelAnimationFrame(frame);
-      entrance?.stop();
       window.clearTimeout(releaseTimer);
       window.removeEventListener('pointerdown', press, true);
       window.removeEventListener('pointerup', release, true);
@@ -137,15 +115,13 @@ export function StudioMark() {
   }, []);
 
   return (
-    <h1 className="flash-mark" ref={mark}>
+    <h1 className="flash-mark">
       <span className="sr-only">azlan/icons</span>
-      <FlashField />
-      <svg viewBox="0 -216 685 319" fill="currentColor" fillRule="evenodd" aria-hidden="true">
+      <svg viewBox="0 -3 685 106" fill="currentColor" fillRule="evenodd" aria-hidden="true">
         {wordmarkPaths}
-        <g className="studio-flight" transform="translate(382.5 13.5)">
-          <circle className="studio-dot" r="10" />
+        <g transform="translate(383.5 11)">
           <g ref={bot} className="studio-bot">
-            <g transform="scale(1.75) translate(-10 -10)">
+            <g transform="scale(1.7) translate(-10 -10)">
               <path d="M11.89 2.65A11.62 11.62 0 0 0 8.11 2.65A9.16 9.16 0 0 0 6.42 3.09A7.66 7.66 0 0 0 4.95 3.82A7 7 0 0 0 2.74 6.07A7.8 7.8 0 0 0 2.05 7.53A9.31 9.31 0 0 0 1.64 9.19A11.6 11.6 0 0 0 1.5 11L1.5 11.75A8.92 8.92 0 0 0 1.59 13.07A5.91 5.91 0 0 0 1.88 14.23Q2.28 15.32 3.12 16.02A4.38 4.38 0 0 0 4.04 16.6A5.85 5.85 0 0 0 5.13 16.98A8.75 8.75 0 0 0 6.36 17.19A13.84 13.84 0 0 0 7.75 17.25L12.25 17.25A13.83 13.83 0 0 0 13.64 17.19A8.75 8.75 0 0 0 14.87 16.98A5.84 5.84 0 0 0 15.96 16.6A4.38 4.38 0 0 0 16.88 16.02Q17.72 15.32 18.12 14.23A5.91 5.91 0 0 0 18.41 13.07A8.93 8.93 0 0 0 18.5 11.75L18.5 11A11.59 11.59 0 0 0 18.36 9.19A9.3 9.3 0 0 0 17.95 7.53A7.8 7.8 0 0 0 17.26 6.07A7 7 0 0 0 15.05 3.82A7.67 7.67 0 0 0 13.58 3.09A9.17 9.17 0 0 0 11.89 2.65Z" />
               <g transform="translate(10 10.25)">
                 <g ref={head} className="studio-head">

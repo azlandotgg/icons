@@ -1,4 +1,5 @@
 import { HomeActions, HomeFooter } from '@/components/home/home-links';
+import { IconKeys } from '@/components/home/icon-keys';
 import { StudioMark } from '@/components/home/studio-mark';
 import '@/components/home/studio.css';
 import { ICON_TOTAL } from '@/lib/icons/icon-total';
@@ -53,12 +54,14 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA).replace(/</g, '\\u003c') }}
       />
       <section className="flash-hero">
-        <StudioMark />
-        <p>
-          {displayCount} open-source interface icons drawn on a 20px grid.{' '}
-          <span>Available in regular and filled styles.</span>
-        </p>
-        <HomeActions />
+        <IconKeys />
+        <div className="hero-copy">
+          <StudioMark />
+          <p>
+            {displayCount} high-quality icons, <span>free and open source.</span>
+          </p>
+          <HomeActions />
+        </div>
       </section>
       <HomeFooter />
     </main>
