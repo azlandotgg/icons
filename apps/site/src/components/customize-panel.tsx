@@ -2,8 +2,9 @@
 
 import { SlidersIcon, XIcon } from '@azlan-icons/react';
 import { Drawer } from '@base-ui/react/drawer';
+import { Switch } from '@base-ui/react/switch';
 import type { ReactNode } from 'react';
-import { DIM_RANGE, useSettings } from '@/lib/settings';
+import { DEFAULTS, DIM_RANGE, useSettings } from '@/lib/settings';
 import { Button } from './ui/button';
 import { ColorPicker } from './ui/color-picker';
 import { HelpTip } from './ui/help-tip';
@@ -17,6 +18,7 @@ const headerAction =
 
 export function CustomizePanel({ children, onReset }: { children: ReactNode; onReset: () => void }) {
   const mobile = useMobile();
+  const [{ showNames, showTooltips }, update] = useSettings();
   return (
     <Drawer.Root swipeDirection={mobile ? 'down' : 'right'}>
       <Drawer.Trigger render={<Button variant="toolbar" aria-label="Customize" className="group/customize" />}>
@@ -34,7 +36,14 @@ export function CustomizePanel({ children, onReset }: { children: ReactNode; onR
             <div className="mx-auto mt-3 h-1 w-10 shrink-0 rounded-full bg-ink/15 sm:hidden" aria-hidden />
             <div className="flex shrink-0 items-center gap-2 border-b border-line px-5 py-3 sm:pr-3">
               <Drawer.Title className="font-semibold text-base tracking-tight">Customize</Drawer.Title>
-              <button type="button" onClick={onReset} className={`${headerAction} ml-auto rounded-md px-2 text-[13px]`}>
+              <button
+                type="button"
+                onClick={() => {
+                  onReset();
+                  update({ showNames: DEFAULTS.showNames, showTooltips: DEFAULTS.showTooltips });
+                }}
+                className={`${headerAction} ml-auto rounded-md px-2 text-[13px]`}
+              >
                 Reset
               </button>
               {mobile ? (
@@ -47,6 +56,19 @@ export function CustomizePanel({ children, onReset }: { children: ReactNode; onR
             </div>
             <Drawer.Content className="customize-controls panel-tabs min-h-0 overflow-y-auto overscroll-contain px-5 pt-6 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
               {children}
+              <div className="mt-6 grid gap-1 border-t border-line pt-4">
+                <DisplaySwitch
+                  label="Show icon names"
+                  checked={showNames}
+                  onChange={(value) => update({ showNames: value })}
+                />
+                <DisplaySwitch
+                  label="Show tooltips"
+                  checked={!showNames && showTooltips}
+                  disabled={showNames}
+                  onChange={(value) => update({ showTooltips: value })}
+                />
+              </div>
             </Drawer.Content>
           </Drawer.Popup>
         </Drawer.Viewport>
@@ -134,5 +156,31 @@ export function AppearanceControls({
         )}
       </div>
     </>
+  );
+}
+
+function DisplaySwitch({
+  label,
+  checked,
+  disabled,
+  onChange,
+}: {
+  label: string;
+  checked: boolean;
+  disabled?: boolean;
+  onChange: (value: boolean) => void;
+}) {
+  return (
+    <Switch.Root
+      checked={checked}
+      disabled={disabled}
+      onCheckedChange={onChange}
+      className="flex min-h-9 cursor-pointer items-center justify-between rounded-md font-medium outline-none focus-visible:ring-2 focus-visible:ring-guide data-disabled:cursor-default data-disabled:opacity-45"
+    >
+      {label}
+      <span className={`flex h-5 w-8 rounded-full p-0.5 transition-colors ${checked ? 'bg-ink' : 'bg-ink/25'}`}>
+        <Switch.Thumb className="size-4 rounded-full bg-paper shadow-sm transition-transform data-checked:translate-x-3 motion-reduce:transition-none" />
+      </span>
+    </Switch.Root>
   );
 }

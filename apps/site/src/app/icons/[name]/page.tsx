@@ -3,6 +3,7 @@ import * as Icons from '@azlan-icons/react';
 import meta from '@icons/icons.json';
 import { notFound } from 'next/navigation';
 import { IconPageDetail } from '@/components/icon-detail';
+import { RelatedIcon } from '@/components/related-icon';
 import { sources } from '@/lib/catalog';
 import { pageMetadata } from '@/lib/site';
 
@@ -69,15 +70,9 @@ export default async function IconPage({ params }: Props) {
             const icons = Icons as unknown as Record<string, AzlanIcon>;
             const Icon = icons[componentName(name)] ?? icons[`${componentName(name)}Filled`];
             return (
-              <a
-                key={name}
-                title={name}
-                href={`/icons/${name}`}
-                className="group flex min-w-0 flex-col items-center gap-3 rounded-xl bg-ink/4 px-2 py-4 hover:bg-ink/8 sm:py-5"
-              >
+              <RelatedIcon key={name} name={name}>
                 {Icon && <Icon size={24} aria-hidden />}
-                <span className="w-full truncate text-center text-xs text-muted group-hover:text-ink">{name}</span>
-              </a>
+              </RelatedIcon>
             );
           })}
         </div>

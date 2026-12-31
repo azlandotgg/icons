@@ -6,6 +6,8 @@ export type Background = 'light' | 'dark';
 
 export interface Settings {
   mode: Mode;
+  showNames: boolean;
+  showTooltips: boolean;
   size: number;
   strokeWidth: number;
   /** Hex color, or `null` for the library default. */
@@ -19,6 +21,8 @@ export const DIM_RANGE = { min: 0, max: 0.6, step: 0.05 } as const;
 
 export const DEFAULTS: Settings = {
   mode: 'outline',
+  showNames: false,
+  showTooltips: true,
   size: 20,
   strokeWidth: 1.5,
   color: null,
@@ -67,6 +71,8 @@ function parse(raw: string | null): Settings {
   try {
     const value = JSON.parse(raw) as Record<string, unknown>;
     return {
+      showNames: typeof value.showNames === 'boolean' ? value.showNames : DEFAULTS.showNames,
+      showTooltips: typeof value.showTooltips === 'boolean' ? value.showTooltips : DEFAULTS.showTooltips,
       mode: oneOf(value.mode, MODES, DEFAULTS.mode),
       size: inRange(value.size, 16, 40, DEFAULTS.size),
       strokeWidth: inRange(value.strokeWidth, 1, 2, DEFAULTS.strokeWidth),

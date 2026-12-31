@@ -15,8 +15,6 @@ import { Tabs } from './ui/tabs';
 const components = Icons as unknown as Record<string, AzlanIcon | undefined>;
 const toPascalCase = (name: string) => name.replace(/(^|-)([a-z0-9])/g, (_, __, c: string) => c.toUpperCase());
 
-const ROW_HEIGHT = 82;
-
 type Sort = 'name' | 'newest';
 
 type GridCell = { entry: IconEntry; variant: Variant; Icon: AzlanIcon };
@@ -31,7 +29,7 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
   const searchRef = useRef<HTMLInputElement>(null);
   const [category, setCategory] = useState('');
   const [sort, setSort] = useState<Sort>('name');
-  const [{ mode, size, strokeWidth, color, accent, dim }, update] = useSettings();
+  const [{ mode, showNames, showTooltips, size, strokeWidth, color, accent, dim }, update] = useSettings();
   const [detailVariant, setDetailVariant] = useState<Variant>('outline');
   const [selected, setSelected] = useState<IconEntry | null>(null);
   // Kept apart from `selected` so the dialog still has its content while it fades out.
@@ -105,7 +103,8 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
   const columns = mobile ? 3 : Math.max(2, Math.min(9, Math.floor((width + 10) / 136)));
   const virtualizer = useWindowVirtualizer({
     count: Math.ceil(cells.length / columns),
-    estimateSize: () => ROW_HEIGHT,
+    estimateSize: () => (showNames ? 110 : 82),
+    getItemKey: useCallback((index: number) => (showNames ? `named-${index}` : index), [showNames]),
     overscan: 4,
     scrollMargin: top,
   });
@@ -180,7 +179,7 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
         delay={0}
         onClick={() => showDetail(entry, variant)}
         aria-label={label}
-        className="flex min-w-0 items-center justify-center rounded-[11px] bg-ink/4 text-(--icon-default) outline-none hover:bg-ink/9 focus-visible:ring-2 focus-visible:ring-guide focus-visible:ring-inset active:bg-ink/12 dark:bg-ink/6 dark:hover:bg-ink/12"
+        className="group flex min-w-0 flex-col items-center justify-center gap-3 rounded-[11px] bg-ink/4 text-(--icon-default) outline-none hover:bg-ink/9 focus-visible:ring-2 focus-visible:ring-guide focus-visible:ring-inset active:bg-ink/12 dark:bg-ink/6 dark:hover:bg-ink/12"
       >
         <Icon size={size} strokeWidth={strokeWidth} color={color ?? undefined} />
       </Tooltip.Trigger>
@@ -252,6 +251,11 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
                 <svg
                   viewBox="0 0 20 20"
                   width="16"
+        {showNames && (
+          <span className="w-full px-1 text-center text-xs leading-4 text-muted truncate group-hover:text-ink">
+            {entry.name}
+          </span>
+        )}
                   height="16"
                   fill="none"
                   stroke="currentColor"
@@ -334,7 +338,7 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
               </div>
             ))}
         </div>
-        <Tooltip.Root handle={tooltip} disabled={open}>
+        <Tooltip.Root handle={tooltip} disabled={open || showNames || !showTooltips}>
           {({ payload }) => (
             <Tooltip.Portal>
               <Tooltip.Positioner side="top" sideOffset={7} collisionPadding={8} className="z-30">
