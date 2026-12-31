@@ -87,6 +87,14 @@ Props, defaults and the rest are in the [React](packages/react/README.md) and [V
 
 The source SVGs are in [`icons/`](icons/), as `<name>.svg` and, where there is one, `<name>-filled.svg`. Keywords and categories are in [`icons/icons.json`](icons/icons.json).
 
+## Icon requests
+
+Missing an icon? [Request an icon](https://github.com/azlandotgg/icons/issues/new?template=icon-request.md) and tell me where you'd use it.
+
+I'm designing and maintaining the collection myself for now, so I'm not accepting pull requests. I review requests based on how useful the icon would be across different projects.
+
+I plan to publish an agent skill so you can create matching icons for your own projects.
+
 ## Development
 
 ```
