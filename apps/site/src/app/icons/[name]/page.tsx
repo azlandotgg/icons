@@ -1,7 +1,7 @@
 import meta from '@icons/icons.json';
 import { notFound } from 'next/navigation';
 import { IconPageDetail } from '@/components/icon-detail';
-import { RelatedIcon } from '@/components/related-icon';
+import { RelatedIcons } from '@/components/related-icon';
 import { sources } from '@/lib/icons/catalog';
 import { componentName, iconsOf } from '@/lib/icons/components';
 import { pageMetadata, SITE_NAME, SITE_URL } from '@/lib/site';
@@ -61,8 +61,7 @@ function related(entry: (typeof meta)[number]) {
         (entry.category === item.category ? 3 : 0) +
         item.keywords.filter((term) => terms.has(term)).length,
     }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 12);
+    .sort((a, b) => b.score - a.score);
 }
 export default async function IconPage({ params }: Props) {
   const entry = lookup((await params).name);
@@ -76,6 +75,13 @@ export default async function IconPage({ params }: Props) {
       { '@type': 'ListItem', position: 3, name: `${iconLabel(name)} icon` },
     ],
   };
+  const ranked = related(entry);
+  const regular = ranked.slice(0, 12);
+  const solid = ranked.filter((item) => sources[`${item.name}-filled`]).slice(0, 12);
+  const suggestions = Array.from(new Set([...regular, ...solid])).map(({ name }) => {
+    const { outline: Outline, filled: Filled } = iconsOf({ name });
+    return { name, outline: Outline ? <Outline aria-hidden /> : null, filled: Filled ? <Filled aria-hidden /> : null };
+  });
   const subset: Record<string, string> = {};
   for (const key of [`${name}-outline`, `${name}-filled`]) {
     const source = sources[key];
@@ -93,21 +99,9 @@ export default async function IconPage({ params }: Props) {
         </span>
         <span className="capitalize">{entry.category}</span>
       </div>
-      <IconPageDetail entry={entry} sources={subset} componentName={componentName(name)} />
-      <section className="mt-8 sm:mt-10">
-        <h2 className="mb-3.5 text-[15px] font-medium tracking-tight">Related icons</h2>
-        <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-6 sm:gap-3">
-          {related(entry).map(({ name }) => {
-            const { outline, filled } = iconsOf({ name });
-            const Icon = outline ?? filled;
-            return (
-              <RelatedIcon key={name} name={name}>
-                {Icon && <Icon size={24} aria-hidden />}
-              </RelatedIcon>
-            );
-          })}
-        </div>
-      </section>
+      <IconPageDetail entry={entry} sources={subset} componentName={componentName(name)}>
+        <RelatedIcons icons={suggestions} />
+      </IconPageDetail>
     </main>
   );
 }

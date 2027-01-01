@@ -9,7 +9,7 @@ import './icon-detail.css';
 import { Dialog } from '@base-ui/react/dialog';
 import { Drawer } from '@base-ui/react/drawer';
 import Link from 'next/link';
-import { type CSSProperties, type KeyboardEvent, useEffect, useMemo, useState } from 'react';
+import { type CSSProperties, type KeyboardEvent, type ReactNode, useEffect, useMemo, useState } from 'react';
 import {
   type Background,
   DEFAULTS,
@@ -420,10 +420,11 @@ export function IconDetail({
 }
 
 export function IconPageDetail({
+  children,
   entry,
   sources,
   componentName,
-}: Pick<IconDetailProps, 'sources' | 'componentName'> & { entry: IconEntry }) {
+}: Pick<IconDetailProps, 'sources' | 'componentName'> & { entry: IconEntry; children: ReactNode }) {
   const [saved] = useSettings();
   const [custom, setCustom] = useState<ReturnType<typeof readSharedSettings>>(null);
   const { size, strokeWidth, color, accent, dim } = custom ?? saved;
@@ -462,6 +463,7 @@ export function IconPageDetail({
         dim={dim}
         style={{ '--azlan-icons-accent': accent ?? undefined, '--azlan-icons-dim-opacity': dim } as CSSProperties}
       />
+      {children}
     </SharedSettings.Provider>
   );
 }
