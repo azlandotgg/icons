@@ -2,7 +2,7 @@ import { ArrowRightIcon } from '@azlan-icons/react';
 import Link from 'next/link';
 import { REPO_URL } from '@/lib/site';
 
-const FIGMA_URL = '#';
+const FIGMA_URL = 'https://azlandotgg.gumroad.com/l/icons';
 const LINKS = [
   ['Docs', `${REPO_URL}#readme`],
   ['Changelog', `${REPO_URL}/releases`],
