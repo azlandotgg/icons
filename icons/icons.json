@@ -5123,5 +5123,61 @@
     "keywords": ["wifi", "wireless", "network", "alert", "warning", "connection", "error", "internet"],
     "createdAt": "2026-12-30T23:19:18.622Z",
     "updatedAt": "2026-12-30T23:19:18.622Z"
+  },
+  {
+    "name": "battery-charging",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["power", "energy", "charge", "charging battery", "bolt", "electricity", "plug"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "battery-full-charging",
+    "category": "devices",
+    "categories": ["devices", "status"],
+    "keywords": ["fully charged", "battery full", "charging", "plugged in", "power", "energy", "bolt", "100%"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "fingerprint",
+    "category": "devices",
+    "categories": ["devices", "actions"],
+    "keywords": ["biometrics", "touch id", "identity", "authentication", "security", "unlock", "scan", "login"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "alarm-clock",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["timer", "wake up", "reminder", "time", "snooze", "schedule", "ring"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "truck",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["delivery", "shipping", "transport", "logistics", "vehicle", "van", "freight", "order"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "puzzle",
+    "category": "objects",
+    "categories": ["objects", "development"],
+    "keywords": ["jigsaw", "piece", "plugin", "extension", "addon", "integration", "module", "game"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "trash-restore",
+    "category": "actions",
+    "categories": ["actions", "files", "objects"],
+    "keywords": ["recover", "undelete", "undo", "restore", "bin", "trash can", "recycle"],
+    "createdAt": "2027-01-01T19:51:53.363Z",
+    "updatedAt": "2027-01-01T19:51:53.363Z"
   }
 ]
