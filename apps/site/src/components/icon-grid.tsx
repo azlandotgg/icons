@@ -20,6 +20,31 @@ type GridCell = { entry: IconEntry; variant: Variant; Icon: AzlanIcon };
 export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: Record<string, string> }) {
   const [query, setQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    function focusSearch(event: KeyboardEvent) {
+      if (
+        event.key !== '/' ||
+        event.defaultPrevented ||
+        event.isComposing ||
+        event.repeat ||
+        event.metaKey ||
+        event.altKey ||
+        event.ctrlKey
+      )
+        return;
+      if (
+        event.target instanceof Element &&
+        event.target.closest('input, textarea, select, [contenteditable], [role="slider"]')
+      )
+        return;
+      if (document.querySelector('[role="dialog"], [role="menu"]')) return;
+      event.preventDefault();
+      searchRef.current?.focus();
+      searchRef.current?.select();
+    }
+    window.addEventListener('keydown', focusSearch);
+    return () => window.removeEventListener('keydown', focusSearch);
+  }, []);
   const [category, setCategory] = useState('');
   const [sort, setSort] = useState<Sort>('name');
   const [{ mode, showNames, showTooltips, size, strokeWidth, color, accent, dim }, update] = useSettings();
@@ -196,6 +221,20 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
             type="search"
             value={query}
             onValueChange={setQuery}
+            aria-keyshortcuts="/"
+            onKeyDown={(event) => {
+              if (event.nativeEvent.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+                return;
+              if (event.key === 'Enter' && cells[0]) {
+                event.preventDefault();
+                showDetail(cells[0].entry, cells[0].variant);
+              }
+              if (event.key === 'Escape') {
+                event.preventDefault();
+                if (query) setQuery('');
+                else searchRef.current?.blur();
+              }
+            }}
             placeholder={searchPlaceholder}
             aria-label="Search icons"
             // iOS zooms into any field under 16px. The field is 16px and scaled to the 14px used by the buttons, so it stays put.
