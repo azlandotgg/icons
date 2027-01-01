@@ -51,7 +51,7 @@ export function pageMetadata({
 
 export function requestIconUrl(query = '') {
   const url = new URL(`${REPO_URL}/issues/new`);
-  url.searchParams.set('template', 'icon-request.md');
+  url.searchParams.set('template', 'icon-request.yml');
   if (query.trim()) url.searchParams.set('title', `Icon request: ${query.trim().slice(0, 100)}`);
   return url.href;
 }

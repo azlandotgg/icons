@@ -1,0 +1,35 @@
+name: Request an icon
+description: Suggest a new icon or a family of related icons.
+title: "Icon request: "
+labels: ["icon request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, search the [icon library](https://icons.azlanibrahim.com/icons) and [existing requests](https://github.com/azlandotgg/icons/issues?q=is%3Aissue+label%3A%22icon+request%22).
+        Please keep each request to one icon or a closely related family.
+
+  - type: textarea
+    id: icon
+    attributes:
+      label: What should the icon represent?
+      description: A short description is enough if you don't know the name.
+      placeholder: A book with a small clock to represent a reading reminder.
+    validations:
+      required: true
+
+  - type: textarea
+    id: usage
+    attributes:
+      label: Where would you use it?
+      placeholder: On a button that lets readers schedule a reminder to finish an article.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: Visual reference
+      description: If you have a sketch, screenshot, or link, you can share it here.
+    validations:
+      required: false

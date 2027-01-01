@@ -71,7 +71,7 @@ The accent colors details such as the plus badge on [folder-plus](icons/files/fo
 
 ## Icon requests
 
-Missing an icon? [Request one on GitHub](https://github.com/azlandotgg/icons/issues/new?template=icon-request.md) and include a brief example of where you'd use it. Requests that fit a range of projects take priority.
+Missing an icon? [Request one on GitHub](https://github.com/azlandotgg/icons/issues/new?template=icon-request.yml) and include a brief example of where you'd use it. Requests that fit a range of projects take priority.
 
 The project isn’t accepting pull requests at the moment.
 
