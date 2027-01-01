@@ -1,0 +1,36 @@
+name: Update production branch
+
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+
+      - name: Check the public catalog
+        id: catalog
+        run: bash scripts/check-production.sh
+
+      - name: Advance the site after publication
+        if: steps.catalog.outputs.ready == 'true'
+        run: |
+          git fetch origin main
+          git merge-base --is-ancestor HEAD origin/main
+          if git show-ref --verify --quiet refs/remotes/origin/production &&
+             git merge-base --is-ancestor HEAD origin/production; then
+            echo "Production already includes this commit."
+            exit 0
+          fi
+          git push origin HEAD:refs/heads/production
