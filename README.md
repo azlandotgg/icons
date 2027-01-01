@@ -2,7 +2,7 @@
 
 Free, open-source icons for interfaces. Each icon starts on a 20 × 20 grid with rounded strokes. Selected icons also have a filled version.
 
-[Browse icons](https://icons.azlanibrahim.com/icons) · [SVG files](icons/) · [React guide](packages/react/README.md) · [Vue guide](packages/vue/README.md)
+[Browse icons](https://icons.azlanibrahim.com/icons) · [SVG files](icons/) · [React guide](packages/react/README.md) · [Vue guide](packages/vue/README.md) · [Get Figma file](https://azlandotgg.gumroad.com/l/icons)
 
 [![azlan/icons — a lime bot key surrounded by dark icon keys](.github/assets/cover.png)](https://icons.azlanibrahim.com/icons)
 
