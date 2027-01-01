@@ -10,7 +10,14 @@ import { Dialog } from '@base-ui/react/dialog';
 import { Drawer } from '@base-ui/react/drawer';
 import Link from 'next/link';
 import { type CSSProperties, type KeyboardEvent, useEffect, useMemo, useState } from 'react';
-import { type Background, DEFAULTS, type Format, useSettings } from '@/hooks/use-settings';
+import {
+  type Background,
+  DEFAULTS,
+  type Format,
+  readSharedSettings,
+  SharedSettings,
+  useSettings,
+} from '@/hooks/use-settings';
 import { copyPng, copyText } from '@/lib/clipboard';
 import { downloadPng, downloadSvg } from '@/lib/download';
 import { type IconEntry, iconUrl, type Variant } from '@/lib/icons/icon';
@@ -120,8 +127,9 @@ export function IconDetail({
   const [{ format }, update] = useSettings();
   const [background, setBackground] = useState<Background>('dark');
   useEffect(() => {
-    if (open) setBackground('dark');
-  }, [open]);
+    if (open)
+      setBackground(fullPage && new URLSearchParams(window.location.search).get('bg') === 'light' ? 'light' : 'dark');
+  }, [open, fullPage]);
   const dark = background === 'dark';
   const previewColor = color ?? (dark ? '#fff' : '#000');
 
@@ -152,6 +160,31 @@ export function IconDetail({
     await action();
     record();
   };
+  const params = new URLSearchParams();
+  if (shown === 'filled') params.set('style', 'filled');
+  if (size !== DEFAULTS.size) params.set('size', String(size));
+  if (strokeWidth !== DEFAULTS.strokeWidth) params.set('stroke', String(strokeWidth));
+  if (color) params.set('color', color.slice(1));
+  if (accent && hasAccent) params.set('accent', accent.slice(1));
+  if (hasDim && dim !== DEFAULTS.dim) params.set('dim', String(dim));
+  if (!dark) params.set('bg', 'light');
+  const path = entry ? iconUrl(entry.name, 'outline') : '';
+  const href = params.size ? `${path}?${params}` : path;
+
+  // Let the page read shared settings before syncing changes to the address bar.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
+  useEffect(() => {
+    if (!ready || !open || (!fullPage && !canExpand) || location.pathname !== path) return;
+    const url = new URL(location.href);
+    const next = new URL(href, url);
+    for (const key of ['style', 'size', 'stroke', 'color', 'accent', 'dim', 'bg']) {
+      const value = next.searchParams.get(key);
+      if (value === null) url.searchParams.delete(key);
+      else url.searchParams.set(key, value);
+    }
+    if (url.href !== location.href) window.history.replaceState(window.history.state, '', url);
+  }, [ready, open, fullPage, canExpand, path, href]);
   const header = entry && (
     <div className="flex items-start justify-between gap-3">
       <div className="min-w-0">
@@ -168,7 +201,7 @@ export function IconDetail({
       <div className="-mr-1 sm:-translate-y-3 sm:translate-x-2 flex shrink-0">
         {canExpand && (
           <Link
-            href={iconUrl(entry.name, shown)}
+            href={href}
             prefetch={false}
             onNavigate={() => {
               // The modal already displays the destination URL. Give Back a distinct grid entry.
@@ -391,10 +424,14 @@ export function IconPageDetail({
   sources,
   componentName,
 }: Pick<IconDetailProps, 'sources' | 'componentName'> & { entry: IconEntry }) {
-  const [{ size, strokeWidth, color, accent, dim }] = useSettings();
+  const [saved] = useSettings();
+  const [custom, setCustom] = useState<ReturnType<typeof readSharedSettings>>(null);
+  const { size, strokeWidth, color, accent, dim } = custom ?? saved;
   const [variant, setVariant] = useState<Variant>('outline');
   useEffect(() => {
-    setVariant(new URLSearchParams(window.location.search).get('style') === 'filled' ? 'filled' : 'outline');
+    const params = new URLSearchParams(window.location.search);
+    setVariant(params.get('style') === 'filled' ? 'filled' : 'outline');
+    setCustom(readSharedSettings(params));
   }, []);
   const [outline, filled] = useMemo(
     () =>
@@ -405,25 +442,26 @@ export function IconPageDetail({
     [entry.name, sources],
   );
   return (
-    <IconDetail
-      fullPage
-      open
-      entry={entry}
-      sources={sources}
-      componentName={componentName}
-      outline={outline}
-      filled={filled}
-      variant={variant}
-      onVariantChange={(next) => {
-        setVariant(next);
-        window.history.replaceState(null, '', iconUrl(entry.name, next));
-      }}
-      size={size}
-      strokeWidth={strokeWidth}
-      color={color}
-      accent={accent}
-      dim={dim}
-      style={{ '--azlan-icons-accent': accent ?? undefined, '--azlan-icons-dim-opacity': dim } as CSSProperties}
-    />
+    <SharedSettings.Provider
+      value={custom ? [{ ...saved, ...custom }, (patch) => setCustom((prev) => prev && { ...prev, ...patch })] : null}
+    >
+      <IconDetail
+        fullPage
+        open
+        entry={entry}
+        sources={sources}
+        componentName={componentName}
+        outline={outline}
+        filled={filled}
+        variant={variant}
+        onVariantChange={setVariant}
+        size={size}
+        strokeWidth={strokeWidth}
+        color={color}
+        accent={accent}
+        dim={dim}
+        style={{ '--azlan-icons-accent': accent ?? undefined, '--azlan-icons-dim-opacity': dim } as CSSProperties}
+      />
+    </SharedSettings.Provider>
   );
 }

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useSyncExternalStore } from 'react';
+import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from 'react';
 
 export type Mode = 'both' | 'outline' | 'filled';
 export type Format = 'react' | 'vue';
@@ -85,8 +85,34 @@ function parse(raw: string | null): Settings {
   }
 }
 
+type SettingsPair = [Settings, (patch: Partial<Settings>) => void];
+export const SharedSettings = createContext<SettingsPair | null>(null);
+
+export function readSharedSettings(params: URLSearchParams) {
+  if (!['size', 'stroke', 'color', 'accent', 'dim', 'bg'].some((key) => params.has(key))) return null;
+  const number = (key: string) => (params.get(key) ? Number(params.get(key)) : undefined);
+  const color = (key: string) => (params.has(key) ? `#${params.get(key)}` : null);
+  const {
+    size,
+    strokeWidth,
+    color: base,
+    accent,
+    dim,
+  } = parse(
+    JSON.stringify({
+      size: number('size'),
+      strokeWidth: number('stroke'),
+      color: color('color'),
+      accent: color('accent'),
+      dim: number('dim'),
+    }),
+  );
+  return { size, strokeWidth, color: base, accent, dim };
+}
+
 // Hydrate with the server defaults before reading saved preferences.
-export function useSettings(): [Settings, (patch: Partial<Settings>) => void] {
+export function useSettings(): SettingsPair {
+  const shared = useContext(SharedSettings);
   const raw = useSyncExternalStore(subscribe, read, () => null);
   const settings = useMemo(() => parse(raw), [raw]);
 
@@ -101,5 +127,5 @@ export function useSettings(): [Settings, (patch: Partial<Settings>) => void] {
     for (const listener of listeners) listener();
   }, []);
 
-  return [settings, update];
+  return shared ?? [settings, update];
 }
