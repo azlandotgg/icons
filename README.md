@@ -69,6 +69,10 @@ Two CSS variables work across inline SVGs and both packages. Set them on any par
 
 The accent colors details such as the plus badge on [folder-plus](icons/files/folder-plus.svg). Dim opacity controls inactive areas such as the empty portion of [battery-half](icons/devices/battery-half.svg) and the outer arcs of [wifi-low](icons/devices/wifi-low.svg).
 
+## Figma
+
+You can drag individual SVGs into Figma for free. The [paid Figma library](https://azlandotgg.gumroad.com/l/icons) includes reusable components, color variables, and lifetime updates.
+
 ## Icon requests
 
 Missing an icon? [Request one on GitHub](https://github.com/azlandotgg/icons/issues/new?template=icon-request.yml) and include a brief example of where you'd use it. Requests that fit a range of projects take priority.
