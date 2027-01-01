@@ -9,6 +9,7 @@ import { type CSSProperties, useCallback, useEffect, useLayoutEffect, useMemo, u
 import { DEFAULTS, useSettings } from '@/hooks/use-settings';
 import { componentName, iconsOf } from '@/lib/icons/components';
 import { type IconEntry, iconUrl, type Variant } from '@/lib/icons/icon';
+import { requestIconUrl } from '@/lib/site';
 import { AppearanceControls, Control, CustomizePanel } from './customize-panel';
 import { IconDetail } from './icon-detail';
 import { Tabs } from './ui/tabs';
@@ -383,9 +384,17 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
           <div className="flex flex-col items-center gap-6 py-20 text-center">
             <div className="flex flex-col gap-2">
               <p className="font-medium text-ink text-xl tracking-tight sm:text-2xl">No icons found</p>
-              <p className="text-muted text-sm">Try another keyword.</p>
+              <p className="text-muted text-sm">Try another keyword or change your filters.</p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-2">
+              <a
+                className="inline-flex h-9 items-center rounded-lg bg-ink px-3 text-sm text-bg"
+                href={requestIconUrl(query)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Request an icon
+              </a>
               {q && (
                 <button
                   type="button"
