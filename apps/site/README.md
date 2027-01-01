@@ -19,10 +19,19 @@ Run `pnpm build` from the repository root. Deploy the contents of `apps/site/out
 
 Update the [source SVGs](../../icons/) and [catalog metadata](../../icons/icons.json) to change the collection. Rebuild to refresh the exported pages and previews.
 
-## Production hosting
+## Cloudflare Workers
 
-Connect the host to the `production` branch after the first stable release. Use the repository root, run `pnpm build` and serve `apps/site/out/` with extensionless HTML routes and `404.html`. Keep deployments from other branches private or disabled.
+The [Worker configuration](../../wrangler.jsonc) serves the static export at `icons.azlanibrahim.com`. After building, run `pnpm exec wrangler dev --local` from the repository root to preview routing and the custom 404 page.
 
-GitHub Actions advances `production` after a successful check on `main` or a successful stable npm publication. Both packages must be available at the same version on npm's `latest` tag, and the library sources must match the release tag. The first eligible run creates the branch. Never merge into it manually.
+In the Cloudflare account managing `azlanibrahim.com`, check for conflicting DNS records, then import this repository under Workers & Pages.
 
-If npm takes longer to update, rerun the failed production job in the Publish workflow. If a site change merged while a release was pending, rerun CI on the latest `main` commit after publication to include it.
+| Setting               | Value                       |
+| --------------------- | --------------------------- |
+| Worker name           | `azlan-icons`               |
+| Production branch     | `main`                      |
+| Non-production builds | Disabled                    |
+| Root directory        | `/`                         |
+| Build command         | `pnpm build`                |
+| Deploy command        | `pnpm exec wrangler deploy` |
+
+Cloudflare deploys each push to `main` independently of GitHub Actions and npm. Keep unreleased icons on `dev` until you're ready to publish. After merging, push the version tag and publish the resulting GitHub release to update npm.

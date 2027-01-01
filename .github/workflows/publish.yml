@@ -38,10 +38,3 @@ jobs:
           # A tag with a dash, like v0.1.0-rc.1, goes to `next` so it never becomes what people get by default.
           case "$TAG" in *-*) npm_tag=next ;; *) npm_tag=latest ;; esac
           pnpm --filter "./packages/*" publish --access public --no-git-checks --provenance --tag "$npm_tag"
-
-  production:
-    if: "!github.event.release.prerelease && !contains(github.event.release.tag_name, '-')"
-    needs: publish
-    permissions:
-      contents: write
-    uses: ./.github/workflows/production.yml
