@@ -1927,7 +1927,7 @@
     "categories": ["devices", "status"],
     "keywords": ["empty battery", "power", "charge", "energy", "battery level", "low power", "device"],
     "createdAt": "2026-11-25T07:56:48.326Z",
-    "updatedAt": "2026-11-25T07:56:48.326Z"
+    "updatedAt": "2027-01-01T15:17:23.712Z"
   },
   {
     "name": "battery-full",
@@ -1943,7 +1943,7 @@
     "categories": ["devices", "status"],
     "keywords": ["half battery", "battery level", "power", "charge", "energy", "fifty percent", "medium"],
     "createdAt": "2026-11-25T07:56:48.326Z",
-    "updatedAt": "2026-11-25T07:56:48.326Z"
+    "updatedAt": "2027-01-01T15:17:23.712Z"
   },
   {
     "name": "battery-low",
@@ -1951,7 +1951,7 @@
     "categories": ["devices", "status"],
     "keywords": ["low battery", "battery level", "power", "charge", "energy", "running out", "warning"],
     "createdAt": "2026-11-25T07:56:48.326Z",
-    "updatedAt": "2026-11-25T07:56:48.326Z"
+    "updatedAt": "2027-01-01T15:17:23.712Z"
   },
   {
     "name": "laptop",

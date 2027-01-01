@@ -6,6 +6,9 @@ import { renderToString } from 'vue/server-renderer';
 import {
   ArrowRightIcon,
   AzlanIconProvider,
+  BatteryFullIcon,
+  BatteryHalfIcon,
+  BatteryIcon,
   BatteryLowIcon,
   createAzlanIcons,
   FolderPlusIcon,
@@ -102,6 +105,21 @@ test('disc and gear modifiers keep one fixed accent across weights', async () =>
       paths.add(d);
     }
     assert.equal(paths.size, 1);
+  }
+});
+
+test('only non-full battery terminals follow dim opacity', async () => {
+  for (const Icon of [BatteryIcon, BatteryLowIcon, BatteryHalfIcon, BatteryFullIcon]) {
+    const svg = await html([Icon]);
+    const terminal = svg.match(/<rect[^>]*>/)?.[0];
+    assert.ok(terminal);
+    assert.match(terminal, /fill="currentColor"/);
+    if (Icon === BatteryFullIcon) {
+      assert.doesNotMatch(terminal, /opacity/);
+    } else {
+      assert.match(terminal, /opacity="0.35"/);
+      assert.ok(terminal.includes('var(--azlan-icons-dim-opacity, 0.35)'));
+    }
   }
 });
 
