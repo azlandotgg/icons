@@ -3,6 +3,7 @@
 import type { AzlanIcon } from '@azlan-icons/react';
 import { MaximizeIcon, MoonIcon, SunIcon, XIcon } from '@azlan-icons/react';
 import { useMobile } from '@/hooks/use-mobile';
+import { rememberIcon } from '@/hooks/use-recent';
 import './ui/panel-drawer.css';
 import './icon-detail.css';
 import { Dialog } from '@base-ui/react/dialog';
@@ -144,6 +145,13 @@ export function IconDetail({
 
   const mobile = useMobile();
   const Surface = mobile ? Drawer : Dialog;
+  const record = () => {
+    if (entry && (fullPage || canExpand)) rememberIcon(entry.name);
+  };
+  const used = (action: () => unknown) => async () => {
+    await action();
+    record();
+  };
   const header = entry && (
     <div className="flex items-start justify-between gap-3">
       <div className="min-w-0">
@@ -230,7 +238,13 @@ export function IconDetail({
     />
   );
   const codeTabs = (
-    <CodeTabs aria-label="Code format" tabs={tabs} value={format} onValueChange={(next) => update({ format: next })} />
+    <CodeTabs
+      onCopy={record}
+      aria-label="Code format"
+      tabs={tabs}
+      value={format}
+      onValueChange={(next) => update({ format: next })}
+    />
   );
   const controls = (
     <div className="flex min-w-0 flex-col gap-4">
@@ -243,15 +257,18 @@ export function IconDetail({
     <div className="grid grid-cols-2 gap-2.5">
       <ActionMenu
         label="Copy"
-        primary={{ label: 'Copy SVG', onSelect: () => copyText(withUniqueMaskId(fullPage ? svg : svgAtDrawnSize)) }}
+        primary={{
+          label: 'Copy SVG',
+          onSelect: used(() => copyText(withUniqueMaskId(fullPage ? svg : svgAtDrawnSize))),
+        }}
         doneLabel="Copied"
         items={[
-          { label: 'Copy JSX', onSelect: () => copyText(toJsx(withUniqueMaskId(svg))) },
+          { label: 'Copy JSX', onSelect: used(() => copyText(toJsx(withUniqueMaskId(svg)))) },
           {
             label: 'Copy PNG',
             items: [size, ...LARGE_PNG].map((px) => ({
               label: `${px}px`,
-              onSelect: () => copyPng(svg, px),
+              onSelect: used(() => copyPng(svg, px)),
             })),
           },
         ]}
@@ -261,13 +278,13 @@ export function IconDetail({
         items={[
           {
             label: 'Download SVG',
-            onSelect: () => downloadSvg(withUniqueMaskId(svg), file(entry.name, shown, 'svg')),
+            onSelect: used(() => downloadSvg(withUniqueMaskId(svg), file(entry.name, shown, 'svg'))),
           },
           {
             label: 'Download PNG',
             items: [size, ...LARGE_PNG].map((px) => ({
               label: `${px}px`,
-              onSelect: () => downloadPng(svg, file(entry.name, shown, 'png', px === size ? undefined : px), px),
+              onSelect: used(() => downloadPng(svg, file(entry.name, shown, 'png', px === size ? undefined : px), px)),
             })),
           },
         ]}

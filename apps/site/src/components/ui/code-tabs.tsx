@@ -15,6 +15,7 @@ export interface CodeTab<T extends string> {
 }
 
 interface CodeTabsProps<T extends string> {
+  onCopy?: () => void;
   tabs: readonly CodeTab<T>[];
   value: T;
   onValueChange: (value: T) => void;
@@ -40,7 +41,12 @@ export function CodeTabs<T extends string>({ tabs, value, onValueChange, ...prop
         />
         <Button
           disabled={!active.code}
-          onClick={() => run(() => copyText(active.code))}
+          onClick={() =>
+            run(async () => {
+              await copyText(active.code);
+              props.onCopy?.();
+            })
+          }
           aria-label={copied ? 'Copied' : `Copy ${active.label} code`}
           className="flex h-9 min-w-9 items-center justify-center rounded-lg px-2 font-medium text-muted text-xs hover:bg-ink/5 hover:text-ink outline-none transition active:translate-y-px focus-visible:ring-2 focus-visible:ring-guide"
         >

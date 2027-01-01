@@ -6,6 +6,7 @@ import { Input } from '@base-ui/react/input';
 import { Tooltip } from '@base-ui/react/tooltip';
 import { useWindowVirtualizer } from '@tanstack/react-virtual';
 import { type CSSProperties, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { clearRecent, useRecent } from '@/hooks/use-recent';
 import { DEFAULTS, useSettings } from '@/hooks/use-settings';
 import { componentName, iconsOf } from '@/lib/icons/components';
 import { type IconEntry, iconUrl, type Variant } from '@/lib/icons/icon';
@@ -14,11 +15,12 @@ import { AppearanceControls, Control, CustomizePanel } from './customize-panel';
 import { IconDetail } from './icon-detail';
 import { Tabs } from './ui/tabs';
 
-type Sort = 'name' | 'newest';
+type Sort = 'name' | 'newest' | 'recent';
 
 type GridCell = { entry: IconEntry; variant: Variant; Icon: AzlanIcon };
 
 export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: Record<string, string> }) {
+  const recent = useRecent();
   const [query, setQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -80,11 +82,18 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
         (!q || [e.name, ...groups, ...e.keywords].some((term) => term.includes(q)))
       );
     });
+    if (sort === 'recent') {
+      const order = new Map(recent.map((name, index) => [name, index]));
+      return matches.sort(
+        (a, b) =>
+          (order.get(a.name) ?? recent.length) - (order.get(b.name) ?? recent.length) || a.name.localeCompare(b.name),
+      );
+    }
     return matches.sort(
       (a, b) =>
         (sort === 'newest' ? Date.parse(b.createdAt) - Date.parse(a.createdAt) : 0) || a.name.localeCompare(b.name),
     );
-  }, [entries, q, category, sort]);
+  }, [entries, q, category, sort, recent]);
 
   const cells = useMemo(
     () =>
@@ -309,6 +318,7 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
                 >
                   <option value="name">Name</option>
                   <option value="newest">Newest</option>
+                  <option value="recent">Recently used</option>
                 </select>
                 <svg
                   viewBox="0 0 20 20"
@@ -327,6 +337,15 @@ export function IconGrid({ entries, sources }: { entries: IconEntry[]; sources: 
               </div>
             </Control>
           </div>
+          {sort === 'recent' && recent.length > 0 && (
+            <button
+              type="button"
+              onClick={clearRecent}
+              className="mt-2 block ml-auto h-8 text-xs text-muted hover:text-ink"
+            >
+              Clear recent history
+            </button>
+          )}
           <AppearanceControls />
         </CustomizePanel>
       </div>
