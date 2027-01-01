@@ -122,7 +122,7 @@ function MenuItem({ icon: Icon, label }: { icon: AzlanIcon; label: string }) {
   );
 }
 
-<MenuItem icon={SearchIcon} label="Search" />
+<MenuItem icon={SearchIcon} label="Search" />;
 ```
 
 ## Next.js
