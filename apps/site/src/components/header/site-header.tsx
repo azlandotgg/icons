@@ -13,7 +13,7 @@ export function SiteHeader({ version }: { version: string }) {
       <div className="mx-auto flex h-14 w-full max-w-7xl items-center justify-between gap-2 px-4 sm:px-6">
         <div className="flex min-w-0 items-center gap-2.5">
           <Wordmark compact={compact} />
-          <span className="truncate font-mono text-muted/75 text-xs">v{version}</span>
+          <span className="truncate font-mono text-muted/65 dark:text-muted/85 text-xs">v{version}</span>
         </div>
         <div className="-mr-2 flex shrink-0 items-center sm:gap-1">
           <InstallPopover />
