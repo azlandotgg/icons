@@ -3365,7 +3365,7 @@
     "categories": ["commerce"],
     "keywords": ["banknote", "money", "cash", "bill", "payment", "currency", "pay", "price"],
     "createdAt": "2026-12-01T13:28:08.461Z",
-    "updatedAt": "2026-12-01T13:28:08.461Z"
+    "updatedAt": "2027-01-02T06:49:36.688Z"
   },
   {
     "name": "store",
@@ -5179,5 +5179,189 @@
     "keywords": ["recover", "undelete", "undo", "restore", "bin", "trash can", "recycle"],
     "createdAt": "2027-01-01T19:51:53.363Z",
     "updatedAt": "2027-01-01T19:51:53.363Z"
+  },
+  {
+    "name": "bell-dot",
+    "category": "communication",
+    "categories": ["communication", "status"],
+    "keywords": ["unread", "notification", "alert", "new", "activity", "update", "reminder"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "mail-dot",
+    "category": "communication",
+    "categories": ["communication", "status"],
+    "keywords": ["email", "unread", "message", "new", "inbox", "notification", "envelope"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "clipboard-check",
+    "category": "actions",
+    "categories": ["actions", "files"],
+    "keywords": ["copied", "clipboard", "check", "complete", "done", "success", "task"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "chart-bar",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": ["bar chart", "horizontal", "analytics", "data", "report", "stats", "ranking"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "chart-column",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": ["bar chart", "vertical", "histogram", "analytics", "statistics", "report", "data"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "chart-donut",
+    "category": "charts",
+    "categories": ["charts"],
+    "keywords": ["donut", "doughnut", "ring", "percent", "analytics", "distribution", "pie chart"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "smile",
+    "category": "people",
+    "categories": ["people", "communication"],
+    "keywords": ["happy", "emoji", "face", "good", "positive", "feedback", "reaction"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "meh",
+    "category": "people",
+    "categories": ["people", "communication"],
+    "keywords": ["neutral", "emoji", "face", "okay", "average", "feedback", "expression"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "frown",
+    "category": "people",
+    "categories": ["people", "communication"],
+    "keywords": ["sad", "emoji", "face", "bad", "negative", "feedback", "unhappy"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "toggle-left",
+    "category": "actions",
+    "categories": ["actions", "layout"],
+    "keywords": ["switch", "toggle", "control", "settings", "disabled", "inactive", "off"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "toggle-right",
+    "category": "actions",
+    "categories": ["actions", "layout"],
+    "keywords": ["switch", "toggle", "control", "settings", "enabled", "active", "on"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "radio-button",
+    "category": "actions",
+    "categories": ["actions", "layout"],
+    "keywords": ["radio", "select", "selected", "choice", "option", "form", "input"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "mouse",
+    "category": "devices",
+    "categories": ["devices"],
+    "keywords": ["computer", "cursor", "click", "peripheral", "scroll", "pointer", "input"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "headset",
+    "category": "devices",
+    "categories": ["devices", "communication"],
+    "keywords": ["support", "help", "call", "customer service", "microphone", "audio", "agent"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "calculator",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["calculate", "math", "finance", "budget", "arithmetic", "total", "numbers"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "bank",
+    "category": "commerce",
+    "categories": ["commerce", "objects"],
+    "keywords": ["finance", "institution", "money", "building", "court", "government", "university"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "file-download",
+    "category": "files",
+    "categories": ["files", "actions"],
+    "keywords": ["download", "save", "document", "receive", "export", "arrow down"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "file-upload",
+    "category": "files",
+    "categories": ["files", "actions"],
+    "keywords": ["upload", "send", "document", "import", "attach", "arrow up"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "ruler",
+    "category": "objects",
+    "categories": ["objects", "actions"],
+    "keywords": ["measure", "length", "scale", "dimensions", "size", "design", "units"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "pen-tool",
+    "category": "actions",
+    "categories": ["actions", "objects"],
+    "keywords": ["vector", "bezier", "design", "draw", "nib", "illustration", "path"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "car",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["vehicle", "drive", "travel", "taxi", "transport", "automobile", "parking"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "pill",
+    "category": "objects",
+    "categories": ["objects"],
+    "keywords": ["medicine", "health", "pharmacy", "capsule", "drug", "medical", "treatment"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
+  },
+  {
+    "name": "heart-pulse",
+    "category": "objects",
+    "categories": ["objects", "status"],
+    "keywords": ["health", "heartbeat", "ecg", "pulse", "fitness", "cardio", "medical"],
+    "createdAt": "2027-01-02T06:49:36.688Z",
+    "updatedAt": "2027-01-02T06:49:36.688Z"
   }
 ]
