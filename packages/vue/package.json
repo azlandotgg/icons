@@ -1,6 +1,6 @@
 {
   "name": "@azlan-icons/vue",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0",
   "description": "20px Vue icons, outline and filled. Tree-shakable, one file per icon.",
   "license": "MIT",
   "repository": {
